@@ -1,3 +1,27 @@
+diff --git a/src/dev/diaFalso.ts b/src/dev/diaFalso.ts
+index 8d7bba5..db315ea 100644
+--- a/src/dev/diaFalso.ts
++++ b/src/dev/diaFalso.ts
+@@ -47,15 +47,16 @@ function montar(): EstadoDoDia {
+   amanha.setHours(24, 0, 0, 0);
+   return {
+     pronto: true,
+-    dia: diaBrasilia(),
+-    numero: 7,
++    // GRAVACAO-REDES (só no clone do Chat): &diaData=AAAA-MM-DD&diaNumero=N mostram um dia que já passou.
++    dia: new URLSearchParams(location.search).get('diaData') ?? diaBrasilia(),
++    numero: Number(new URLSearchParams(location.search).get('diaNumero')) || 7,
+     tentativas,
+     maxTentativas: TENTATIVAS,
+     fim,
+     acertou,
+     pontos: acertou ? pontosDoDia(tentativas.length) : 0,
+     secreto: fim ? { id: secreto.id, nome: secreto.nome } : null,
+-    desempenho: fim ? { posicao: 3, total: 14, recorde: acertou ? pontosDoDia(tentativas.length) : 85, novoRecorde: acertou } : null,
++    desempenho: new URLSearchParams(location.search).has('semDesempenho') ? null : fim ? { posicao: 3, total: 14, recorde: acertou ? pontosDoDia(tentativas.length) : 85, novoRecorde: acertou } : null,
+     proximoEm: amanha.toISOString(),
+   };
+ }
 diff --git a/src/dev/penaltiFalso.ts b/src/dev/penaltiFalso.ts
 index 9cf5366..c7b7ac3 100644
 --- a/src/dev/penaltiFalso.ts

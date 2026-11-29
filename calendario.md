@@ -1,0 +1,88 @@
+# Calendário das redes (interno do Chat)
+
+> Fonte única do que vai para o TikTok, o Instagram e o YouTube. Quem mexe: o Chat. Quem aprova: o Kauê, por lote. Criado em 29/11/2026 (15h40). A tarefa diária de agenda lê este arquivo e só agenda post com status **aprovado**.
+
+## Regras do calendário
+
+- **3 posts por dia** no TikTok e no Instagram (11h30, 18h e 21h); **2 no YouTube** (o Buffer não aceita mais): o Desafio e o Lance. Nos sábados de vídeo longo, o YouTube fica com o longo e o Lance.
+- **Fase 1, Funcionalidades (30/11 a 05/12):** cada modo e cada tela do jogo, sempre com um time como protagonista.
+- **Fase 2, Rodada das torcidas (06 a 21/12):** cada post é de um time, variando o modo e o gancho. Meta: **3 aparições de cada um dos 20 times** até 21/12 (o clássico conta para os dois). Palmeiras e Grêmio só depois da final de 06/12.
+- **Fase 3, Dias temáticos (a partir de 14/12):** seg pênaltis, ter faltas, qua Prova, qui cara a cara, sex defesa e desafio, sáb clássicos, dom tabela da semana. Os times seguem girando dentro do tema.
+- **Narração:** a voz do Narrador (ElevenLabs, plano Free): fala curta, até ~220 caracteres por vídeo curto; os sons do jogo ficam por baixo; a legenda da fala substitui a faixa. **Free exige crédito:** "Voz: ElevenLabs (elevenlabs.io)" na legenda e na descrição do YouTube. Selo de IA nos três.
+- **Nunca:** número inventado (tabela só com dado real), nome de pessoa real, nome de competição, escudo, Palpite. Tela da Casa sem as fichas com nome de jogador. Checklist de tom do `docs/narrador.md` em toda legenda e narração.
+
+## Fluxo (antecedência)
+
+| Quando | O quê | Quem |
+|---|---|---|
+| D-4 | roteiro por cena + texto da narração aqui | Chat |
+| D-3 | narração, gravação, montagem, vídeo em `v/`, legendas em `legendas/` | Chat |
+| D-2 | o lote vai numa mensagem só para o Kauê aprovar | Kauê |
+| D-1 | agendar no Buffer (tarefa diária, 22h13) | Chat |
+| D+1 | "chegou" e "entrou" por rede; ajusta o lote seguinte | Chat |
+
+**Lotes:** A = 30/11 a 01/12 (hoje, 29/11) · B = 02 a 06/12 (produzir até 01/12) · C = 07 a 13/12 (produzir até 05/12) · D = 14 a 21/12 (produzir até 11/12).
+
+Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) → `aprovado` → `agendado` → `publicado`.
+
+## Posts
+
+| Dia | Hora | Id | Time(s) | Modo | Gancho | Lote | Status |
+|---|---|---|---|---|---|---|---|
+| 30/11 a 06/12 | já agendado\* | a1 | (Fortaleza, resposta de 24/11) | Time do Dia | adivinhe o time em 6 chutes | A | roteiro |
+| 30/11 a 06/12 | já agendado\* | a2 | — | Prova | 3 segundos pra pensar | A | roteiro |
+| 30/11 a 06/12 | já agendado\* | a0 | vários | apresentação (~30 s) | cada gol vai pro placar da sua torcida | A | roteiro |
+| 30/11 a 06/12 | já agendado\* | a5 | Coritiba | falta com barreira | na barreira, depois no ângulo | A | roteiro |
+| 30/11 a 06/12 | já agendado\* | a3 | São Paulo | cavadinha | o goleiro aprende | A | roteiro |
+| 30/11 a 06/12 | já agendado\* | a7 | Internacional | como jogar | do link ao 1º gol | A | roteiro |
+| 30/11 a 06/12 | já agendado\* | a4 | Corinthians | goleiro aprende | 3 cavadinhas, a 3ª ele encaixa | A | roteiro |
+| ter 01/12 | 18h | b1 | Botafogo | cara a cara | o modo que ninguém viu ainda | A | ideia |
+| ter 01/12 | 21h | b2 | Vasco | Tabela da semana | como a sua torcida pontua | A | ideia |
+| qua 02/12 | 11h30 | b3 | Bahia | Prova | pergunta do Bahia (sem nome de pessoa) | B | ideia |
+| qua 02/12 | 18h | b4 | Atlético-MG | falta | outra distância, outra barreira | B | ideia |
+| qua 02/12 | 21h | b5 | Santos | Casa do time | estádio, troféus e o manto | B | ideia |
+| qui 03/12 | 11h30 | b6 | Fluminense | Prova | para ou segue? | B | ideia |
+| qui 03/12 | 18h | b7 | Athletico-PR | pênalti | no ângulo | B | ideia |
+| qui 03/12 | 21h | b8 | Remo | Perfil | o seu boneco e o seu número | B | ideia |
+| sex 04/12 | 11h30 | b9 | (dia anterior) | Time do Dia | adivinhe o de ontem | B | ideia |
+| sex 04/12 | 18h | b10 | Cruzeiro | defesa | você no gol | B | ideia |
+| sex 04/12 | 21h | b11 | Mirassol | desafio por link | manda pro grupo e encara | B | ideia |
+| sáb 05/12 | 11h30 | b12 | Vitória | Prova | pergunta do Vitória | B | ideia |
+| 30/11 a 06/12 | já agendado\* | a6 | Flamengo × Fluminense | último pênalti | história nova: atrás, empata, decide | B | roteiro |
+| sáb 05/12 | 21h IG/TT · YT longo | b13 / L1 | Chapecoense · todos | Galeria e Carreira · longo "todos os modos" | | B | ideia |
+| dom 06/12 | 11h30 | b14 | Bragantino | desafio por link | antes do jogo, manda o link | B | ideia |
+| dom 06/12 | 18h | b15 | Bahia × Vitória | pênalti de decisão | clássico na marca da cal | B | ideia |
+| dom 06/12 | 21h | b16 | todos | Tabela da semana | fecha hoje (número real) | B | ideia |
+| seg 07/12 | 11h30 | c1 | Palmeiras | pênalti | | C | ideia |
+| seg 07/12 | 18h | c2 | Grêmio | falta | | C | ideia |
+| seg 07/12 | 21h | c3 | todos | Tabela | zerou: semana nova (depende do A03) | C | ideia |
+| 08 a 13/12 | 3 por dia | c4–c21 | 2ª volta dos 20 (clássicos: Fla-Flu, Grenal, Atletiba, Majestoso, Dérbi) | todos os modos | | C | ideia |
+| sáb 12/12 | YT longo | L2 | — | longo "10 cavadinhas contra o goleiro que aprende" | | C | ideia |
+| 14 a 21/12 | 3 por dia | d1–d24 | 3ª volta dos 20 | dias temáticos | | D | ideia |
+
+\* Os 8 vídeos do lote antigo (a0 a a7) já estão agendados no Buffer (22 posts, horários no `claude/divulgacao-redes.md` §7 da base do Chat): o vídeo de cada post é trocado pela versão narrada, sem mudar o horário. Os outros posts entram nos horários livres do dia.
+
+## Contagem por time (meta: 3 até 21/12)
+
+| Time | 1ª | 2ª | 3ª |
+|---|---|---|---|
+| Athletico-PR | b7 | | |
+| Atlético-MG | b4 | | |
+| Bahia | b3 | b15 | |
+| Botafogo | b1 | | |
+| Bragantino | b14 | | |
+| Chapecoense | b13 | | |
+| Corinthians | a4 | | |
+| Coritiba | a5 | | |
+| Cruzeiro | b10 | | |
+| Flamengo | a6 | | |
+| Fluminense | b6 | a6 | |
+| Grêmio | c2 | | |
+| Internacional | a7 | | |
+| Mirassol | b11 | | |
+| Palmeiras | c1 | | |
+| Remo | b8 | | |
+| Santos | b5 | | |
+| São Paulo | a3 | | |
+| Vasco | b2 | | |
+| Vitória | b12 | b15 | |

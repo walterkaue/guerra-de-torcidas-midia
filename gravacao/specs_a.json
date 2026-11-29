@@ -1,4 +1,150 @@
 {
+ "v0": {
+  "titulo": "JOGO DE FUTEBOL GRÁTIS",
+  "bora": "nar/bora.wav",
+  "cama": true,
+  "sons_extra": {
+   "v2": [
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     4.0
+    ]
+   ],
+   "v6": [
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     12.5
+    ]
+   ]
+  },
+  "cortes": [
+   {
+    "raw": "v1",
+    "ini": 1.9,
+    "fim": 3.95,
+    "segura": 1.2
+   },
+   {
+    "raw": "v1",
+    "ini": 3.95,
+    "fim": 4.4,
+    "segura": 0.2
+   },
+   {
+    "raw": "v1",
+    "ini": 15.0,
+    "fim": 17.15,
+    "segura": 1.5
+   },
+   {
+    "raw": "v1",
+    "ini": 17.15,
+    "fim": 18.0,
+    "segura": 0.2
+   },
+   {
+    "raw": "v5",
+    "ini": 4.6,
+    "fim": 8.25,
+    "segura": 1.2
+   },
+   {
+    "raw": "v5",
+    "ini": 8.25,
+    "fim": 8.8,
+    "segura": 0.3
+   },
+   {
+    "raw": "v2",
+    "ini": 1.6,
+    "fim": 5.0,
+    "segura": 0.4
+   },
+   {
+    "raw": "v6",
+    "ini": 9.4,
+    "fim": 14.2,
+    "segura": 0.4
+   },
+   {
+    "raw": "v7",
+    "ini": 0,
+    "fim": 2.3,
+    "segura": 0.5
+   }
+  ],
+  "falas": [
+   {
+    "id": "v0b",
+    "corte": 0,
+    "em": 3.85,
+    "legenda": "Gol de cavadinha!",
+    "audio": "nar/v0b.wav"
+   },
+   {
+    "id": "v1d",
+    "corte": 2,
+    "em": 16.9,
+    "legenda": "Ih! Ficou esperando no meio. Esse goleiro aprende.",
+    "audio": "nar/v1d.wav"
+   },
+   {
+    "id": "v0j",
+    "corte": 4,
+    "em": 4.65,
+    "legenda": "E cada gol vale ponto pro seu time.",
+    "audio": "nar/v0j.wav"
+   },
+   {
+    "id": "v0d",
+    "corte": 4,
+    "em": 7.98,
+    "legenda": "No ângulo!",
+    "audio": "nar/v0d.wav"
+   },
+   {
+    "id": "v0e",
+    "corte": 6,
+    "em": 1.7,
+    "legenda": "Pergunta de boleiro…",
+    "audio": "nar/v0e.wav"
+   },
+   {
+    "id": "v0f",
+    "corte": 6,
+    "em": 4.05,
+    "legenda": "Acertou!",
+    "audio": "nar/v0f.wav"
+   },
+   {
+    "id": "v0g",
+    "corte": 7,
+    "em": 9.45,
+    "legenda": "O Time do Dia: um clube secreto…",
+    "audio": "nar/v0g.wav"
+   },
+   {
+    "id": "v0h",
+    "corte": 7,
+    "em": 12.55,
+    "legenda": "Achou!",
+    "audio": "nar/v0h.wav"
+   },
+   {
+    "id": "v0k",
+    "corte": 8,
+    "em": 0.1,
+    "legenda": "É o Guerra de Torcidas. Escolhe o seu time!",
+    "audio": "nar/v0k.wav"
+   }
+  ]
+ },
  "v1": {
   "titulo": "CAVADINHA 2 VEZES?",
   "bora": "nar/bora.wav",
@@ -6,8 +152,14 @@
    {
     "raw": "v1",
     "ini": 0.2,
+    "fim": 3.95,
+    "segura": 1.6
+   },
+   {
+    "raw": "v1",
+    "ini": 3.95,
     "fim": 4.4,
-    "segura": 0.6
+    "segura": 0.2
    },
    {
     "raw": "v1",
@@ -18,14 +170,26 @@
    {
     "raw": "v1",
     "ini": 14.6,
+    "fim": 17.15,
+    "segura": 1.6
+   },
+   {
+    "raw": "v1",
+    "ini": 17.15,
     "fim": 18.0,
-    "segura": 1.2
+    "segura": 0.2
    },
    {
     "raw": "v1",
     "ini": 23.1,
+    "fim": 26.3,
+    "segura": 1.6
+   },
+   {
+    "raw": "v1",
+    "ini": 26.3,
     "fim": 26.9,
-    "segura": 1.0
+    "segura": 0.3
    }
   ],
   "falas": [
@@ -45,251 +209,31 @@
    },
    {
     "id": "v1c",
-    "corte": 1,
+    "corte": 2,
     "em": 13.3,
     "legenda": "Repete a dose… será que cola de novo?",
     "audio": "nar/v1c.wav"
    },
    {
     "id": "v1d",
-    "corte": 2,
+    "corte": 3,
     "em": 16.9,
     "legenda": "Ih! Ficou esperando no meio. Esse goleiro aprende.",
     "audio": "nar/v1d.wav"
    },
    {
     "id": "v1e",
-    "corte": 3,
+    "corte": 5,
     "em": 23.2,
     "legenda": "Então muda o canto…",
     "audio": "nar/v1e.wav"
    },
    {
     "id": "v1f",
-    "corte": 3,
+    "corte": 5,
     "em": 26.1,
     "legenda": "Gol! Cada gol vai pro placar da sua torcida.",
     "audio": "nar/v1f.wav"
-   }
-  ]
- },
- "v3": {
-  "titulo": "O GOLEIRO APRENDE",
-  "bora": "nar/bora.wav",
-  "cortes": [
-   {
-    "raw": "v3",
-    "ini": 0.2,
-    "fim": 4.4,
-    "segura": 0.5
-   },
-   {
-    "raw": "v3",
-    "ini": 13.2,
-    "fim": 17.5,
-    "segura": 0.5
-   },
-   {
-    "raw": "v3",
-    "ini": 26.2,
-    "fim": 27.6,
-    "segura": 0.3
-   },
-   {
-    "raw": "v3",
-    "ini": 27.6,
-    "fim": 31.0,
-    "segura": 2.0
-   }
-  ],
-  "falas": [
-   {
-    "id": "v3a",
-    "corte": 0,
-    "em": 0.3,
-    "legenda": "Cavadinha uma vez…",
-    "audio": "nar/v3a.wav"
-   },
-   {
-    "id": "v3b",
-    "corte": 0,
-    "em": 3.85,
-    "legenda": "Gol!",
-    "audio": "nar/v3b.wav"
-   },
-   {
-    "id": "v3c",
-    "corte": 1,
-    "em": 13.3,
-    "legenda": "Duas vezes…",
-    "audio": "nar/v3c.wav"
-   },
-   {
-    "id": "v3d",
-    "corte": 1,
-    "em": 16.9,
-    "legenda": "Gol de novo!",
-    "audio": "nar/v3d.wav"
-   },
-   {
-    "id": "v3e",
-    "corte": 2,
-    "em": 26.3,
-    "legenda": "Três seguidas?",
-    "audio": "nar/v3e.wav"
-   },
-   {
-    "id": "v3f",
-    "corte": 3,
-    "em": 29.95,
-    "legenda": "Tava esperando! A cada cavadinha, ele fica mais no meio.",
-    "audio": "nar/v3f.wav"
-   }
-  ]
- },
- "v4": {
-  "titulo": "O ÚLTIMO PÊNALTI",
-  "bora": "nar/bora.wav",
-  "cortes": [
-   {
-    "raw": "v4",
-    "ini": 27.7,
-    "fim": 29.4,
-    "segura": 0.3
-   },
-   {
-    "raw": "v4",
-    "ini": 29.4,
-    "fim": 31.7,
-    "segura": 0.6
-   },
-   {
-    "raw": "v4",
-    "ini": 33.4,
-    "fim": 36.4,
-    "segura": 0.5
-   },
-   {
-    "raw": "v4",
-    "ini": 36.9,
-    "fim": 38.5,
-    "segura": 0.3
-   },
-   {
-    "raw": "v4",
-    "ini": 38.5,
-    "fim": 40.8,
-    "segura": 0.5
-   },
-   {
-    "raw": "v4",
-    "ini": 42.6,
-    "fim": 46.1,
-    "segura": 1.5
-   }
-  ],
-  "falas": [
-   {
-    "id": "v4a",
-    "corte": 0,
-    "em": 27.8,
-    "legenda": "3 a 2 pro Flamengo. Se fizer, encaminha…",
-    "audio": "nar/v4a.wav"
-   },
-   {
-    "id": "v4b",
-    "corte": 1,
-    "em": 30.7,
-    "legenda": "Pegou!",
-    "audio": "nar/v4b.wav"
-   },
-   {
-    "id": "v4c",
-    "corte": 2,
-    "em": 35.5,
-    "legenda": "Empatou: 3 a 3.",
-    "audio": "nar/v4c.wav"
-   },
-   {
-    "id": "v4d",
-    "corte": 3,
-    "em": 37.0,
-    "legenda": "Tudo de novo nos pés…",
-    "audio": "nar/v4d.wav"
-   },
-   {
-    "id": "v4e",
-    "corte": 4,
-    "em": 39.85,
-    "legenda": "Gol! 4 a 3! Agora é você no gol.",
-    "audio": "nar/v4e.wav"
-   },
-   {
-    "id": "v4f",
-    "corte": 5,
-    "em": 44.7,
-    "legenda": "PEGOU! Se domingo for pros pênaltis, treina aqui antes.",
-    "audio": "nar/v4f.wav"
-   }
-  ]
- },
- "v5": {
-  "titulo": "FALTA COM BARREIRA",
-  "bora": "nar/bora.wav",
-  "cortes": [
-   {
-    "raw": "v5",
-    "ini": 0.2,
-    "fim": 2.1,
-    "segura": 0.3
-   },
-   {
-    "raw": "v5",
-    "ini": 2.1,
-    "fim": 4.0,
-    "segura": 1.0
-   },
-   {
-    "raw": "v5",
-    "ini": 4.6,
-    "fim": 6.6,
-    "segura": 0.3
-   },
-   {
-    "raw": "v5",
-    "ini": 6.6,
-    "fim": 9.2,
-    "segura": 1.2
-   }
-  ],
-  "falas": [
-   {
-    "id": "v5a",
-    "corte": 0,
-    "em": 0.25,
-    "legenda": "Falta perigosa, barreira armada…",
-    "audio": "nar/v5a.wav"
-   },
-   {
-    "id": "v5b",
-    "corte": 1,
-    "em": 2.95,
-    "legenda": "Na barreira! Calma, tem mais duas.",
-    "audio": "nar/v5b.wav"
-   },
-   {
-    "id": "v5c",
-    "corte": 2,
-    "em": 4.7,
-    "legenda": "Agora por cima…",
-    "audio": "nar/v5c.wav"
-   },
-   {
-    "id": "v5d",
-    "corte": 3,
-    "em": 7.98,
-    "legenda": "No ângulo! +42 pro Coritiba!",
-    "audio": "nar/v5d.wav"
    }
   ]
  },
@@ -395,6 +339,277 @@
     "legenda": "Maracanã! E aí… para ou segue?",
     "audio": "nar/v2e.wav"
    }
+  ],
+  "recorte_topo": 447,
+  "cama": true
+ },
+ "v3": {
+  "titulo": "O GOLEIRO APRENDE",
+  "bora": "nar/bora.wav",
+  "cortes": [
+   {
+    "raw": "v3",
+    "ini": 0.2,
+    "fim": 3.98,
+    "segura": 1.4
+   },
+   {
+    "raw": "v3",
+    "ini": 3.98,
+    "fim": 4.4,
+    "segura": 0.2
+   },
+   {
+    "raw": "v3",
+    "ini": 13.2,
+    "fim": 16.95,
+    "segura": 1.4
+   },
+   {
+    "raw": "v3",
+    "ini": 16.95,
+    "fim": 17.5,
+    "segura": 0.2
+   },
+   {
+    "raw": "v3",
+    "ini": 26.2,
+    "fim": 27.6,
+    "segura": 0.3
+   },
+   {
+    "raw": "v3",
+    "ini": 27.6,
+    "fim": 30.25,
+    "segura": 1.8
+   },
+   {
+    "raw": "v3",
+    "ini": 30.25,
+    "fim": 31.0,
+    "segura": 0.5
+   }
+  ],
+  "falas": [
+   {
+    "id": "v3a",
+    "corte": 0,
+    "em": 0.3,
+    "legenda": "Cavadinha uma vez…",
+    "audio": "nar/v3a.wav"
+   },
+   {
+    "id": "v3b",
+    "corte": 0,
+    "em": 3.85,
+    "legenda": "Gol!",
+    "audio": "nar/v3b.wav"
+   },
+   {
+    "id": "v3c",
+    "corte": 2,
+    "em": 13.3,
+    "legenda": "Duas vezes…",
+    "audio": "nar/v3c.wav"
+   },
+   {
+    "id": "v3d",
+    "corte": 2,
+    "em": 16.9,
+    "legenda": "Gol de novo!",
+    "audio": "nar/v3d.wav"
+   },
+   {
+    "id": "v3e",
+    "corte": 4,
+    "em": 26.3,
+    "legenda": "Três seguidas?",
+    "audio": "nar/v3e.wav"
+   },
+   {
+    "id": "v3f",
+    "corte": 5,
+    "em": 29.95,
+    "legenda": "Tava esperando! A cada cavadinha, ele fica mais no meio.",
+    "audio": "nar/v3f.wav"
+   }
+  ]
+ },
+ "v4": {
+  "titulo": "O ÚLTIMO PÊNALTI",
+  "bora": "nar/bora.wav",
+  "cortes": [
+   {
+    "raw": "v4",
+    "ini": 27.7,
+    "fim": 29.4,
+    "segura": 0.9
+   },
+   {
+    "raw": "v4",
+    "ini": 29.4,
+    "fim": 30.9,
+    "segura": 1.5
+   },
+   {
+    "raw": "v4",
+    "ini": 30.9,
+    "fim": 31.35,
+    "segura": 0.2
+   },
+   {
+    "raw": "v4",
+    "ini": 33.4,
+    "fim": 35.62,
+    "segura": 1.5
+   },
+   {
+    "raw": "v4",
+    "ini": 35.62,
+    "fim": 36.05,
+    "segura": 0.2
+   },
+   {
+    "raw": "v4",
+    "ini": 36.9,
+    "fim": 38.5,
+    "segura": 0.3
+   },
+   {
+    "raw": "v4",
+    "ini": 38.5,
+    "fim": 40.0,
+    "segura": 1.5
+   },
+   {
+    "raw": "v4",
+    "ini": 40.0,
+    "fim": 40.45,
+    "segura": 0.3
+   },
+   {
+    "raw": "v4",
+    "ini": 42.6,
+    "fim": 45.4,
+    "segura": 0.8
+   }
+  ],
+  "falas": [
+   {
+    "id": "v4a",
+    "corte": 0,
+    "em": 27.8,
+    "legenda": "3 a 2 pro Flamengo. Se fizer, encaminha…",
+    "audio": "nar/v4a.wav"
+   },
+   {
+    "id": "v4e2",
+    "corte": 3,
+    "em": 33.5,
+    "legenda": "Agora é você no gol.",
+    "audio": "nar/v4e2.wav"
+   },
+   {
+    "id": "v4c",
+    "corte": 3,
+    "em": 35.5,
+    "legenda": "Empatou: 3 a 3.",
+    "audio": "nar/v4c.wav"
+   },
+   {
+    "id": "v4d",
+    "corte": 5,
+    "em": 37.0,
+    "legenda": "Tudo de novo nos pés…",
+    "audio": "nar/v4d.wav"
+   },
+   {
+    "id": "v4e1",
+    "corte": 6,
+    "em": 39.85,
+    "legenda": "Gol! 4 a 3!",
+    "audio": "nar/v4e1.wav"
+   },
+   {
+    "id": "v4f1",
+    "corte": 8,
+    "em": 44.7,
+    "legenda": "PEGOU!",
+    "audio": "nar/v4f1.wav"
+   }
+  ],
+  "cama": true
+ },
+ "v5": {
+  "titulo": "FALTA COM BARREIRA",
+  "bora": "nar/bora.wav",
+  "cortes": [
+   {
+    "raw": "v5",
+    "ini": 0.2,
+    "fim": 2.1,
+    "segura": 0.3
+   },
+   {
+    "raw": "v5",
+    "ini": 2.1,
+    "fim": 3.3,
+    "segura": 1.5
+   },
+   {
+    "raw": "v5",
+    "ini": 3.3,
+    "fim": 4.0,
+    "segura": 0.2
+   },
+   {
+    "raw": "v5",
+    "ini": 4.6,
+    "fim": 6.6,
+    "segura": 0.3
+   },
+   {
+    "raw": "v5",
+    "ini": 6.6,
+    "fim": 8.25,
+    "segura": 1.5
+   },
+   {
+    "raw": "v5",
+    "ini": 8.25,
+    "fim": 9.2,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "v5a",
+    "corte": 0,
+    "em": 0.25,
+    "legenda": "Falta perigosa, barreira armada…",
+    "audio": "nar/v5a.wav"
+   },
+   {
+    "id": "v5b",
+    "corte": 1,
+    "em": 2.95,
+    "legenda": "Na barreira! Calma, tem mais duas.",
+    "audio": "nar/v5b.wav"
+   },
+   {
+    "id": "v5c",
+    "corte": 3,
+    "em": 4.7,
+    "legenda": "Agora por cima…",
+    "audio": "nar/v5c.wav"
+   },
+   {
+    "id": "v5d",
+    "corte": 4,
+    "em": 7.98,
+    "legenda": "No ângulo! +42 pro Coritiba!",
+    "audio": "nar/v5d.wav"
+   }
   ]
  },
  "v6": {
@@ -428,7 +643,7 @@
    {
     "raw": "v6",
     "ini": 1.4,
-    "fim": 3.0,
+    "fim": 3.4,
     "segura": 0.8
    },
    {
@@ -440,7 +655,7 @@
    {
     "raw": "v6",
     "ini": 7.0,
-    "fim": 9.5,
+    "fim": 9.8,
     "segura": 0.8
    },
    {
@@ -486,7 +701,8 @@
     "legenda": "Achou! Fortaleza, no 4º chute. Amanhã tem outro.",
     "audio": "nar/v6e.wav"
    }
-  ]
+  ],
+  "cama": true
  },
  "v7": {
   "titulo": "DO LINK AO 1º GOL",
@@ -501,7 +717,7 @@
    {
     "raw": "v7",
     "ini": 2.6,
-    "fim": 4.8,
+    "fim": 4.7,
     "segura": 0.3
    },
    {
@@ -542,137 +758,11 @@
    {
     "id": "v7d",
     "corte": 3,
-    "em": 8.05,
+    "em": 8.25,
     "legenda": "Gol! Pronto: já tá jogando pela sua torcida.",
     "audio": "nar/v7d.wav"
    }
-  ]
- },
- "v0": {
-  "titulo": "JOGO DE FUTEBOL GRÁTIS",
-  "bora": "nar/bora.wav",
-  "sons_extra": {
-   "v2": [
-    [
-     "somTorcida",
-     [
-      "festa"
-     ],
-     4.0
-    ]
-   ],
-   "v6": [
-    [
-     "somTorcida",
-     [
-      "festa"
-     ],
-     12.5
-    ]
-   ]
-  },
-  "cortes": [
-   {
-    "raw": "v1",
-    "ini": 0.2,
-    "fim": 1.7,
-    "segura": 0.3
-   },
-   {
-    "raw": "v1",
-    "ini": 1.7,
-    "fim": 4.4,
-    "segura": 0.3
-   },
-   {
-    "raw": "v5",
-    "ini": 4.6,
-    "fim": 8.8,
-    "segura": 0.4
-   },
-   {
-    "raw": "v2",
-    "ini": 0,
-    "fim": 5.0,
-    "segura": 0.4
-   },
-   {
-    "raw": "v6",
-    "ini": 9.4,
-    "fim": 14.2,
-    "segura": 0.4
-   },
-   {
-    "raw": "v7",
-    "ini": 0,
-    "fim": 2.6,
-    "segura": 0.5
-   }
   ],
-  "falas": [
-   {
-    "id": "v0a",
-    "corte": 0,
-    "em": 0.25,
-    "legenda": "Guerra de Torcidas: jogo de futebol grátis, direto no celular.",
-    "audio": "nar/v0a.wav"
-   },
-   {
-    "id": "v0b",
-    "corte": 1,
-    "em": 3.85,
-    "legenda": "Gol de cavadinha!",
-    "audio": "nar/v0b.wav"
-   },
-   {
-    "id": "v0c",
-    "corte": 2,
-    "em": 4.7,
-    "legenda": "Falta com barreira…",
-    "audio": "nar/v0c.wav"
-   },
-   {
-    "id": "v0d",
-    "corte": 2,
-    "em": 7.98,
-    "legenda": "No ângulo!",
-    "audio": "nar/v0d.wav"
-   },
-   {
-    "id": "v0e",
-    "corte": 3,
-    "em": 0.1,
-    "legenda": "Pergunta de boleiro…",
-    "audio": "nar/v0e.wav"
-   },
-   {
-    "id": "v0f",
-    "corte": 3,
-    "em": 4.05,
-    "legenda": "Acertou!",
-    "audio": "nar/v0f.wav"
-   },
-   {
-    "id": "v0g",
-    "corte": 4,
-    "em": 9.45,
-    "legenda": "O Time do Dia: um clube secreto…",
-    "audio": "nar/v0g.wav"
-   },
-   {
-    "id": "v0h",
-    "corte": 4,
-    "em": 12.55,
-    "legenda": "Achou!",
-    "audio": "nar/v0h.wav"
-   },
-   {
-    "id": "v0i",
-    "corte": 5,
-    "em": 0.1,
-    "legenda": "Escolhe o seu time: cada ponto vai pro placar da sua torcida, contra as rivais!",
-    "audio": "nar/v0i.wav"
-   }
-  ]
+  "cama": true
  }
 }

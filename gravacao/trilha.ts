@@ -34,6 +34,24 @@ function wav(buf: AudioBuffer): string {
     somTorcida: (x) => tocarTorcidaEm(a as unknown as AudioContext, x[0] as 'festa' | 'uuuh'),
     somApito: (x) => tocarApitoEm(a as unknown as AudioContext, !!x[0]),
     somLargada: () => tocarLargadaEm(a as unknown as AudioContext),
+    // Cama de torcida (montar2.py, "cama": true): o mesmo ruído filtrado em 900 Hz da "festa" do jogo, sustentado e bem
+    // baixo, pela sala do estádio. Serve só para os modos sem som não ficarem em silêncio digital entre as falas.
+    somCama: (x) => {
+      const dur = Number(x[0]) || duracao;
+      const n = Math.ceil(a.sampleRate * (dur + 0.5));
+      const buf = a.createBuffer(2, n, a.sampleRate);
+      for (let c = 0; c < 2; c++) {
+        const d = buf.getChannelData(c);
+        let b0 = 0, b1 = 0, b2 = 0;
+        for (let i = 0; i < n; i++) { const w = Math.random() * 2 - 1; b0 = 0.99765 * b0 + w * 0.099046; b1 = 0.963 * b1 + w * 0.2965164; b2 = 0.57 * b2 + w * 1.0526913; d[i] = (b0 + b1 + b2 + w * 0.1848) * 0.2; }
+      }
+      const src = a.createBufferSource(); src.buffer = buf;
+      const filtro = a.createBiquadFilter(); filtro.type = 'bandpass'; filtro.frequency.value = 900; filtro.Q.value = 0.6;
+      const g = a.createGain(); const t = a.currentTime;
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.1, t + 0.4);
+      for (let k = 1; 0.4 + k * 1.7 < dur; k++) g.gain.linearRampToValueAtTime(0.1 * (0.8 + 0.05 * ((k * 7) % 5)), t + 0.4 + k * 1.7); // respira devagar
+      src.connect(filtro).connect(g).connect(saidaComAmbiente(a)); src.start(t); src.stop(t + dur);
+    },
   };
   const grupos = new Map<number, Ev[]>();
   for (const ev of eventos) {

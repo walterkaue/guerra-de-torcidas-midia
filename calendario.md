@@ -48,7 +48,7 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | sex 04/12 | 18h | b10 | Cruzeiro | defesa | você no gol | B | ideia |
 | sex 04/12 | 21h | b11 | Mirassol | desafio por link | manda pro grupo e encara | B | ideia |
 | sáb 05/12 | 11h30 | b12 | Vitória | Prova | pergunta do Vitória | B | ideia |
-| 30/11 a 06/12 | já agendado\* | a6 | Flamengo × Fluminense | último pênalti | história nova: atrás, empata, decide | B | pronto |
+| 30/11 a 06/12 | já agendado\* | a6 | Flamengo × Fluminense | último pênalti | história nova: 3 a 2 na frente, perde a cobrança, o rival empata, faz o 4 a 3 e defende | B | pronto |
 | sáb 05/12 | 21h IG/TT · YT longo | b13 / L1 | Chapecoense · todos | Galeria e Carreira · longo "todos os modos" | | B | ideia |
 | dom 06/12 | 11h30 | b14 | Bragantino | desafio por link | antes do jogo, manda o link | B | ideia |
 | dom 06/12 | 18h | b15 | Bahia × Vitória | pênalti de decisão | clássico na marca da cal | B | ideia |
@@ -61,6 +61,8 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | 14 a 21/12 | 3 por dia | d1–d24 | 3ª volta dos 20 | dias temáticos | | D | ideia |
 
 \* Os 8 vídeos do lote antigo (a0 a a7) já estão agendados no Buffer (22 posts, horários no `claude/divulgacao-redes.md` §7 da base do Chat): o vídeo de cada post é trocado pela versão narrada, sem mudar o horário. Os outros posts entram nos horários livres do dia.
+
+**Lote A ajustado em 29/11 (noite):** os 8 vídeos `-n` foram remontados pelo parecer de direção (pausa no balão, moldura, cartão de 2,5 s, apresentação nova que abre no gol; detalhes no `gravacao/LEIA.md`). Seguem como `pronto`: aguardam o ok do Kauê, e o Buffer continua com as versões antigas até lá. Na troca, entram na legenda "Voz: ElevenLabs (elevenlabs.io)" e o selo de IA.
 
 ## Contagem por time (meta: 3 até 21/12)
 

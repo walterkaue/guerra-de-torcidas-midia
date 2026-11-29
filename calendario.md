@@ -29,13 +29,13 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 
 | Dia | Hora | Id | Time(s) | Modo | Gancho | Lote | Status |
 |---|---|---|---|---|---|---|---|
-| 30/11 a 06/12 | já agendado\* | a1 | (Fortaleza, resposta de 24/11) | Time do Dia | adivinhe o time em 6 chutes | A | roteiro |
-| 30/11 a 06/12 | já agendado\* | a2 | — | Prova | 3 segundos pra pensar | A | roteiro |
-| 30/11 a 06/12 | já agendado\* | a0 | vários | apresentação (~30 s) | cada gol vai pro placar da sua torcida | A | roteiro |
-| 30/11 a 06/12 | já agendado\* | a5 | Coritiba | falta com barreira | na barreira, depois no ângulo | A | roteiro |
-| 30/11 a 06/12 | já agendado\* | a3 | São Paulo | cavadinha | o goleiro aprende | A | roteiro |
-| 30/11 a 06/12 | já agendado\* | a7 | Internacional | como jogar | do link ao 1º gol | A | roteiro |
-| 30/11 a 06/12 | já agendado\* | a4 | Corinthians | goleiro aprende | 3 cavadinhas, a 3ª ele encaixa | A | roteiro |
+| 30/11 a 06/12 | já agendado\* | a1 | (Fortaleza, resposta de 24/11) | Time do Dia | adivinhe o time em 6 chutes | A | pronto |
+| 30/11 a 06/12 | já agendado\* | a2 | — | Prova | 3 segundos pra pensar | A | pronto |
+| 30/11 a 06/12 | já agendado\* | a0 | vários | apresentação (~30 s) | cada gol vai pro placar da sua torcida | A | pronto |
+| 30/11 a 06/12 | já agendado\* | a5 | Coritiba | falta com barreira | na barreira, depois no ângulo | A | pronto |
+| 30/11 a 06/12 | já agendado\* | a3 | São Paulo | cavadinha | o goleiro aprende | A | pronto |
+| 30/11 a 06/12 | já agendado\* | a7 | Internacional | como jogar | do link ao 1º gol | A | pronto |
+| 30/11 a 06/12 | já agendado\* | a4 | Corinthians | goleiro aprende | 3 cavadinhas, a 3ª ele encaixa | A | pronto |
 | ter 01/12 | 18h | b1 | Botafogo | cara a cara | o modo que ninguém viu ainda | A | ideia |
 | ter 01/12 | 21h | b2 | Vasco | Tabela da semana | como a sua torcida pontua | A | ideia |
 | qua 02/12 | 11h30 | b3 | Bahia | Prova | pergunta do Bahia (sem nome de pessoa) | B | ideia |
@@ -48,7 +48,7 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | sex 04/12 | 18h | b10 | Cruzeiro | defesa | você no gol | B | ideia |
 | sex 04/12 | 21h | b11 | Mirassol | desafio por link | manda pro grupo e encara | B | ideia |
 | sáb 05/12 | 11h30 | b12 | Vitória | Prova | pergunta do Vitória | B | ideia |
-| 30/11 a 06/12 | já agendado\* | a6 | Flamengo × Fluminense | último pênalti | história nova: atrás, empata, decide | B | roteiro |
+| 30/11 a 06/12 | já agendado\* | a6 | Flamengo × Fluminense | último pênalti | história nova: atrás, empata, decide | B | pronto |
 | sáb 05/12 | 21h IG/TT · YT longo | b13 / L1 | Chapecoense · todos | Galeria e Carreira · longo "todos os modos" | | B | ideia |
 | dom 06/12 | 11h30 | b14 | Bragantino | desafio por link | antes do jogo, manda o link | B | ideia |
 | dom 06/12 | 18h | b15 | Bahia × Vitória | pênalti de decisão | clássico na marca da cal | B | ideia |

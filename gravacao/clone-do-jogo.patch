@@ -1,0 +1,136 @@
+diff --git a/src/dev/penaltiFalso.ts b/src/dev/penaltiFalso.ts
+index 9cf5366..c7b7ac3 100644
+--- a/src/dev/penaltiFalso.ts
++++ b/src/dev/penaltiFalso.ts
+@@ -17,7 +17,7 @@
+ 
+ import { sementeNova } from '../jogo/aleatorio';
+ import { bonecoFalsoDeQuemChamou, timeFalsoDeQuemChamou } from './bonecoDeCampoFalso'; // o boneco falso em campo (&boneco=, &semBoneco, &emCampo=0, &chamouBoneco=, &chamouSemBoneco)
+-import { resolverCobrancaDaRegra, simularPartida, sortearSementes, type Gestos } from '../jogo/penaltis';
++import { resolverCobrancaDaRegra, resolverDefesa, simularPartida, sortearSementes, type Gestos } from '../jogo/penaltis';
+ import { jogarLance, type Lance } from '../jogo/penaltisLance';
+ import { DISPUTAS } from '../dados/disputas';
+ import { golsDaDisputa } from '../jogo/lancesTextos';
+@@ -39,6 +39,8 @@ const x1Livre = new URLSearchParams(location.search).has('x1Livre');
+ const disputaDoX1 = (): string | null => (x1Livre ? null : (new URLSearchParams(location.search).get('disputa') ?? DISPUTAS[0]?.id ?? null));
+ const motor2 = new URLSearchParams(location.search).get('motor') === '2';
+ const jeitoForcado = new URLSearchParams(location.search).get('jeito');
++// GRAVACAO-REDES (só no clone do Chat, nunca no repositório): &jeitos=limpo,encaixou,limpo força o jeito por cobrança.
++const jeitosPorCobranca = (new URLSearchParams(location.search).get('jeitos') ?? '').split(',').filter(Boolean);
+ 
+ let estado: {
+   semente: { cobrancas: number[]; defesas: number[] };
+@@ -90,10 +92,11 @@ export async function lancePenalti(_id: string, lance: Lance): Promise<LanceDoSe
+   await espera();
+   const e = estado!;
+   if (++e.lances === caiNoLance) throw new ErroServidor('tempo_esgotado');
+-  if (jeitoForcado && lance.tipo === 'cobranca') {
++  const jeitoDoLance = lance.tipo === 'cobranca' ? (jeitosPorCobranca[e.gestos.cobrancas.length] ?? jeitoForcado) : null;
++  if (jeitoDoLance && jeitoDoLance !== '-' && lance.tipo === 'cobranca') {
+     const i = e.gestos.cobrancas.length;
+     for (let s = 1; s < 50_000; s++) {
+-      if (resolverCobrancaDaRegra(s, i, lance.gesto, e.dificuldade, tabela(), e.gestos.cobrancas).jeito !== jeitoForcado) continue;
++      if (resolverCobrancaDaRegra(s, i, lance.gesto, e.dificuldade, tabela(), e.gestos.cobrancas).jeito !== jeitoDoLance) continue;
+       e.semente.cobrancas[i] = s;
+       break;
+     }
+@@ -125,3 +128,14 @@ export async function fecharPartida(_id: string, gestos: Gestos): Promise<Fecham
+     restantesHoje: 6,
+   };
+ }
++
++// GRAVACAO-REDES: a zona em que a pessoa defenderia (ou não) a próxima defesa, pela semente da partida falsa.
++(window as unknown as Record<string, unknown>).__falso = {
++  zonaPara(desfecho: 'defesa' | 'gol'): number | null {
++    const e = estado;
++    if (!e) return null;
++    const i = e.gestos.defesas.length;
++    for (const z of [0, 1, 2, 3, 4, 5]) if (resolverDefesa(e.semente.defesas[i], i, z, e.dificuldade, undefined, tabela()).desfecho === desfecho) return z;
++    return null;
++  },
++};
+diff --git a/src/dev/provaFalsa.ts b/src/dev/provaFalsa.ts
+index 07f19db..7cff914 100644
+--- a/src/dev/provaFalsa.ts
++++ b/src/dev/provaFalsa.ts
+@@ -48,7 +48,11 @@ function pergunta(): PerguntaProva {
+   const n = e.atual + 1;
+   e.alternativas = [0, 1, 2, 3].sort(() => Math.random() - 0.5).map((idx) => ({ id: Math.random().toString(36).slice(2, 8), idx }));
+   e.removidas = [];
+-  const textos = ['Certa', 'Errada um', 'Errada dois', 'Errada três com texto bem maior'];
++  // GRAVACAO-REDES (só no clone do Chat): &real=<texto|certa|errada1|errada2|errada3|clube> põe uma pergunta de verdade na 1ª.
++  const real = new URLSearchParams(location.search).get(n === 1 ? 'real' : `real${n}`)?.split('|');
++  const textos = real ? real.slice(1, 5) : ['Certa', 'Errada um', 'Errada dois', 'Errada três com texto bem maior'];
++  if (real)
++    return { numero: n, degrau: DEGRAU_DA_POSICAO[e.atual], clube: real[5] ?? 'geral', texto: real[0], alternativas: e.alternativas.map((a) => ({ id: a.id, texto: textos[a.idx] })), segundos: SEGUNDOS, levar: pontosDosPassos(e.passos), erros: contarErros(e.passos), ajudasUsadas: AJUDAS.filter((a) => e.ajudas.has(a)) };
+   return {
+     numero: n,
+     degrau: DEGRAU_DA_POSICAO[e.atual],
+diff --git a/src/jogo/som.ts b/src/jogo/som.ts
+index 45c9f7b..0c11ad8 100644
+--- a/src/jogo/som.ts
++++ b/src/jogo/som.ts
+@@ -187,6 +187,7 @@ export function tocarChuteEm(a: AudioContext): void {
+ }
+ 
+ export function somChute(): void {
++  (globalThis as unknown as { __somLog?: unknown[] }).__somLog?.push(['somChute', [], performance.now()]); // GRAVACAO-REDES
+   const a = audio();
+   if (a) tocarChuteEm(a);
+ }
+@@ -202,6 +203,7 @@ export function tocarRedeEm(a: AudioContext): void {
+ }
+ 
+ export function somRede(): void {
++  (globalThis as unknown as { __somLog?: unknown[] }).__somLog?.push(['somRede', [], performance.now()]); // GRAVACAO-REDES
+   const a = audio();
+   if (!a) return;
+   if (bufferRede) tocarRedeEm(a);
+@@ -258,6 +260,7 @@ export function tocarTraveEm(a: AudioContext): void {
+ }
+ 
+ export function somTrave(): void {
++  (globalThis as unknown as { __somLog?: unknown[] }).__somLog?.push(['somTrave', [], performance.now()]); // GRAVACAO-REDES
+   const a = audio();
+   if (a) tocarTraveEm(a);
+ }
+@@ -317,6 +320,7 @@ export function tocarDefesaEm(a: AudioContext, jeito: JeitoDefesa): void {
+ }
+ 
+ export function somDefesa(jeito: JeitoDefesa): void {
++  (globalThis as unknown as { __somLog?: unknown[] }).__somLog?.push(['somDefesa', [jeito], performance.now()]); // GRAVACAO-REDES
+   const a = audio();
+   if (a) tocarDefesaEm(a, jeito);
+ }
+@@ -359,6 +363,7 @@ export function tocarBarreiraEm(a: AudioContext): void {
+ }
+ 
+ export function somBarreira(): void {
++  (globalThis as unknown as { __somLog?: unknown[] }).__somLog?.push(['somBarreira', [], performance.now()]); // GRAVACAO-REDES
+   const a = audio();
+   if (a) tocarBarreiraEm(a);
+ }
+@@ -515,6 +520,7 @@ export function tocarTorcidaEm(a: AudioContext, intensidade: 'festa' | 'uuuh'):
+ 
+ /** Barulho de torcida: a festa (gol, defesa, acerto) ou o "ôôô" que desce (erro, gol sofrido). */
+ export function somTorcida(intensidade: 'festa' | 'uuuh'): void {
++  (globalThis as unknown as { __somLog?: unknown[] }).__somLog?.push(['somTorcida', [intensidade], performance.now()]); // GRAVACAO-REDES
+   const a = audio();
+   if (a) tocarTorcidaEm(a, intensidade);
+ }
+@@ -766,6 +772,7 @@ export function tocarApitoEm(a: AudioContext, longo = false): void {
+ }
+ 
+ export function somApito(longo = false): void {
++  (globalThis as unknown as { __somLog?: unknown[] }).__somLog?.push(['somApito', [longo], performance.now()]); // GRAVACAO-REDES
+   const a = audio();
+   if (a) tocarApitoEm(a, longo);
+ }
+@@ -779,6 +786,7 @@ export function tocarLargadaEm(a: AudioContext): void {
+ export const LARGADA_LIGADA = true;
+ 
+ export function somLargada(): void {
++  (globalThis as unknown as { __somLog?: unknown[] }).__somLog?.push(['somLargada', [], performance.now()]); // GRAVACAO-REDES
+   if (!LARGADA_LIGADA) return;
+   const a = audio();
+   if (a) tocarLargadaEm(a);

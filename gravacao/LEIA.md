@@ -79,3 +79,12 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Regras:** tudo que importa entre y 240 e 1680 (recorte 3:4 da grade do Instagram e do TikTok); chamada curta que promete e não repete a legenda; selo só quando o número não aparece no próprio quadro; capa de pergunta não mostra a resposta.
     - **Buffer:** vídeo `-c` com `metadata.thumbnailOffset: 100` no Instagram e no TikTok; no YouTube não há escolha de capa pelo Buffer (o 1º quadro já ajuda). Reel já publicado: só o Kauê troca a capa, no app (⋯ → Editar → Editar capa → da galeria).
     - Conferir sempre a folha das capas no recorte 3:4 antes de subir (`capas/grade.png`).
+
+## Série "Lembra desse?" (30/11)
+
+18. **Lembra desse? (decisão do Kauê em 30/11, 14h32; regras completas em `claude/serie-lembra-desse.md`, na base do Chat).** O lance histórico do catálogo (`dados/lances/lote-*.csv` do repositório do jogo) recriado no jogo, para o torcedor daquele time reviver o momento e tentar carimbar.
+    - **Cadência:** terça, quinta e domingo às 18h, a partir de 06/12; time sempre diferente (os 19 da série antes de repetir; Chapecoense fora, porque os lances dela são da campanha de 2016).
+    - **Vídeo:** `lances_rec.py` abrindo o lance pelo título; **o título do lance fica visível na moldura** (antes ficava escondido) se não citar competição; se citar ("A falta da Recopa", "da Copa do Brasil", "da Sul-Americana", "da primeira Libertadores"), a moldura usa a chamada própria do `serie-lembra-desse.md`. A ficha (com nomes) nunca aparece. Nos primeiros 2 s, **placa de época** sobre o lance armado: data · estádio · minuto (só o que a ficha diz; placar só o final). Fecho: a tentativa que **carimba** (gol no mesmo lugar do gol de verdade, +8); pode haver uma tentativa errada antes. Cartão final de sempre.
+    - **Som:** **sem voz por padrão** (som do jogo e fundo de torcida), para caber nos créditos (rotina diária, D4); 1 fala curta só quando sobrar crédito no mês (o LD1 tem). Sem voz, a legenda não leva "Voz: ElevenLabs" e o post não leva selo de IA.
+    - **Capa:** rota B com a etiqueta "LEMBRA DESSE?" e a chamada do lance (item 17).
+    - **Legenda:** modelo de 4 blocos do `serie-lembra-desse.md` (memória, sentimento, desafio de carimbar, pergunta para comentário), só com fatos da ficha, sem nome de pessoa nem de competição. Arquivo `legendas/ld<n>.md`.

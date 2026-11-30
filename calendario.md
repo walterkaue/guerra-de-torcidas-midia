@@ -9,6 +9,7 @@
 - **Fase 2, Rodada das torcidas (06 a 21/12):** cada post é de um time, variando o modo e o gancho. Meta: **3 aparições de cada um dos 20 times** até 21/12 (o clássico conta para os dois). Palmeiras e Grêmio só depois da final de 06/12.
 - **Fase 3, Dias temáticos (a partir de 14/12):** seg pênaltis, ter faltas, qua Prova, qui cara a cara, sex defesa e desafio, sáb clássicos, dom tabela da semana. Os times seguem girando dentro do tema.
 - **Narração:** a voz do Narrador (ElevenLabs, plano Free): fala curta, até ~220 caracteres por vídeo curto; os sons do jogo ficam por baixo; a legenda da fala substitui a faixa. **Free exige crédito:** "Voz: ElevenLabs (elevenlabs.io)" na legenda e na descrição do YouTube. Selo de IA nos três.
+- **Série "Lembra desse?" (30/11, 14h32, decisão do Kauê):** 3 por semana (terça, quinta e domingo, 18h, a partir de dom 06/12), sempre um time diferente, até passar pelos 19 da série antes de repetir (a Chapecoense fica fora: os lances dela são da campanha de 2016). É o lance histórico do catálogo recriado no jogo, com a memória do lance real na placa, na capa e na legenda, para emocionar a torcida daquele time e puxar comentário; o fecho é o desafio de carimbar (+8). Sem nome de pessoa e sem nome de competição (título do lance que cita competição vira chamada própria); a ficha não aparece. Regras completas, ordem dos times e modelo de legenda: `claude/serie-lembra-desse.md` (base do Chat) e `gravacao/LEIA.md`, item 18.
 - **Capa (30/11, rota B aprovada pelo Kauê):** todo vídeo começa com a capa por 0,3 s (arquivo `v/<nome>-c.mp4`; o `-n` é a versão sem capa e não vai mais para o Buffer). Moldura fixa: etiqueta do jogo (PÊNALTI, FALTA, CARA A CARA, PROVA DE BOLEIRO, TIME DO DIA…), chamada de 2 linhas (branco + amarelo), faixa amarela inclinada e o lance embaixo; tudo que importa dentro do recorte 3:4 (y 240 a 1680). Ao agendar no Buffer: `assets` com `metadata.thumbnailOffset: 100` no Instagram e no TikTok (o YouTube não aceita escolher a capa pelo Buffer). Como fazer: `gravacao/LEIA.md`, item 17.
 - **Nunca:** número inventado (tabela só com dado real), nome de pessoa real, nome de competição, escudo, Palpite. Tela da Casa sem as fichas com nome de jogador. Checklist de tom do `docs/narrador.md` em toda legenda e narração.
 
@@ -52,13 +53,19 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | 30/11 a 06/12 | já agendado\* | a6 | Flamengo × Fluminense | último pênalti | história nova: 3 a 2 na frente, perde a cobrança, o rival empata, faz o 4 a 3 e defende | B | agendado |
 | sáb 05/12 | 21h IG/TT · YT longo | b13 / L1 | Chapecoense · todos | Galeria e Carreira · longo "todos os modos" | | B | ideia |
 | dom 06/12 | 11h30 | b14 | Bragantino | desafio por link | antes do jogo, manda o link | B | ideia |
-| dom 06/12 | 18h | b15 | Bahia × Vitória | pênalti de decisão | clássico na marca da cal | B | ideia |
+| dom 06/12 | 18h | LD1 | São Paulo | **Lembra desse?** falta (`sao-paulo-2011-gol-100`) | Gol 100 do goleiro: 27/03/2011, Barueri, 8' do 2º tempo, no ângulo, 2 a 1 no Corinthians; carimba no mesmo ângulo (+8). Legendas prontas em `legendas/ld1.md` | B | **roteiro e legenda aprovados** (30/11); gravar na quinta 03/12. IG e YouTube dom 18h; TikTok na semana de 07/12 |
 | dom 06/12 | 21h | b16 | todos | Tabela da semana | fecha hoje (número real) | B | ideia |
 | seg 07/12 | 11h30 | c1 | Palmeiras | pênalti | | C | ideia |
 | seg 07/12 | 18h | c2 | Grêmio | falta | | C | ideia |
 | seg 07/12 | 21h | c3 | todos | Tabela | zerou: semana nova (depende do A03) | C | ideia |
 | 08 a 13/12 | 3 por dia | c4–c21 | 2ª volta dos 20 (clássicos: Fla-Flu, Grenal, Atletiba, Majestoso, Dérbi) | todos os modos | | C | ideia |
+| ter 08/12 | 18h | LD2 | Flamengo | Lembra desse? (`flamengo-2019-virada-em-lima`) | A virada em Lima: nos acréscimos, de canhota, 2 a 1 no River Plate | C | ideia |
+| qui 10/12 | 18h | LD3 | Internacional | Lembra desse? (`internacional-1975-gol-iluminado`) | O Gol Iluminado: cabeçada no único pedaço de sol do campo, 1 a 0 no Cruzeiro | C | ideia |
 | sáb 12/12 | YT longo | L2 | — | longo "10 cavadinhas contra o goleiro que aprende" | | C | ideia |
+| dom 13/12 | 18h | LD4 | Vasco | Lembra desse? (`vasco-2000-virada-do-seculo`) | A Virada do Século: 3 a 0 contra e um a menos, 4 a 3 no Palmeiras aos 48 | C | ideia |
+| ter 15/12 | 18h | LD5 | Corinthians | Lembra desse? (`corinthians-1977-fim-do-jejum`) | O gol que acabou com o jejum: rebote aos 36, quase 23 anos depois | D | ideia |
+| qui 17/12 | 18h | LD6 | Atlético-MG | Lembra desse? (`atletico-mg-2013-a-cabecada-dos-penaltis`) | A cabeçada que levou aos pênaltis: 2 a 0 no Olimpia no fim do jogo | D | ideia |
+| dom 20/12 | 18h | LD7 | Botafogo | Lembra desse? (`botafogo-1989-gol-da-libertacao`) | O gol da libertação: 1 a 0 no Flamengo, 21 anos sem título | D | ideia |
 | 14 a 21/12 | 3 por dia | d1–d24 | 3ª volta dos 20 | dias temáticos | | D | ideia |
 
 \* Os 8 vídeos do lote A (a0 a a7) estão agendados no Buffer com a versão narrada (22 posts, horários no `claude/divulgacao-redes.md` §7 da base do Chat). Os outros posts entram nos horários livres do dia.
@@ -72,22 +79,22 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | Time | 1ª | 2ª | 3ª |
 |---|---|---|---|
 | Athletico-PR | b7 | | |
-| Atlético-MG | b4 | | |
-| Bahia | b3 | b15 | |
-| Botafogo | b1 | | |
+| Atlético-MG | b4 | LD6 | |
+| Bahia | b3 | | |
+| Botafogo | b1 | LD7 | |
 | Bragantino | b14 | | |
 | Chapecoense | b13 | | |
-| Corinthians | a4 | | |
+| Corinthians | a4 | LD5 | |
 | Coritiba | a5 | | |
 | Cruzeiro | b10 | | |
-| Flamengo | a6 | | |
+| Flamengo | a6 | LD2 | |
 | Fluminense | b6 | a6 | |
 | Grêmio | c2 | | |
-| Internacional | a7 | | |
+| Internacional | a7 | LD3 | |
 | Mirassol | b11 | | |
 | Palmeiras | c1 | | |
 | Remo | b8 | | |
 | Santos | b5 | | |
-| São Paulo | a3 | | |
-| Vasco | b2 | | |
-| Vitória | b12 | b15 | |
+| São Paulo | a3 | LD1 | |
+| Vasco | b2 | LD4 | |
+| Vitória | b12 | | |

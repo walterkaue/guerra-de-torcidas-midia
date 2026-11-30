@@ -29,3 +29,25 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     **Daqui em diante:** guardar aqui o bruto e o `.json` de cada gravação antes de fechar a conversa (cópia compacta: `ffmpeg -i bruto.mp4 -c:v libx264 -crf 12 -pix_fmt yuv444p -an brutos/<id>raw.mp4`). Sem eles, qualquer ajuste pede regravar ou reconstituir.
 11. Voz: 2 falas novas na apresentação (`v0j`, `v0k`; 112 créditos, um pedido, uma tomada). `v4e1`, `v4e2` e `v4f1` são recortes de falas que já existiam. A fala `v1d` é reaproveitada na apresentação.
 
+## Conferência e aprendizados do lote A (29 e 30/11)
+
+12. **Scripts de conferência** em `conferir/` (escritos no chat do ajuste; os caminhos estão fixos em `/home/claude/grav` e `/home/claude/work`: ajustar ao usar):
+    - `qa.py`: duração, formato, volume (LUFS), pico, silêncios, trechos sem voz e a posição do título e da legenda de cada vídeo.
+    - `balao.py`: em que tempo o balão do narrador do jogo aparece e some (para marcar o `fim` do corte da pausa).
+    - `pausas.py`: folha com o quadro em que cada pausa congela, para ver se o balão está cheio.
+    - `janela.py`: tira de quadros numa janela de tempo, com busca exata. `folhas.py`: folha de contato a cada 0,5 s, com as áreas que a rede cobre.
+    - `medir.py`: caixa do título e da legenda. `niveis.py`, `falas.py` e `f0.py`: volume por trecho e, por fala, duração, ritmo, volume e altura da voz.
+    - `linha.py` e `simula.py`: linha do tempo do vídeo a partir do specs, e a previsão de uma mudança antes de montar.
+    - `confere_bruto.py`: compara um bruto com o vídeo publicado, quadro a quadro.
+13. **O que a conferência ensinou:**
+    - **A hora do lance é a do som, não a da imagem.** Na cavadinha, o evento do jogo (som, torcida e balão) vem ~1,55 s depois do chute, e a bola fica meio segundo na frente do goleiro antes disso. Ler a defesa pelo quadro adianta a fala: usar sempre o log de sons. O 1º parecer do lote A errou nisso em dois vídeos.
+    - **Balão:** aparece de 0,02 a 0,1 s depois do evento e dura de 0,3 a 0,5 s. A pausa só pega o balão se o corte terminar dentro dessa janela.
+    - **Folha de contato com o filtro `fps=2` do ffmpeg marca o tempo 0,25 s adiantado.** Para tempo exato, `janela.py`.
+    - **Metas medidas:** volume de −14 LUFS (saiu entre −13,6 e −14,2), pico até −1,4 dBFS, fundo de torcida a −42,5 LUFS (o trecho mais quieto do vídeo fica perto de −38), título com o topo em y 150 ou mais, legenda entre x 120 e 960.
+    - **O Chat não ouve.** Fala nova, recorte de fala e fundo de torcida precisam do ouvido do Kauê: dizer isso na entrega.
+    - **ElevenLabs pelo conector:** o padrão gera 2 tomadas e gasta o dobro. Pedir a estimativa antes e gerar com 1 tomada; um pedido por vídeo, com as falas separadas por `[long pause]`, depois `dividir.py` e `aparar.py`. 1 crédito por caractere, tags incluídas.
+    - **O bruto precisa sobrar 1 s depois do último corte:** o `montar2.py` busca o quadro final da pausa pelo número do quadro.
+    - **Buffer:** o conector troca o vídeo de um post já agendado sem mudar a hora (`edit_post` com `assets`) e liga o selo de IA. A duração que o Buffer devolve serve para conferir se ele pegou a versão certa. YouTube: 2 posts por dia. Plano grátis: 10 agendados por canal.
+    - **Tamanho do lote:** 8 vídeos narrados, com conferência, ocupam uma conversa inteira. Lote maior, dividir.
+    - **Encaixe antes de gravar:** conferir o que já está agendado em cada canal (limite por dia, vagas e modo repetido) antes de fechar o calendário de um lote.
+

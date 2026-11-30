@@ -53,7 +53,7 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | 30/11 a 06/12 | já agendado\* | a6 | Flamengo × Fluminense | último pênalti | história nova: 3 a 2 na frente, perde a cobrança, o rival empata, faz o 4 a 3 e defende | B | agendado |
 | sáb 05/12 | 21h IG/TT · YT longo | b13 / L1 | Chapecoense · todos | Galeria e Carreira · longo "todos os modos" | | B | ideia |
 | dom 06/12 | 11h30 | b14 | Bragantino | desafio por link | antes do jogo, manda o link | B | ideia |
-| dom 06/12 | 18h | LD1 | São Paulo | **Lembra desse?** falta (`sao-paulo-2011-gol-100`) | Gol 100 do goleiro: 27/03/2011, Barueri, 8' do 2º tempo, no ângulo, 2 a 1 no Corinthians; carimba no mesmo ângulo (+8). Legendas prontas em `legendas/ld1.md` | B | **roteiro e legenda aprovados** (30/11); gravar na quinta 03/12. IG e YouTube dom 18h; TikTok na semana de 07/12 |
+| dom 06/12 | 18h | LD1 | São Paulo | **Lembra desse?** falta (`sao-paulo-2011-gol-100`) | Gol 100 do goleiro: 27/03/2011, Barueri, 8' do 2º tempo, no ângulo, 2 a 1 no Corinthians; carimba no mesmo ângulo (+8). Legendas prontas em `legendas/ld1.md` | B | a gravar na quinta 03/12 (roteiro e legenda com ok do Kauê em 30/11; ainda não vai para a agenda). IG e YouTube dom 18h; TikTok na semana de 07/12 |
 | dom 06/12 | 21h | b16 | todos | Tabela da semana | fecha hoje (número real) | B | ideia |
 | seg 07/12 | 11h30 | c1 | Palmeiras | pênalti | | C | ideia |
 | seg 07/12 | 18h | c2 | Grêmio | falta | | C | ideia |

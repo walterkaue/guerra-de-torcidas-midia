@@ -69,3 +69,13 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Modo sem número real** (Tabela com só contas de teste): o vídeo mostra a regra do jogo, que já existe na tela (a folha "?" com a tabela de PONTOS), em vez de ranking.
     - **Fundo de torcida (`cama`) em todos:** mesmo com som do jogo, os trechos de "A jogada" e de mira ficavam 1 a 1,5 s em silêncio digital.
 16. **Créditos de voz:** 1.964 nos 8 vídeos (um pedido por vídeo, uma tomada). A conta do ElevenLabs também é usada pela A Banca (segunda de manhã): conferir o saldo antes de cada lote.
+
+
+## Capas (30/11)
+
+17. **Capa em todo vídeo (rota B, aprovada pelo Kauê em 30/11).** A capa que o Buffer mandava era o 1º quadro (tela do jogo parada, sem chamada) e a grade do Instagram corta em 3:4, o que tirava o título.
+    - `capas/capa.py capas/capas.json`: desenha a capa 1080×1920 (etiqueta do jogo, chamada de 2 linhas, faixa amarela, o lance embaixo, selo opcional), com as fontes e a marca do jogo (`public/fontes`, `public/marca.svg` do repositório do jogo, por clone esparso). O fundo é um quadro do vídeo narrado recortado na área do jogo (`crop=878:1560:101:360,scale=894:1590`) ou do bruto; `zoom`, `fx`, `fy` e `fy_alvo` enquadram o lance.
+    - `capas/prepor.sh capa.png video-n.mp4 video-c.mp4`: põe a capa nos primeiros 0,3 s (silêncio por baixo) e reencoda (H.264 veryfast CRF 18, AAC 192k). A duração cresce 0,3 s.
+    - **Regras:** tudo que importa entre y 240 e 1680 (recorte 3:4 da grade do Instagram e do TikTok); chamada curta que promete e não repete a legenda; selo só quando o número não aparece no próprio quadro; capa de pergunta não mostra a resposta.
+    - **Buffer:** vídeo `-c` com `metadata.thumbnailOffset: 100` no Instagram e no TikTok; no YouTube não há escolha de capa pelo Buffer (o 1º quadro já ajuda). Reel já publicado: só o Kauê troca a capa, no app (⋯ → Editar → Editar capa → da galeria).
+    - Conferir sempre a folha das capas no recorte 3:4 antes de subir (`capas/grade.png`).

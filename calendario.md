@@ -9,6 +9,7 @@
 - **Fase 2, Rodada das torcidas (06 a 21/12):** cada post é de um time, variando o modo e o gancho. Meta: **3 aparições de cada um dos 20 times** até 21/12 (o clássico conta para os dois). Palmeiras e Grêmio só depois da final de 06/12.
 - **Fase 3, Dias temáticos (a partir de 14/12):** seg pênaltis, ter faltas, qua Prova, qui cara a cara, sex defesa e desafio, sáb clássicos, dom tabela da semana. Os times seguem girando dentro do tema.
 - **Narração:** a voz do Narrador (ElevenLabs, plano Free): fala curta, até ~220 caracteres por vídeo curto; os sons do jogo ficam por baixo; a legenda da fala substitui a faixa. **Free exige crédito:** "Voz: ElevenLabs (elevenlabs.io)" na legenda e na descrição do YouTube. Selo de IA nos três.
+- **Capa (30/11, rota B aprovada pelo Kauê):** todo vídeo começa com a capa por 0,3 s (arquivo `v/<nome>-c.mp4`; o `-n` é a versão sem capa e não vai mais para o Buffer). Moldura fixa: etiqueta do jogo (PÊNALTI, FALTA, CARA A CARA, PROVA DE BOLEIRO, TIME DO DIA…), chamada de 2 linhas (branco + amarelo), faixa amarela inclinada e o lance embaixo; tudo que importa dentro do recorte 3:4 (y 240 a 1680). Ao agendar no Buffer: `assets` com `metadata.thumbnailOffset: 100` no Instagram e no TikTok (o YouTube não aceita escolher a capa pelo Buffer). Como fazer: `gravacao/LEIA.md`, item 17.
 - **Nunca:** número inventado (tabela só com dado real), nome de pessoa real, nome de competição, escudo, Palpite. Tela da Casa sem as fichas com nome de jogador. Checklist de tom do `docs/narrador.md` em toda legenda e narração.
 
 ## Fluxo (antecedência)
@@ -36,14 +37,14 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | 30/11 a 06/12 | já agendado\* | a3 | São Paulo | cavadinha | o goleiro aprende | A | agendado |
 | 30/11 a 06/12 | já agendado\* | a7 | Internacional | como jogar | do link ao 1º gol | A | agendado |
 | 30/11 a 06/12 | já agendado\* | a4 | Corinthians | goleiro aprende | 3 cavadinhas, a 3ª ele encaixa | A | agendado |
-| ter 01/12 | 18h | b1 | Botafogo | cara a cara | na trave, defesa e no ângulo (`v/s1-b1-cara-a-cara-n.mp4`) | B1 | agendado (IG 18h; TikTok guardado p/ semana seguinte) |
-| ter 01/12 | 21h | b2 | Vasco | como a torcida pontua (sem ranking) | canto +8, defesa +7, a tabela de PONTOS do "?" (`v/s1-b2-como-pontua-n.mp4`) | B1 | agendado (IG 21h, TikTok 21h) |
-| qua 02/12 | 11h30 | b3 | Bahia | Prova (2 perguntas de regra) | largura do gol e grande área, leva 16 ou segue? (`v/s1-b3-pergunta-regra-n.mp4`) | B1 | agendado IG qua 11h30; **aprovado** TikTok qua 21h |
-| qua 02/12 | 18h | b4 | Atlético-MG | cara a cara (no catálogo não há falta do Atlético) | carimbou o lance, 124 pro Galo (`v/s1-b4-carimbou-n.mp4`) | B1 | agendado IG qua 18h; TikTok guardado p/ semana seguinte |
-| qua 02/12 | 21h | b5 | Santos | Casa do time | Vila Belmiro, 38 taças, manto de 1913 (`v/s1-b5-casa-santos-n.mp4`) | B1 | agendado TikTok qua 11h30; **aprovado** IG qua 21h |
-| qui 03/12 | 11h30 | b6 | Fluminense | Prova | para ou segue? seguiu e acertou, +12 (`v/s1-b6-para-ou-segue-n.mp4`) | B1 | agendado YouTube qui 11h30; **aprovado** IG qui 11h30 e TikTok qui 21h (TikTok só depois que a Prova de ter 19h sair) |
-| qui 03/12 | 18h | b7 | Athletico-PR | pênalti | no ângulo +12, defesa +7, canto +8 (`v/s1-b7-no-angulo-n.mp4`) | B1 | agendado YouTube qui 18h; **aprovado** IG qui 18h; TikTok guardado p/ semana seguinte |
-| qui 03/12 | 21h | b8 | Remo | Perfil (vestiário) | o seu boneco: camisa 27 em campo, uniforme e número no vestiário (`v/s1-b8-seu-boneco-n.mp4`) | B1 | **aprovado** IG qui 21h e TikTok qui 11h30 |
+| ter 01/12 | 18h | b1 | Botafogo | cara a cara | na trave, defesa e no ângulo (`v/s1-b1-cara-a-cara-c.mp4`) | B1 | agendado (IG 18h; TikTok guardado p/ semana seguinte) |
+| ter 01/12 | 21h | b2 | Vasco | como a torcida pontua (sem ranking) | canto +8, defesa +7, a tabela de PONTOS do "?" (`v/s1-b2-como-pontua-c.mp4`) | B1 | agendado (IG 21h, TikTok 21h) |
+| qua 02/12 | 11h30 | b3 | Bahia | Prova (2 perguntas de regra) | largura do gol e grande área, leva 16 ou segue? (`v/s1-b3-pergunta-regra-c.mp4`) | B1 | agendado IG qua 11h30; **aprovado** TikTok qua 21h |
+| qua 02/12 | 18h | b4 | Atlético-MG | cara a cara (no catálogo não há falta do Atlético) | carimbou o lance, 124 pro Galo (`v/s1-b4-carimbou-c.mp4`) | B1 | agendado IG qua 18h; TikTok guardado p/ semana seguinte |
+| qua 02/12 | 21h | b5 | Santos | Casa do time | Vila Belmiro, 38 taças, manto de 1913 (`v/s1-b5-casa-santos-c.mp4`) | B1 | agendado TikTok qua 11h30; **aprovado** IG qua 21h |
+| qui 03/12 | 11h30 | b6 | Fluminense | Prova | para ou segue? seguiu e acertou, +12 (`v/s1-b6-para-ou-segue-c.mp4`) | B1 | agendado YouTube qui 11h30; **aprovado** IG qui 11h30 e TikTok qui 21h (TikTok só depois que a Prova de ter 19h sair) |
+| qui 03/12 | 18h | b7 | Athletico-PR | pênalti | no ângulo +12, defesa +7, canto +8 (`v/s1-b7-no-angulo-c.mp4`) | B1 | agendado YouTube qui 18h; **aprovado** IG qui 18h; TikTok guardado p/ semana seguinte |
+| qui 03/12 | 21h | b8 | Remo | Perfil (vestiário) | o seu boneco: camisa 27 em campo, uniforme e número no vestiário (`v/s1-b8-seu-boneco-c.mp4`) | B1 | **aprovado** IG qui 21h e TikTok qui 11h30 |
 | sex 04/12 | 11h30 | b9 | (dia anterior) | Time do Dia | adivinhe o de ontem | B | ideia |
 | sex 04/12 | 18h | b10 | Cruzeiro | defesa | você no gol | B | ideia |
 | sex 04/12 | 21h | b11 | Mirassol | desafio por link | manda pro grupo e encara | B | ideia |

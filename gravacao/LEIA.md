@@ -51,3 +51,21 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Tamanho do lote:** 8 vídeos narrados, com conferência, ocupam uma conversa inteira. Lote maior, dividir.
     - **Encaixe antes de gravar:** conferir o que já está agendado em cada canal (limite por dia, vagas e modo repetido) antes de fechar o calendário de um lote.
 
+
+## Lote B, 1ª parte (30/11): b1 a b8
+
+14. **Ferramentas novas** (nesta pasta):
+    - `tlances.py`: ensaio em tempo real de uma partida dos Lances; devolve o desfecho de cada tentativa. Cada tentativa tem a própria semente: dá para combinar o gesto que deu gol na 1ª com o que deu defesa na 2ª. O gesto do ensaio deu o mesmo desfecho no `lances_rec.py` (b1 e b4).
+    - `prova_b.py`: a Prova em tempo real com até 3 perguntas de verdade (`&real`, `&real2`, `&real3`) e, com `"seguir": true`, o toque em "Seguir" e a 3ª resposta.
+    - `regras_rt.py` (a folha "?" dos pênaltis descendo até PONTOS), `casa_rt.py` (Casa do Santos) e `vest_rt.py` (Vestiário: uniforme 2, número 27, Salvar): screencasts em tempo real.
+    - `specs_b.json`: o specs dos 8 vídeos (formato do `specs_a.json`). Brutos em `brutos/` (b1, b2, b2r, b3 a b7, b8p e b8v) e logs em `sons/`; as falas em `narracao/b?[a-f].wav`. Para remontar: `mkdir -p ~/grav/nar && cp brutos/*.mp4 sons/*.json cartao.png ~/grav/ && cp narracao/*.wav ~/grav/nar/ && GRAV=~/grav python3 montar2.py specs_b.json b1` (cópia compacta a 894×1590: o `montar2.py` escala igual).
+    - `conferir/qa_ids.py`: o `qa.py` com os ids na linha de comando (`python3 conferir/qa_ids.py b1 b2`).
+15. **O que aprendi:**
+    - **Gravação em segundo plano trava:** o `penaltis.py` com `nohup … &` ficou parado 25 min sem gravar nenhum quadro. Em primeiro plano, a mesma partida gravou em ~4 min. Gravar em primeiro plano, uma de cada vez (o `lances_rec.py` em segundo plano funcionou).
+    - **Depois de um gol nos Lances vem a cortina do replay** (faixa preta e amarela na diagonal, ~0,6 s depois do som da rede). Corte que termina depois dela congela a cortina: terminar o corte do gol até 0,5 s depois do som.
+    - **Balão nos Lances e nos pênaltis:** aparece junto com o som e fica cheio por ~0,3 s. A pausa vai no som + 0,15 a 0,18 s.
+    - **No screencast, o círculo do dedo aparece 0,14 s antes do toque:** o corte que congela antes de um toque precisa acabar antes disso (b5).
+    - **Prova e "abre no acerto":** começar o corte ~2 s antes do toque na resposta; a pergunta é lida pela narração e o verde aparece perto de 2,2 s.
+    - **Modo sem número real** (Tabela com só contas de teste): o vídeo mostra a regra do jogo, que já existe na tela (a folha "?" com a tabela de PONTOS), em vez de ranking.
+    - **Fundo de torcida (`cama`) em todos:** mesmo com som do jogo, os trechos de "A jogada" e de mira ficavam 1 a 1,5 s em silêncio digital.
+16. **Créditos de voz:** 1.964 nos 8 vídeos (um pedido por vídeo, uma tomada). A conta do ElevenLabs também é usada pela A Banca (segunda de manhã): conferir o saldo antes de cada lote.

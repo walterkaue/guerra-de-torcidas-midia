@@ -36,14 +36,14 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | 30/11 a 06/12 | já agendado\* | a3 | São Paulo | cavadinha | o goleiro aprende | A | agendado |
 | 30/11 a 06/12 | já agendado\* | a7 | Internacional | como jogar | do link ao 1º gol | A | agendado |
 | 30/11 a 06/12 | já agendado\* | a4 | Corinthians | goleiro aprende | 3 cavadinhas, a 3ª ele encaixa | A | agendado |
-| ter 01/12 | 18h | b1 | Botafogo | cara a cara | o modo que ninguém viu ainda | A | ideia |
-| ter 01/12 | 21h | b2 | Vasco | Tabela da semana | como a sua torcida pontua | A | ideia |
-| qua 02/12 | 11h30 | b3 | Bahia | Prova | pergunta do Bahia (sem nome de pessoa) | B | ideia |
-| qua 02/12 | 18h | b4 | Atlético-MG | falta | outra distância, outra barreira | B | ideia |
-| qua 02/12 | 21h | b5 | Santos | Casa do time | estádio, troféus e o manto | B | ideia |
-| qui 03/12 | 11h30 | b6 | Fluminense | Prova | para ou segue? | B | ideia |
-| qui 03/12 | 18h | b7 | Athletico-PR | pênalti | no ângulo | B | ideia |
-| qui 03/12 | 21h | b8 | Remo | Perfil | o seu boneco e o seu número | B | ideia |
+| ter 01/12 | 18h | b1 | Botafogo | cara a cara | na trave, defesa e no ângulo (`v/s1-b1-cara-a-cara-n.mp4`) | B1 | agendado (IG 18h; TikTok guardado p/ semana seguinte) |
+| ter 01/12 | 21h | b2 | Vasco | como a torcida pontua (sem ranking) | canto +8, defesa +7, a tabela de PONTOS do "?" (`v/s1-b2-como-pontua-n.mp4`) | B1 | agendado (IG 21h, TikTok 21h) |
+| qua 02/12 | 11h30 | b3 | Bahia | Prova (2 perguntas de regra) | largura do gol e grande área, leva 16 ou segue? (`v/s1-b3-pergunta-regra-n.mp4`) | B1 | pronto (IG 11h30; TikTok 21h) |
+| qua 02/12 | 18h | b4 | Atlético-MG | cara a cara (no catálogo não há falta do Atlético) | carimbou o lance, 124 pro Galo (`v/s1-b4-carimbou-n.mp4`) | B1 | pronto (IG 18h; TikTok guardado) |
+| qua 02/12 | 21h | b5 | Santos | Casa do time | Vila Belmiro, 38 taças, manto de 1913 (`v/s1-b5-casa-santos-n.mp4`) | B1 | pronto (IG 21h; TikTok 11h30) |
+| qui 03/12 | 11h30 | b6 | Fluminense | Prova | para ou segue? seguiu e acertou, +12 (`v/s1-b6-para-ou-segue-n.mp4`) | B1 | pronto (IG 11h30; TikTok 21h; YouTube 11h30) |
+| qui 03/12 | 18h | b7 | Athletico-PR | pênalti | no ângulo +12, defesa +7, canto +8 (`v/s1-b7-no-angulo-n.mp4`) | B1 | pronto (IG 18h; YouTube 18h; TikTok guardado) |
+| qui 03/12 | 21h | b8 | Remo | Perfil (vestiário) | o seu boneco: camisa 27 em campo, uniforme e número no vestiário (`v/s1-b8-seu-boneco-n.mp4`) | B1 | pronto (IG 21h; TikTok 11h30) |
 | sex 04/12 | 11h30 | b9 | (dia anterior) | Time do Dia | adivinhe o de ontem | B | ideia |
 | sex 04/12 | 18h | b10 | Cruzeiro | defesa | você no gol | B | ideia |
 | sex 04/12 | 21h | b11 | Mirassol | desafio por link | manda pro grupo e encara | B | ideia |
@@ -61,6 +61,8 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | 14 a 21/12 | 3 por dia | d1–d24 | 3ª volta dos 20 | dias temáticos | | D | ideia |
 
 \* Os 8 vídeos do lote A (a0 a a7) estão agendados no Buffer com a versão narrada (22 posts, horários no `claude/divulgacao-redes.md` §7 da base do Chat). Os outros posts entram nos horários livres do dia.
+
+**Lote B, 1ª parte (30/11, B1):** b1 a b8 gravados e narrados (voz: 1.964 créditos). Legendas por rede em `legendas/b1.md` a `b8.md`. O Kauê aprovou o b1 e o b2 às 08h50 e eles foram agendados (Buffer: IG `6b0d63f2…`, `6b0d63f3…`; TikTok `6b0d63f4…`). Trocas aprovadas: b3 sem pergunta do Bahia (todas citam competição ou pessoa) vira 2 perguntas de regra; b4 vira cara a cara (sem falta do Atlético no catálogo). **Encaixe:** no TikTok, quarta e quinta trocam a ordem (b5 às 11h30 e b3 às 21h; b8 às 11h30 e b6 às 21h) para nenhuma Prova ficar a menos de 24 h da outra; os vídeos das 18h (b1, b4, b7) ficam para o TikTok da semana de 07/12. YouTube: só quinta (b6 11h30, b7 18h). A tarefa diária das 22h13 existe desde 30/11 (agenda só o que estiver **aprovado**).
 
 **Lote A ajustado e agendado (29/11):** os 8 vídeos `-n` foram remontados pelo parecer de direção às 17h50 (pausa no balão, moldura, cartão de 2,5 s, apresentação nova que abre no gol; detalhes no `gravacao/LEIA.md`). O Kauê aprovou às 18h16 e, às 18h19, o vídeo dos 22 posts do Buffer foi trocado pela versão narrada, sem mudar dia, hora nem canal, com "Voz: ElevenLabs (elevenlabs.io)" no fim da legenda e o selo de IA ligado nas três redes.
 

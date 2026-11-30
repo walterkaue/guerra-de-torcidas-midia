@@ -1,0 +1,669 @@
+{
+ "b1": {
+  "titulo": "CARA A CARA",
+  "bora": "nar/bora.wav",
+  "cortes": [
+   {
+    "raw": "b1",
+    "ini": 3.0,
+    "fim": 4.15,
+    "segura": 1.5
+   },
+   {
+    "raw": "b1",
+    "ini": 4.15,
+    "fim": 4.45,
+    "segura": 0.2
+   },
+   {
+    "raw": "b1",
+    "ini": 8.0,
+    "fim": 10.6
+   },
+   {
+    "raw": "b1",
+    "ini": 10.6,
+    "fim": 11.35,
+    "segura": 1.5
+   },
+   {
+    "raw": "b1",
+    "ini": 11.35,
+    "fim": 11.9,
+    "segura": 0.2
+   },
+   {
+    "raw": "b1",
+    "ini": 14.6,
+    "fim": 16.88,
+    "segura": 1.5
+   },
+   {
+    "raw": "b1",
+    "ini": 16.88,
+    "fim": 17.8,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "b1a",
+    "corte": 0,
+    "em": 3.97,
+    "legenda": "Na trave e pra dentro! +36 pro Botafogo!",
+    "audio": "nar/b1a.wav"
+   },
+   {
+    "id": "b1b",
+    "corte": 2,
+    "em": 8.1,
+    "legenda": "Agora o cara a cara: o goleiro sai.",
+    "audio": "nar/b1b.wav"
+   },
+   {
+    "id": "b1c",
+    "corte": 3,
+    "em": 11.2,
+    "legenda": "Essa ele pegou.",
+    "audio": "nar/b1c.wav"
+   },
+   {
+    "id": "b1d",
+    "corte": 5,
+    "em": 16.73,
+    "legenda": "No ângulo! +36 pro Botafogo!",
+    "audio": "nar/b1d.wav"
+   }
+  ],
+  "cama": true
+ },
+ "b2": {
+  "titulo": "COMO A TORCIDA PONTUA",
+  "bora": "nar/bora.wav",
+  "cortes": [
+   {
+    "raw": "b2",
+    "ini": 1.9,
+    "fim": 3.22,
+    "segura": 1.5
+   },
+   {
+    "raw": "b2",
+    "ini": 3.22,
+    "fim": 3.6,
+    "segura": 0.2
+   },
+   {
+    "raw": "b2",
+    "ini": 8.7,
+    "fim": 10.38,
+    "segura": 1.5
+   },
+   {
+    "raw": "b2",
+    "ini": 10.38,
+    "fim": 10.8,
+    "segura": 0
+   },
+   {
+    "raw": "b2",
+    "ini": 12.6,
+    "fim": 14.72,
+    "segura": 1.5
+   },
+   {
+    "raw": "b2",
+    "ini": 14.72,
+    "fim": 15.4
+   },
+   {
+    "raw": "b2r",
+    "ini": 0.4,
+    "fim": 3.0
+   },
+   {
+    "raw": "b2r",
+    "ini": 3.0,
+    "fim": 8.9
+   }
+  ],
+  "falas": [
+   {
+    "id": "b2a",
+    "corte": 0,
+    "em": 3.08,
+    "legenda": "No canto: +8 pro Vasco!",
+    "audio": "nar/b2a.wav"
+   },
+   {
+    "id": "b2b",
+    "corte": 2,
+    "em": 10.22,
+    "legenda": "Defendeu? +7.",
+    "audio": "nar/b2b.wav"
+   },
+   {
+    "id": "b2c",
+    "corte": 4,
+    "em": 14.6,
+    "legenda": "De novo no canto: +8!",
+    "audio": "nar/b2c.wav"
+   },
+   {
+    "id": "b2d",
+    "corte": 5,
+    "em": 14.8,
+    "legenda": "Já são 23 pontos no placar da torcida do Vasco.",
+    "audio": "nar/b2d.wav"
+   },
+   {
+    "id": "b2e",
+    "corte": 6,
+    "em": 2.0,
+    "legenda": "Na semana, vale a média dos 30 melhores de cada torcida.",
+    "audio": "nar/b2e.wav"
+   },
+   {
+    "id": "b2f",
+    "corte": 7,
+    "em": 5.8,
+    "legenda": "Ganha quem joga melhor, não quem tem mais gente.",
+    "audio": "nar/b2f.wav"
+   }
+  ],
+  "cama": true
+ },
+ "b3": {
+  "titulo": "PERGUNTA DE REGRA",
+  "bora": "nar/bora.wav",
+  "recorte_topo": 447,
+  "cama": true,
+  "sons_extra": {
+   "b3": [
+    [
+     "somApito",
+     [
+      false
+     ],
+     1.95
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.9
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     9.2
+    ]
+   ]
+  },
+  "cortes": [
+   {
+    "raw": "b3",
+    "ini": 1.9,
+    "fim": 3.85,
+    "segura": 0
+   },
+   {
+    "raw": "b3",
+    "ini": 3.85,
+    "fim": 4.1,
+    "segura": 1.5
+   },
+   {
+    "raw": "b3",
+    "ini": 5.6,
+    "fim": 8.9,
+    "segura": 0
+   },
+   {
+    "raw": "b3",
+    "ini": 8.9,
+    "fim": 9.3,
+    "segura": 1.5
+   },
+   {
+    "raw": "b3",
+    "ini": 10.5,
+    "fim": 12.5,
+    "segura": 0.8
+   }
+  ],
+  "falas": [
+   {
+    "id": "b3a",
+    "corte": 0,
+    "em": 1.9,
+    "legenda": "Largura do gol, entre as traves?",
+    "audio": "nar/b3a.wav"
+   },
+   {
+    "id": "b3b",
+    "corte": 1,
+    "em": 3.9,
+    "legenda": "7,32 m! Acertou.",
+    "audio": "nar/b3b.wav"
+   },
+   {
+    "id": "b3c",
+    "corte": 2,
+    "em": 5.65,
+    "legenda": "E a grande área: quantos metros de fundo?",
+    "audio": "nar/b3c.wav"
+   },
+   {
+    "id": "b3d",
+    "corte": 3,
+    "em": 9.15,
+    "legenda": "16,5 m! Na conta do Bahia.",
+    "audio": "nar/b3d.wav"
+   },
+   {
+    "id": "b3e",
+    "corte": 4,
+    "em": 10.8,
+    "legenda": "Leva 16 pro Bahia… ou segue?",
+    "audio": "nar/b3e.wav"
+   }
+  ]
+ },
+ "b4": {
+  "titulo": "CARIMBOU O LANCE",
+  "bora": "nar/bora.wav",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "b4",
+    "ini": 3.0,
+    "fim": 4.13,
+    "segura": 1.5
+   },
+   {
+    "raw": "b4",
+    "ini": 4.13,
+    "fim": 4.45,
+    "segura": 0.2
+   },
+   {
+    "raw": "b4",
+    "ini": 9.3,
+    "fim": 11.38,
+    "segura": 1.5
+   },
+   {
+    "raw": "b4",
+    "ini": 11.38,
+    "fim": 11.8,
+    "segura": 0.2
+   },
+   {
+    "raw": "b4",
+    "ini": 16.3,
+    "fim": 18.35,
+    "segura": 1.5
+   },
+   {
+    "raw": "b4",
+    "ini": 18.35,
+    "fim": 19.2,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "b4a",
+    "corte": 0,
+    "em": 3.95,
+    "legenda": "No ângulo! +44 pro Galo!",
+    "audio": "nar/b4a.wav"
+   },
+   {
+    "id": "b4b",
+    "corte": 1,
+    "em": 4.2,
+    "legenda": "Carimbou: gol onde o gol de verdade entrou. Vale +8.",
+    "audio": "nar/b4b.wav"
+   },
+   {
+    "id": "b4c",
+    "corte": 2,
+    "em": 11.2,
+    "legenda": "Fora da marca: +36.",
+    "audio": "nar/b4c.wav"
+   },
+   {
+    "id": "b4d",
+    "corte": 4,
+    "em": 18.17,
+    "legenda": "Carimbou de novo! 124 pro Galo!",
+    "audio": "nar/b4d.wav"
+   }
+  ]
+ },
+ "b5": {
+  "titulo": "CASA DO SANTOS",
+  "bora": "nar/bora.wav",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "b5",
+    "ini": 0.0,
+    "fim": 3.6,
+    "segura": 0
+   },
+   {
+    "raw": "b5",
+    "ini": 3.6,
+    "fim": 6.25,
+    "segura": 2.2
+   },
+   {
+    "raw": "b5",
+    "ini": 6.25,
+    "fim": 10.6,
+    "segura": 0
+   },
+   {
+    "raw": "b5",
+    "ini": 10.6,
+    "fim": 11.0,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "b5a",
+    "corte": 0,
+    "em": 0.1,
+    "legenda": "A Casa do Santos: Vila Belmiro, inaugurada em 1916.",
+    "audio": "nar/b5a.wav"
+   },
+   {
+    "id": "b5b",
+    "corte": 1,
+    "em": 3.7,
+    "legenda": "16 mil lugares. E 38 taças na sala de troféus.",
+    "audio": "nar/b5b.wav"
+   },
+   {
+    "id": "b5c",
+    "corte": 2,
+    "em": 8.7,
+    "legenda": "O manto listrado vem de 1913: Peixe, alvinegro.",
+    "audio": "nar/b5c.wav"
+   },
+   {
+    "id": "b5d",
+    "corte": 3,
+    "em": 10.7,
+    "legenda": "Toda torcida tem a sua Casa no jogo.",
+    "audio": "nar/b5d.wav"
+   }
+  ]
+ },
+ "b6": {
+  "titulo": "PARA OU SEGUE?",
+  "bora": "nar/bora.wav",
+  "recorte_topo": 447,
+  "cama": true,
+  "sons_extra": {
+   "b6": [
+    [
+     "somApito",
+     [
+      false
+     ],
+     1.95
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.9
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     9.2
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     17.4
+    ]
+   ]
+  },
+  "cortes": [
+   {
+    "raw": "b6",
+    "ini": 1.9,
+    "fim": 3.85,
+    "segura": 0
+   },
+   {
+    "raw": "b6",
+    "ini": 3.85,
+    "fim": 4.2,
+    "segura": 1.2
+   },
+   {
+    "raw": "b6",
+    "ini": 6.3,
+    "fim": 8.9,
+    "segura": 0
+   },
+   {
+    "raw": "b6",
+    "ini": 8.9,
+    "fim": 9.3,
+    "segura": 0.3
+   },
+   {
+    "raw": "b6",
+    "ini": 10.6,
+    "fim": 13.6,
+    "segura": 0
+   },
+   {
+    "raw": "b6",
+    "ini": 13.6,
+    "fim": 17.1,
+    "segura": 0
+   },
+   {
+    "raw": "b6",
+    "ini": 17.1,
+    "fim": 17.6,
+    "segura": 1.5
+   }
+  ],
+  "falas": [
+   {
+    "id": "b6a",
+    "corte": 0,
+    "em": 1.9,
+    "legenda": "O Flu foi o 1º do Brasil com que palavra no nome?",
+    "audio": "nar/b6a.wav"
+   },
+   {
+    "id": "b6b",
+    "corte": 1,
+    "em": 3.9,
+    "legenda": "Football! Acertou.",
+    "audio": "nar/b6b.wav"
+   },
+   {
+    "id": "b6c",
+    "corte": 2,
+    "em": 6.35,
+    "legenda": "Quantos jogadores um time pode ter em campo?",
+    "audio": "nar/b6c.wav"
+   },
+   {
+    "id": "b6d",
+    "corte": 3,
+    "em": 9.2,
+    "legenda": "Onze! E agora: para ou segue?",
+    "audio": "nar/b6d.wav"
+   },
+   {
+    "id": "b6e",
+    "corte": 4,
+    "em": 13.4,
+    "legenda": "Segue! Quantas substituições por time?",
+    "audio": "nar/b6e.wav"
+   },
+   {
+    "id": "b6f",
+    "corte": 6,
+    "em": 17.4,
+    "legenda": "Cinco! +12 pro Fluminense!",
+    "audio": "nar/b6f.wav"
+   }
+  ]
+ },
+ "b7": {
+  "titulo": "NO ÂNGULO",
+  "bora": "nar/bora.wav",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "b7",
+    "ini": 1.9,
+    "fim": 3.15,
+    "segura": 1.5
+   },
+   {
+    "raw": "b7",
+    "ini": 3.15,
+    "fim": 3.6,
+    "segura": 0.2
+   },
+   {
+    "raw": "b7",
+    "ini": 8.7,
+    "fim": 10.35,
+    "segura": 1.5
+   },
+   {
+    "raw": "b7",
+    "ini": 10.35,
+    "fim": 10.8,
+    "segura": 0
+   },
+   {
+    "raw": "b7",
+    "ini": 12.6,
+    "fim": 14.65,
+    "segura": 1.5
+   },
+   {
+    "raw": "b7",
+    "ini": 14.65,
+    "fim": 15.6,
+    "segura": 0.4
+   }
+  ],
+  "falas": [
+   {
+    "id": "b7a",
+    "corte": 0,
+    "em": 3.04,
+    "legenda": "No ângulo! +12 pro Furacão!",
+    "audio": "nar/b7a.wav"
+   },
+   {
+    "id": "b7b",
+    "corte": 2,
+    "em": 10.19,
+    "legenda": "Defesa! +7.",
+    "audio": "nar/b7b.wav"
+   },
+   {
+    "id": "b7c",
+    "corte": 4,
+    "em": 14.53,
+    "legenda": "No canto: +8. O ângulo vale mais.",
+    "audio": "nar/b7c.wav"
+   }
+  ]
+ },
+ "b8": {
+  "titulo": "SEU BONECO EM CAMPO",
+  "bora": "nar/bora.wav",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "b8p",
+    "ini": 1.6,
+    "fim": 3.15,
+    "segura": 1.5
+   },
+   {
+    "raw": "b8p",
+    "ini": 3.15,
+    "fim": 3.8,
+    "segura": 0.2
+   },
+   {
+    "raw": "b8v",
+    "ini": 0.8,
+    "fim": 3.9,
+    "segura": 0
+   },
+   {
+    "raw": "b8v",
+    "ini": 3.9,
+    "fim": 8.6,
+    "segura": 0
+   },
+   {
+    "raw": "b8v",
+    "ini": 8.6,
+    "fim": 11.0,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "b8a",
+    "corte": 0,
+    "em": 3.01,
+    "legenda": "Camisa 27, no canto! +8 pro Remo!",
+    "audio": "nar/b8a.wav"
+   },
+   {
+    "id": "b8b",
+    "corte": 2,
+    "em": 1.0,
+    "legenda": "Quem bate é o seu boneco.",
+    "audio": "nar/b8b.wav"
+   },
+   {
+    "id": "b8c",
+    "corte": 3,
+    "em": 4.2,
+    "legenda": "No vestiário, você escolhe o uniforme e o número.",
+    "audio": "nar/b8c.wav"
+   },
+   {
+    "id": "b8d",
+    "corte": 4,
+    "em": 9.5,
+    "legenda": "Salvou: é ele que vai pro campo.",
+    "audio": "nar/b8d.wav"
+   }
+  ]
+ }
+}

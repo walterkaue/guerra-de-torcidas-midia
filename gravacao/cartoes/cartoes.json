@@ -156,6 +156,239 @@
   "tam": 120
  },
  {
+  "id": "ct3-1",
+  "tipo": "capa",
+  "etiqueta": "CARA A CARA",
+  "t1": "REBOTE NA ÁREA",
+  "t2": "CANTO OU CAVADINHA?",
+  "fundo": {
+   "video": "gravacao/brutos/b1raw.mp4",
+   "t": 0.6
+  },
+  "zoom": 1.25,
+  "fy": 700,
+  "fy_alvo": 0.5,
+  "arrasta": true
+ },
+ {
+  "id": "ct3-2",
+  "tipo": "passo",
+  "n": "1ª",
+  "etiqueta": "TENTATIVA 1 DE 3",
+  "titulo": "NA TRAVE\nE ENTROU",
+  "texto": "Longe do goleiro: +36 pro Botafogo.",
+  "fundo": {
+   "video": "gravacao/brutos/b1raw.mp4",
+   "t": 4.3
+  },
+  "zoom": 1.15,
+  "fy": 560,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct3-3",
+  "tipo": "passo",
+  "n": "2ª",
+  "etiqueta": "TENTATIVA 2 DE 3",
+  "titulo": "PERTO DELE:\nO GOLEIRO PEGOU",
+  "texto": "Defesa. Sobra 1 tentativa.",
+  "fundo": {
+   "video": "gravacao/brutos/b1raw.mp4",
+   "t": 11.5
+  },
+  "zoom": 1.15,
+  "fy": 700,
+  "fy_alvo": 0.5
+ },
+ {
+  "id": "ct3-4",
+  "tipo": "passo",
+  "n": "3ª",
+  "etiqueta": "TENTATIVA 3 DE 3",
+  "titulo": "NA FORQUILHA",
+  "texto": "Mais 36: 72 na partida.",
+  "fundo": {
+   "video": "gravacao/brutos/b1raw.mp4",
+   "t": 17.1
+  },
+  "zoom": 1.15,
+  "fy": 560,
+  "fy_alvo": 0.45
+ },
+ {
+  "tipo": "final",
+  "linha": "No cara a cara, ela só encobre o goleiro que sai 3 metros ou mais.",
+  "endereco": true,
+  "id": "ct3-5",
+  "t1": "E A",
+  "t2": "CAVADINHA?"
+ },
+ {
+  "id": "ct4-1",
+  "tipo": "capa",
+  "etiqueta": "PÊNALTI",
+  "t1": "QUANTO VALE",
+  "t2": "CADA GOL?",
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 17.2
+  },
+  "zoom": 1.3,
+  "fy": 480,
+  "fy_alvo": 0.45,
+  "arrasta": true
+ },
+ {
+  "id": "ct4-2",
+  "tipo": "passo",
+  "n": "+8",
+  "etiqueta": "NO CANTO",
+  "titulo": "GOL NO CANTO\nVALE 8",
+  "texto": "No meio vale 4; colocado, 6.",
+  "fundo": {
+   "video": "gravacao/brutos/b7raw.mp4",
+   "t": 14.7
+  },
+  "zoom": 1.15,
+  "fy": 620,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct4-3",
+  "tipo": "passo",
+  "n": "+12",
+  "etiqueta": "NO ÂNGULO",
+  "titulo": "NO ÂNGULO\nVALE 12",
+  "texto": "O canto mais 4: o gol mais difícil pro goleiro.",
+  "fundo": {
+   "video": "gravacao/brutos/b7raw.mp4",
+   "t": 3.3
+  },
+  "zoom": 1.3,
+  "fy": 480,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct4-4",
+  "tipo": "passo",
+  "n": "+13",
+  "etiqueta": "CAVADINHA",
+  "titulo": "CAVADINHA QUE\nENTRA VALE 13",
+  "texto": "Mas o goleiro aprende: repetiu, ele espera no meio.",
+  "fundo": {
+   "video": "gravacao/brutos/v1raw.mp4",
+   "t": 3.9
+  },
+  "zoom": 1.15,
+  "fy": 620,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct4-5",
+  "tipo": "passo",
+  "n": "+7",
+  "etiqueta": "NO GOL",
+  "titulo": "DEFESA\nVALE 7",
+  "texto": "Você também defende: as cobranças são alternadas.",
+  "fundo": {
+   "video": "gravacao/brutos/b7raw.mp4",
+   "t": 10.4
+  },
+  "zoom": 1.3,
+  "fy": 480,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct4-6",
+  "tipo": "passo",
+  "n": "30",
+  "etiqueta": "NA SEMANA",
+  "titulo": "MÉDIA DOS\n30 MELHORES",
+  "texto": "Ganha a torcida que joga melhor, não a que tem mais gente.",
+  "fundo": {
+   "video": "gravacao/brutos/v7raw.mp4",
+   "t": 2.5
+  },
+  "zoom": 1.05,
+  "fy": 900,
+  "fy_alvo": 0.45
+ },
+ {
+  "tipo": "final",
+  "linha": "Cada ponto vai pro placar da sua torcida. Grátis, sem aposta.",
+  "endereco": true,
+  "id": "ct4-7",
+  "t1": "BOTA NO",
+  "t2": "PLACAR!"
+ },
+ {
+  "id": "ct6-1",
+  "tipo": "capa",
+  "etiqueta": "JOGO DE FUTEBOL GRÁTIS",
+  "t1": "3 JOGOS,",
+  "t2": "UM PLACAR SÓ",
+  "fundo": {
+   "video": "gravacao/brutos/v7raw.mp4",
+   "t": 2.5
+  },
+  "zoom": 1.05,
+  "fy": 900,
+  "fy_alvo": 0.45,
+  "arrasta": true
+ },
+ {
+  "id": "ct6-2",
+  "tipo": "passo",
+  "n": 1,
+  "etiqueta": "LANCES DO JOGO",
+  "titulo": "PÊNALTI, FALTA\nE CARA A CARA",
+  "texto": "Partidas rápidas: você bate, e no pênalti também defende.",
+  "fundo": {
+   "video": "gravacao/brutos/b7raw.mp4",
+   "t": 3.3
+  },
+  "zoom": 1.15,
+  "fy": 620,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct6-3",
+  "tipo": "passo",
+  "n": 2,
+  "etiqueta": "PROVA DE BOLEIRO",
+  "titulo": "8 PERGUNTAS\nDE FUTEBOL",
+  "texto": "A partir da 3ª, você para e leva os pontos ou segue.",
+  "fundo": {
+   "png": "gravacao/capas/fundos/s1-b6-para-ou-segue.png"
+  },
+  "zoom": 1.0,
+  "fy": 1000,
+  "fy_alvo": 0.5
+ },
+ {
+  "id": "ct6-4",
+  "tipo": "passo",
+  "n": 3,
+  "etiqueta": "TIME DO DIA",
+  "titulo": "UM CLUBE\nSECRETO POR DIA",
+  "texto": "O mesmo pra todo mundo, e 6 chutes pra acertar.",
+  "fundo": {
+   "video": "gravacao/brutos/v6raw.mp4",
+   "t": 10.0
+  },
+  "zoom": 1.05,
+  "fy": 620,
+  "fy_alvo": 0.5
+ },
+ {
+  "tipo": "final",
+  "linha": "Cada ponto vai pro placar da sua torcida. Grátis, sem aposta.",
+  "endereco": true,
+  "id": "ct6-5",
+  "t1": "TUDO PRO",
+  "t2": "SEU TIME"
+ },
+ {
   "id": "ct7-1",
   "tipo": "capa",
   "etiqueta": "PROVA DE BOLEIRO",

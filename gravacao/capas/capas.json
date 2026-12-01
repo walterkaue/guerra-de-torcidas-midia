@@ -214,5 +214,65 @@
   "rota": "b",
   "fundo": "gravacao/capas/fundos/s1-06-time-do-dia.png",
   "saida": "gravacao/capas/s1-06-time-do-dia.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/s1-b10.png",
+  "zoom": 1.4,
+  "fx": 447,
+  "fy": 560,
+  "fy_alvo": 0.45,
+  "pilar": "PÊNALTI",
+  "t1": "VOCÊ NO GOL",
+  "t2": "DÁ CONTA?",
+  "saida": "gravacao/capas/s1-b10-voce-no-gol.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/s1-b11.png",
+  "zoom": 1.25,
+  "fx": 447,
+  "fy": 470,
+  "fy_alvo": 0.45,
+  "pilar": "MANDA PRO GRUPO",
+  "t1": "FIZ 36",
+  "t2": "QUEM PASSA?",
+  "saida": "gravacao/capas/s1-b11-manda-pro-grupo.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/s1-b12.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 380,
+  "fy_alvo": 0.42,
+  "pilar": "PROVA DE BOLEIRO",
+  "t1": "O APELIDO",
+  "t2": "DO VITÓRIA?",
+  "saida": "gravacao/capas/s1-b12-prova-vitoria.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/s1-b13.png",
+  "zoom": 1.4,
+  "fx": 447,
+  "fy": 540,
+  "fy_alvo": 0.45,
+  "pilar": "PÊNALTI",
+  "t1": "TRÊS JEITOS",
+  "t2": "DE BATER",
+  "saida": "gravacao/capas/s1-b13-tres-jeitos.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/s1-b14.png",
+  "zoom": 1.25,
+  "fx": 447,
+  "fy": 470,
+  "fy_alvo": 0.45,
+  "pilar": "MANDA PRO GRUPO",
+  "t1": "ACHOU EM 4",
+  "t2": "QUEM PASSA?",
+  "saida": "gravacao/capas/s1-b14-manda-pro-grupo.png"
  }
 ]

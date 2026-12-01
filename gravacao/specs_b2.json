@@ -1,0 +1,348 @@
+{
+ "b10": {
+  "titulo": "VOCÊ NO GOL",
+  "bora": "nar/bora.wav",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "b10",
+    "ini": 6.35,
+    "fim": 8.09,
+    "segura": 1.5
+   },
+   {
+    "raw": "b10",
+    "ini": 14.6,
+    "fim": 17.28,
+    "segura": 1.5
+   },
+   {
+    "raw": "b10",
+    "ini": 24.85,
+    "fim": 26.46,
+    "segura": 1.5
+   },
+   {
+    "raw": "b10",
+    "ini": 26.46,
+    "fim": 27.4,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "b10a",
+    "corte": 0,
+    "em": 7.93,
+    "legenda": "No jogo de pênalti você também vai pro gol: pegou! +7 pro Cruzeiro!",
+    "audio": "nar/b10a.wav"
+   },
+   {
+    "id": "b10b",
+    "corte": 1,
+    "em": 17.12,
+    "legenda": "Voou no canto. Mais 7!",
+    "audio": "nar/b10b.wav"
+   },
+   {
+    "id": "b10c",
+    "corte": 2,
+    "em": 26.31,
+    "legenda": "Esse foi pra fora: sentiu a pressão.",
+    "audio": "nar/b10c.wav"
+   },
+   {
+    "id": "b10d",
+    "corte": 3,
+    "em": 26.6,
+    "legenda": "Cada defesa vale 7 pro placar da torcida.",
+    "audio": "nar/b10d.wav"
+   }
+  ]
+ },
+ "b11": {
+  "titulo": "MANDA PRO GRUPO",
+  "bora": "nar/bora.wav",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "b11",
+    "ini": 13.9,
+    "fim": 15.37,
+    "segura": 1.5
+   },
+   {
+    "raw": "b11r",
+    "ini": 0.0,
+    "fim": 4.0
+   },
+   {
+    "raw": "b11r",
+    "ini": 4.0,
+    "fim": 8.4,
+    "segura": 0.5
+   },
+   {
+    "raw": "b11p",
+    "ini": 0.0,
+    "fim": 4.5
+   }
+  ],
+  "falas": [
+   {
+    "id": "b11a",
+    "corte": 0,
+    "em": 15.21,
+    "legenda": "Cara a cara no jogo de futebol: gol no cantinho! +36 pro Mirassol!",
+    "audio": "nar/b11a.wav"
+   },
+   {
+    "id": "b11b",
+    "corte": 1,
+    "em": 2.0,
+    "legenda": "Fez? Agora manda.",
+    "audio": "nar/b11b.wav"
+   },
+   {
+    "id": "b11c",
+    "corte": 2,
+    "em": 4.3,
+    "legenda": "O card: 3 chutes, 36 pontos pro Mirassol.",
+    "audio": "nar/b11c.wav"
+   },
+   {
+    "id": "b11d",
+    "corte": 3,
+    "em": 0.3,
+    "legenda": "Cada ponto vai pro placar da torcida de quem joga.",
+    "audio": "nar/b11d.wav"
+   }
+  ]
+ },
+ "b12": {
+  "titulo": "PROVA DO VITÓRIA",
+  "bora": "nar/bora.wav",
+  "recorte_topo": 447,
+  "cama": true,
+  "sons_extra": {
+   "b12": [
+    [
+     "somApito",
+     [
+      false
+     ],
+     1.55
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.8
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     9.27
+    ]
+   ]
+  },
+  "cortes": [
+   {
+    "raw": "b12",
+    "ini": 1.5,
+    "fim": 3.85,
+    "segura": 0
+   },
+   {
+    "raw": "b12",
+    "ini": 3.85,
+    "fim": 4.1,
+    "segura": 1.5
+   },
+   {
+    "raw": "b12",
+    "ini": 5.5,
+    "fim": 9.3,
+    "segura": 0
+   },
+   {
+    "raw": "b12",
+    "ini": 9.3,
+    "fim": 9.6,
+    "segura": 1.5
+   },
+   {
+    "raw": "b12",
+    "ini": 10.6,
+    "fim": 12.6,
+    "segura": 0.8
+   }
+  ],
+  "falas": [
+   {
+    "id": "b12a",
+    "corte": 0,
+    "em": 1.55,
+    "legenda": "Prova de Boleiro: o apelido do Vitória?",
+    "audio": "nar/b12a.wav"
+   },
+   {
+    "id": "b12b",
+    "corte": 1,
+    "em": 3.9,
+    "legenda": "Leão da Barra! Acertou.",
+    "audio": "nar/b12b.wav"
+   },
+   {
+    "id": "b12c",
+    "corte": 2,
+    "em": 5.55,
+    "legenda": "O Barradão abriu em 1986 contra quem?",
+    "audio": "nar/b12c.wav"
+   },
+   {
+    "id": "b12d",
+    "corte": 3,
+    "em": 9.35,
+    "legenda": "Santos! Na conta do Vitória.",
+    "audio": "nar/b12d.wav"
+   },
+   {
+    "id": "b12e",
+    "corte": 4,
+    "em": 10.9,
+    "legenda": "Leva 16 pro Vitória… ou segue?",
+    "audio": "nar/b12e.wav"
+   }
+  ]
+ },
+ "b13": {
+  "titulo": "TRÊS JEITOS DE BATER",
+  "bora": "nar/bora.wav",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "b13",
+    "ini": 1.6,
+    "fim": 3.21,
+    "segura": 1.5
+   },
+   {
+    "raw": "b13",
+    "ini": 13.2,
+    "fim": 14.7,
+    "segura": 1.5
+   },
+   {
+    "raw": "b13",
+    "ini": 14.7,
+    "fim": 15.1,
+    "segura": 0.2
+   },
+   {
+    "raw": "b13",
+    "ini": 24.6,
+    "fim": 26.95,
+    "segura": 1.5
+   },
+   {
+    "raw": "b13",
+    "ini": 26.95,
+    "fim": 27.35,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "b13a",
+    "corte": 0,
+    "em": 3.05,
+    "legenda": "Jogo de pênalti: no canto, +8 pro Chapecoense!",
+    "audio": "nar/b13a.wav"
+   },
+   {
+    "id": "b13b",
+    "corte": 1,
+    "em": 14.54,
+    "legenda": "No ângulo: +12!",
+    "audio": "nar/b13b.wav"
+   },
+   {
+    "id": "b13c",
+    "corte": 3,
+    "em": 26.79,
+    "legenda": "E de cavadinha: +13!",
+    "audio": "nar/b13c.wav"
+   },
+   {
+    "id": "b13d",
+    "corte": 4,
+    "em": 27.0,
+    "legenda": "Três jeitos de bater, e cada um vale um tanto.",
+    "audio": "nar/b13d.wav"
+   }
+  ]
+ },
+ "b14": {
+  "titulo": "MANDA PRO GRUPO",
+  "bora": "nar/bora.wav",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "b14",
+    "ini": 12.2,
+    "fim": 15.0,
+    "segura": 1.0
+   },
+   {
+    "raw": "b14",
+    "ini": 15.0,
+    "fim": 17.6
+   },
+   {
+    "raw": "b14",
+    "ini": 17.6,
+    "fim": 21.8,
+    "segura": 0.4
+   },
+   {
+    "raw": "b14p",
+    "ini": 0.0,
+    "fim": 4.5
+   }
+  ],
+  "falas": [
+   {
+    "id": "b14a",
+    "corte": 0,
+    "em": 13.5,
+    "legenda": "Adivinhe o time: achou em 4 chutes! +55 pro Bragantino!",
+    "audio": "nar/b14a.wav"
+   },
+   {
+    "id": "b14b",
+    "corte": 1,
+    "em": 16.3,
+    "legenda": "Fez? Agora manda.",
+    "audio": "nar/b14b.wav"
+   },
+   {
+    "id": "b14c",
+    "corte": 2,
+    "em": 17.8,
+    "legenda": "O card leva a grade, sem entregar o time.",
+    "audio": "nar/b14c.wav"
+   },
+   {
+    "id": "b14d",
+    "corte": 3,
+    "em": 0.3,
+    "legenda": "Cada ponto vai pro placar da torcida de quem joga.",
+    "audio": "nar/b14d.wav"
+   }
+  ]
+ }
+}

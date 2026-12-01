@@ -1,6 +1,6 @@
 # sv1 · Corinthians · falta (sem voz, 4º horário)
 
-Vídeo: `v/sv1-falta-timao-c.mp4` (sem voz: som do jogo, fundo de torcida e a legenda da fala na tela; sem a linha "Voz: ElevenLabs"; selo de IA ligado). Instagram sex 04/12, 9h30 (o TikTok de 04 a 06/12 está cheio: entra numa vaga a partir de 14/12). O título do lance (que cita competição) fica escondido no vídeo, como no a5.
+Vídeo: `v/sv1-falta-timao-c.mp4` (sem voz: som do jogo, fundo de torcida e a legenda da fala na tela; sem a linha "Voz: ElevenLabs"; selo de IA ligado). Instagram sex 04/12, 18h; TikTok sex 04/12, 21h. O título do lance (que cita competição) fica escondido no vídeo, como no a5.
 
 ## Instagram (Reel)
 

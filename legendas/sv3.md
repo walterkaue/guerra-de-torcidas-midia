@@ -1,6 +1,6 @@
 # sv3 · Bahia · pênalti (cavadinha) (sem voz, 4º horário)
 
-Vídeo: `v/sv3-cavadinha-bahia-c.mp4` (sem voz: som do jogo, fundo de torcida e a legenda da fala na tela; sem a linha "Voz: ElevenLabs"; selo de IA ligado). Instagram dom 06/12, 9h30 (24 h depois do pênalti a6 das 9h30 de sábado; TikTok cheio). Nada de final, competição nem os dois times de domingo. O placar da disputa mostra Bahia × Ceará, como no jogo.
+Vídeo: `v/sv3-cavadinha-bahia-c.mp4` (sem voz: som do jogo, fundo de torcida e a legenda da fala na tela; sem a linha "Voz: ElevenLabs"; selo de IA ligado). Instagram e TikTok qua 09/12, 9h30 (o lote C fica sem pênalti de 08 a 10/12, 9h30). O placar da disputa mostra Bahia × Ceará, como no jogo.
 
 ## Instagram (Reel)
 

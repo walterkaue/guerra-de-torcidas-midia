@@ -65,14 +65,19 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | dom 06/12 | 16h | ct8 | Corinthians | carrossel do Instagram (`type: post`) · lance (pênalti) | canto ou cavadinha? (imagens, na ordem: `https://guerra-de-torcidas-midia.vercel.app/c/ct8-1.jpg` a `ct8-5.jpg`, 5 no total; legenda em `legendas/ct8.md`) | CT | aprovado IG dom 16h |
 | dom 06/12 | 18h | LD1 | São Paulo | **Lembra desse?** falta (`sao-paulo-2011-gol-100`) | Gol 100 do goleiro: 27/03/2011, Barueri, 8' do 2º tempo, no ângulo, 2 a 1 no Corinthians; carimba no mesmo ângulo (+8). Legendas prontas em `legendas/ld1.md` | B | a gravar na quinta 03/12 (roteiro e legenda com ok do Kauê em 30/11; ainda não vai para a agenda). IG e YouTube dom 18h; TikTok na semana de 07/12 |
 | dom 06/12 | 21h | b16 | todos | Tabela da semana | fecha hoje (número real) | B | ideia |
+| qua 02/12 | 20h | r1 | — (sem time) | **reativo**, pênalti, sem voz | antes do apito: a rodada final começa 21h30; ângulo +12, defesa +7, ângulo +12; placar da disputa fora do quadro (IG `v/r1-antes-do-apito-ig-c.mp4`, TikTok `v/r1-antes-do-apito-tt-c.mp4`; `legendas/r1.md`) | SV | **pronto** IG qua 20h; TikTok qua 20h (agendar pela conversa, com o ok do Kauê na folha, se o "aplica" não tiver vindo) |
+| sex 04/12 | 18h IG · 21h TikTok | sv1 | Corinthians | falta, sem voz | na barreira, depois no ângulo, +42 pro Timão (`v/sv1-falta-timao-c.mp4`; `legendas/sv1.md`) | SV | **pronto** IG sex 04/12 18h; TikTok sex 04/12 21h |
+| sáb 05/12 | 21h | sv2 | Santos | cara a cara, sem voz | cavadinha defendida, no poste e a 3ª estufou, +42 pro Peixe (`v/sv2-cara-a-cara-peixe-c.mp4`; `legendas/sv2.md`) | SV | **pronto** IG sáb 05/12 21h; TikTok sáb 12/12 9h30 |
+| qua 09/12 | 9h30 | sv3 | Bahia | pênalti (cavadinha), sem voz | cavadinha +13, defesa +7, na trave e no ângulo +12 (`v/sv3-cavadinha-bahia-c.mp4`; `legendas/sv3.md`) | SV | **pronto** IG qua 09/12 9h30; TikTok qua 09/12 9h30 |
+| sex 11/12 | 9h30 | sv4 | Remo | Prova, sem voz | `remo-f-02` e `remo-c-02`, para e leva 16 ou segue? (`v/sv4-prova-remo-c.mp4`; `legendas/sv4.md`) | SV | **pronto** IG sex 11/12 9h30; TikTok sex 11/12 9h30 |
 | seg 07/12 | 11h30 | c1 | Palmeiras | pênalti | | C | ideia |
 | seg 07/12 | 18h | c2 | Grêmio | falta | | C | ideia |
 | seg 07/12 | 21h | c3 | todos | Tabela | zerou: semana nova (depende do A03) | C | ideia |
 | 08 a 13/12 | 3 por dia | c4–c21 | 2ª volta dos 20 (clássicos: Fla-Flu, Grenal, Atletiba, Majestoso, Dérbi) | todos os modos | | C | ideia |
-| ter 08/12 | 18h | LD2 | Flamengo | Lembra desse? (`flamengo-2019-virada-em-lima`) | A virada em Lima: nos acréscimos, de canhota, 2 a 1 no River Plate | C | ideia |
-| qui 10/12 | 18h | LD3 | Internacional | Lembra desse? (`internacional-1975-gol-iluminado`) | O Gol Iluminado: cabeçada no único pedaço de sol do campo, 1 a 0 no Cruzeiro | C | ideia |
+| ter 08/12 | 18h | LD2 | Flamengo | Lembra desse? (`flamengo-2019-virada-em-lima`), sem voz | A virada em Lima: placa 23/11/2019 · LIMA · ACRÉSCIMOS, carimba no meio (+8), a 2ª o goleiro pega (`v/ld2-virada-em-lima-c.mp4`; legendas em `legendas/ld2.md`) | SV | **pronto** IG ter 08/12 18h; YouTube ter 08/12 18h; TikTok ter 15/12 9h30 |
+| qui 10/12 | 18h | LD3 | Internacional | Lembra desse? (`internacional-1975-gol-iluminado`), sem voz | O Gol Iluminado: placa 14/12/1975 · BEIRA-RIO · 11' DO 2º TEMPO, carimba (+8), a 2ª entra fora da marca (`v/ld3-gol-iluminado-c.mp4`; `legendas/ld3.md`) | SV | **pronto** IG qui 10/12 18h; YouTube qui 10/12 18h; TikTok qui 17/12 9h30 |
 | sáb 12/12 | YT longo | L2 | — | longo "10 cavadinhas contra o goleiro que aprende" | | C | ideia |
-| dom 13/12 | 18h | LD4 | Vasco | Lembra desse? (`vasco-2000-virada-do-seculo`) | A Virada do Século: 3 a 0 contra e um a menos, 4 a 3 no Palmeiras aos 48 | C | ideia |
+| dom 13/12 | 18h | LD4 | Vasco | Lembra desse? (`vasco-2000-virada-do-seculo`), sem voz | A Virada do Século: placa 20/12/2000 · PALESTRA ITÁLIA · 48' DO 2º TEMPO, carimba embaixo no meio (+8), a 2ª o goleiro pega (`v/ld4-virada-do-seculo-c.mp4`; `legendas/ld4.md`) | SV | **pronto** IG dom 13/12 18h; YouTube dom 13/12 18h; TikTok dom 20/12 9h30 |
 | ter 15/12 | 18h | LD5 | Corinthians | Lembra desse? (`corinthians-1977-fim-do-jejum`) | O gol que acabou com o jejum: rebote aos 36, quase 23 anos depois | D | ideia |
 | qui 17/12 | 18h | LD6 | Atlético-MG | Lembra desse? (`atletico-mg-2013-a-cabecada-dos-penaltis`) | A cabeçada que levou aos pênaltis: 2 a 0 no Olimpia no fim do jogo | D | ideia |
 | dom 20/12 | 18h | LD7 | Botafogo | Lembra desse? (`botafogo-1989-gol-da-libertacao`) | O gol da libertação: 1 a 0 no Flamengo, 21 anos sem título | D | ideia |
@@ -87,6 +92,27 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 **Lote A ajustado e agendado (29/11):** os 8 vídeos `-n` foram remontados pelo parecer de direção às 17h50 (pausa no balão, moldura, cartão de 2,5 s, apresentação nova que abre no gol; detalhes no `gravacao/LEIA.md`). O Kauê aprovou às 18h16 e, às 18h19, o vídeo dos 22 posts do Buffer foi trocado pela versão narrada, sem mudar dia, hora nem canal, com "Voz: ElevenLabs (elevenlabs.io)" no fim da legenda e o selo de IA ligado nas três redes.
 
 ## Cartões: hipóteses e teste de formatos (01/12)
+
+**Sem voz (01/12, item 5 da Ofensiva, ids `r` e `sv`; prefixo SV no lote):** vídeos só com o som do jogo, o fundo de torcida e a legenda da fala na tela, sem a linha "Voz: ElevenLabs" e com o selo de IA ligado; montagem `gravacao/montar_sv.py` (`specs_sv.json`) e capa `gravacao/capas/prepor709_sv.sh` (`gravacao/LEIA.md`, item 22). Status **pronto**: só vira `aprovado` com o ok do Kauê na folha **e** o "aplica" da tarefa das 22h13 (o texto antigo dela termina toda legenda com "Voz: ElevenLabs"). Exceção: o r1, que a própria conversa agenda com o ok do Kauê se o "aplica" não tiver vindo.
+
+### Grade de 04 a 13/12 (item 5, 01/12; proposta para a folha)
+
+Instagram e TikTok com 4 vídeos por dia (9h30, 11h30, 18h e 21h) e YouTube com 2. "Agendado" e "aprovado" vêm do Buffer e deste calendário (lidos em 01/12, 13h); "proposta" é dos itens 4 e 6, que ainda passam pela folha; **VAGA** é o que falta gravar. O mesmo modo nunca a menos de 24 h no mesmo canal (vale para os cartões: carrosséis às 13h30 e às 16h, Photo Mode no TikTok).
+
+| Dia | Instagram (Reels) | TikTok | YouTube |
+|---|---|---|---|
+| sex 04/12 | 9h30 **VAGA** (só como jogar, Casa ou Perfil cabem) · 11h30 b9 · 18h sv1 · 21h b11 (proposta; mesmo modo do carrossel ct3 de 13h30, cara a cara) | 9h30 b4 (guardado) · 11h30 b9 · 19h a4 (agendado) · 21h sv1 | b10 18h e b11 21h (propostas do item 6) |
+| sáb 05/12 | 9h30 a6 (agendado) · 11h30 b12 (proposta) · 18h **VAGA** (só Casa ou Perfil cabem) · 21h sv2 | 9h30 a6 (agendado) · 11h30 b12 (proposta) · 18h **VAGA** (Casa ou Perfil) · 21h b11 (proposta do item 6 era sex 21h; aqui, para o b4 caber na sexta) | L1 (item 1) e b12 11h30 (proposta) |
+| dom 06/12 | 9h30 **VAGA** (como jogar, Casa ou Perfil; o b13 é pênalti e bate no ct8 das 16h) · 11h30 b14 (proposta) · 18h LD1 (item 1) · 21h b16 (item 1) | 9h30 a7 (agendado) · 11h30 b14 (proposta) · 18h b7 (guardado; o b13 fica para 08/12) · 21h b16 | a6 9h30 (agendado) e LD1 18h |
+| seg 07/12 | 9h30 **VAGA** (cara a cara, Casa ou Perfil) · c1 11h30 · c2 18h · c3 21h | 9h30 b1 (guardado) · c1 · c2 · c3 | 2 do lote C |
+| ter 08/12 | c4 · c5 · LD2 18h · c6 (dia do "Lembra desse?": o LD2 é o 4º) | 9h30 b13 (pênalti, se o lote C não puser pênalti entre 07 9h30 e 09 9h30 no TikTok) · c4 · c5 · c6 | LD2 18h e 1 do lote C |
+| qua 09/12 | 9h30 sv3 · c7 · c8 · c9 (lote C sem pênalti de 08 9h30 a 10 9h30) | 9h30 sv3 · c7 · c8 · c9 | 2 do lote C |
+| qui 10/12 | c10 · c11 · LD3 18h · c12 | 9h30 **VAGA** · c10 · c11 · c12 | LD3 18h e 1 do lote C |
+| sex 11/12 | 9h30 sv4 · c13 · c14 · c15 (lote C sem Prova de 10 9h30 a 12 9h30) | 9h30 sv4 · c13 · c14 · c15 | 2 do lote C |
+| sáb 12/12 | 9h30 **VAGA** · c16 · c17 · c18 | 9h30 sv2 (cara a cara) · c16 · c17 · c18 | L2 e 1 do lote C |
+| dom 13/12 | c19 · c20 · LD4 18h · c21 | 9h30 **VAGA** · c19 · c20 · c21 | LD4 18h e 1 do lote C |
+
+**O que a grade pede aos outros itens:** (1) o b11 no TikTok vai para sáb 21h (o b4, guardado, fica na sexta 9h30) e no Instagram bate no carrossel ct3 (cara a cara, mesmo dia): mover um dos dois; (2) o b13 (pênalti) sai do Instagram de domingo (bate no ct8) e vai ao TikTok de ter 08/12 9h30; (3) o lote C respeita as janelas de pênalti (08 a 10/12) e de Prova (10 a 12/12) acima e, nos dias de "Lembra desse?", fica com 3 no Instagram; (4) o b10 fica no YouTube de sexta e entra no Instagram e no TikTok numa vaga de 07/12 em diante (pênalti). **Vagas que sobram para a 2ª conversa do item 5:** Instagram 04/12 9h30, 05/12 18h, 06/12 9h30, 07/12 9h30 e 12/12 9h30; TikTok 05/12 18h, 10/12 9h30 e 13/12 9h30 (e o sv1, o sv2 e o sv3 no TikTok de 14/12 em diante, se o lote D tiver vaga).
 
 **Teste de formatos no Buffer (01/12, 11h45, só rascunho, com o ok do Kauê das 10h24; nada agendado nem publicado; rascunho só se apaga com ordem dele):**
 - Teste de formatos: **passou** · carrossel do Instagram (post com 6 imagens, `ct1`; rascunho `6b0edd648083b9c2f07b91d3`). O Buffer aceitou o `post` com vários JPEG 1080×1440 e guardou o selo de IA. O que só se confirma no 1º post de verdade: que o Instagram o mostre como carrossel (o conector não nomeia "carrossel").
@@ -104,11 +130,11 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 |---|---|---|---|
 | Athletico-PR | b7 | | |
 | Atlético-MG | b4 | LD6 | |
-| Bahia | b3 | | |
+| Bahia | b3 | sv3 | |
 | Botafogo | b1 | LD7 | |
 | Bragantino | b14 | | |
 | Chapecoense | b13 | | |
-| Corinthians | a4 | LD5 | |
+| Corinthians | a4 | LD5 | sv1 |
 | Coritiba | a5 | | |
 | Cruzeiro | b10 | | |
 | Flamengo | a6 | LD2 | |
@@ -117,8 +143,8 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | Internacional | a7 | LD3 | |
 | Mirassol | b11 | | |
 | Palmeiras | c1 | | |
-| Remo | b8 | | |
-| Santos | b5 | | |
+| Remo | b8 | sv4 | |
+| Santos | b5 | sv2 | |
 | São Paulo | a3 | LD1 | |
 | Vasco | b2 | LD4 | |
 | Vitória | b12 | | |

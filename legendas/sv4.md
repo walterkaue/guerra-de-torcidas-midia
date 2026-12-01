@@ -1,6 +1,6 @@
 # sv4 · Remo · Prova de Boleiro (sem voz, 4º horário)
 
-Vídeo: `v/sv4-prova-remo-c.mp4` (sem voz: som do jogo, fundo de torcida e a legenda da fala na tela; sem a linha "Voz: ElevenLabs"; selo de IA ligado). Instagram e TikTok seg 07/12, 9h30. Perguntas `remo-f-02` e `remo-c-02` (sem nome de pessoa nem de competição).
+Vídeo: `v/sv4-prova-remo-c.mp4` (sem voz: som do jogo, fundo de torcida e a legenda da fala na tela; sem a linha "Voz: ElevenLabs"; selo de IA ligado). Instagram e TikTok sex 11/12, 9h30 (o carrossel ct7, de Prova, sai dom 06/12). Perguntas `remo-f-02` e `remo-c-02` (sem nome de pessoa nem de competição).
 
 ## Instagram (Reel)
 

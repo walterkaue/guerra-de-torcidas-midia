@@ -1,6 +1,6 @@
 # sv2 · Santos · cara a cara (sem voz, 4º horário)
 
-Vídeo: `v/sv2-cara-a-cara-peixe-c.mp4` (sem voz: som do jogo, fundo de torcida e a legenda da fala na tela; sem a linha "Voz: ElevenLabs"; selo de IA ligado). Instagram sáb 05/12, 18h (TikTok cheio de 04 a 06/12: vaga a partir de 14/12). O título e a ficha do lance ficam fora.
+Vídeo: `v/sv2-cara-a-cara-peixe-c.mp4` (sem voz: som do jogo, fundo de torcida e a legenda da fala na tela; sem a linha "Voz: ElevenLabs"; selo de IA ligado). Instagram sáb 05/12, 21h; TikTok sáb 12/12, 9h30. O título e a ficha do lance ficam fora.
 
 ## Instagram (Reel)
 

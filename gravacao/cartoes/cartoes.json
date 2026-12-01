@@ -1,0 +1,630 @@
+[
+ {
+  "id": "ct1-1",
+  "tipo": "capa",
+  "etiqueta": "COMO JOGAR",
+  "t1": "3 TOQUES",
+  "t2": "ATÉ O PÊNALTI",
+  "fundo": {
+   "video": "gravacao/brutos/v7raw.mp4",
+   "t": 8.5
+  },
+  "zoom": 1.3,
+  "fx": 447,
+  "fy": 620,
+  "fy_alvo": 0.5,
+  "selo": "SEM BAIXAR",
+  "arrasta": true
+ },
+ {
+  "id": "ct1-2",
+  "tipo": "passo",
+  "n": 1,
+  "etiqueta": "SEM CADASTRO",
+  "titulo": "ESCOLHE\nSUA TORCIDA",
+  "texto": "Toca no seu time e em Bora pro jogo.",
+  "fundo": {
+   "video": "gravacao/brutos/v7raw.mp4",
+   "t": 2.5
+  },
+  "zoom": 1.05,
+  "fx": 447,
+  "fy": 1120,
+  "fy_alvo": 0.5
+ },
+ {
+  "id": "ct1-3",
+  "tipo": "passo",
+  "n": 2,
+  "etiqueta": "UMA VEZ SÓ",
+  "titulo": "DIZ A FAIXA\nDE IDADE",
+  "texto": "É pra deixar o jogo certo pra sua idade.",
+  "fundo": {
+   "video": "gravacao/brutos/v7raw.mp4",
+   "t": 4.0
+  },
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 820,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct1-4",
+  "tipo": "passo",
+  "n": 3,
+  "etiqueta": "PÊNALTI",
+  "titulo": "ARRASTA A BOLA\nPRO GOL",
+  "texto": "Curtinho e reto: cavadinha. No canto vale 8.",
+  "fundo": {
+   "video": "gravacao/brutos/v7raw.mp4",
+   "t": 6.5
+  },
+  "zoom": 1.0,
+  "fx": 447,
+  "fy": 950,
+  "fy_alvo": 0.5
+ },
+ {
+  "id": "ct1-5",
+  "tipo": "passo",
+  "n": "+8",
+  "etiqueta": "VALENDO",
+  "titulo": "CADA GOL VAI\nPRO SEU TIME",
+  "texto": "Os pontos vão pro placar da sua torcida contra o rival.",
+  "fundo": {
+   "video": "gravacao/brutos/v7raw.mp4",
+   "t": 9.5
+  },
+  "zoom": 1.05,
+  "fx": 447,
+  "fy": 900,
+  "fy_alvo": 0.5
+ },
+ {
+  "id": "ct1-6",
+  "tipo": "final",
+  "linha": "Grátis, sem aposta e sem baixar.",
+  "endereco": true
+ },
+ {
+  "id": "ct2-1",
+  "tipo": "capa",
+  "etiqueta": "FALTA",
+  "t1": "FALTA A 23 METROS",
+  "t2": "BARREIRA OU ÂNGULO?",
+  "fundo": {
+   "video": "gravacao/brutos/v5raw.mp4",
+   "t": 1.2
+  },
+  "zoom": 1.35,
+  "fy": 500,
+  "fy_alvo": 0.45,
+  "arrasta": true
+ },
+ {
+  "id": "ct2-2",
+  "tipo": "passo",
+  "n": "1ª",
+  "etiqueta": "TENTATIVA 1 DE 3",
+  "titulo": "FORTE E RETO:\nNA BARREIRA",
+  "texto": "A barreira não se mexeu. Sobram 2 tentativas.",
+  "fundo": {
+   "video": "gravacao/brutos/v5raw.mp4",
+   "t": 3.0
+  },
+  "zoom": 1.2,
+  "fy": 700,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct2-3",
+  "tipo": "passo",
+  "n": "2ª",
+  "etiqueta": "TENTATIVA 2 DE 3",
+  "titulo": "MAIS ALTO,\nPERTO DA TRAVE",
+  "texto": "A bola passa por cima da barreira e cai no canto do goleiro.",
+  "fundo": {
+   "video": "gravacao/brutos/v5raw.mp4",
+   "t": 7.4
+  },
+  "zoom": 1.4,
+  "fy": 480,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct2-4",
+  "tipo": "passo",
+  "n": "+42",
+  "etiqueta": "GOL",
+  "titulo": "NO ÂNGULO:\n42 PRO COXA",
+  "texto": "Cada falta tem 3 tentativas, e cada gol vai pro placar da sua torcida.",
+  "fundo": {
+   "video": "gravacao/brutos/v5raw.mp4",
+   "t": 8.2
+  },
+  "zoom": 1.15,
+  "fy": 640,
+  "fy_alvo": 0.45
+ },
+ {
+  "tipo": "final",
+  "linha": "Grátis, sem aposta e sem baixar.",
+  "endereco": true,
+  "id": "ct2-5",
+  "t1": "NA BARREIRA",
+  "t2": "OU NO ÂNGULO?",
+  "tam": 120
+ },
+ {
+  "id": "ct7-1",
+  "tipo": "capa",
+  "etiqueta": "PROVA DE BOLEIRO",
+  "t1": "GOLEIRO SEGUROU",
+  "t2": "MAIS DE 8 SEGUNDOS",
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 30.1
+  },
+  "zoom": 1.6,
+  "fy": 600,
+  "fy_alvo": 0.5,
+  "selo": "REGRA NOVA",
+  "arrasta": true
+ },
+ {
+  "id": "ct7-2",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DE REGRA",
+  "pergunta": "Desde as regras de 2025/26, se o goleiro segurar a bola com as mãos por mais de 8 segundos, o rival ganha o quê?",
+  "alternativas": [
+   "Tiro livre indireto",
+   "Escanteio",
+   "Pênalti",
+   "Tiro livre direto"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no fim ›"
+ },
+ {
+  "id": "ct7-3",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Goleiro com a bola nas mãos por mais de 8 segundos:",
+  "letra": "B",
+  "certa": "Escanteio",
+  "nota": "Desde as regras de 2025/26, passou de 8 segundos com a bola nas mãos, é escanteio pro rival.",
+  "fonte": "Fonte: Regras do Jogo da IFAB, edição 2025/26."
+ },
+ {
+  "tipo": "final",
+  "linha": "Cada acerto vai pro placar da sua torcida. Grátis, sem aposta.",
+  "endereco": true,
+  "id": "ct7-4",
+  "t1": "8 PERGUNTAS",
+  "t2": "NA PROVA"
+ },
+ {
+  "id": "ct8-1",
+  "tipo": "capa",
+  "etiqueta": "PÊNALTI",
+  "t1": "CANTO OU",
+  "t2": "CAVADINHA?",
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 1.6
+  },
+  "zoom": 1.0,
+  "fy": 900,
+  "fy_alvo": 0.5,
+  "arrasta": true
+ },
+ {
+  "id": "ct8-2",
+  "tipo": "passo",
+  "n": "1ª",
+  "etiqueta": "CAVADINHA · +13",
+  "titulo": "DE CAVADINHA:\nENTROU",
+  "texto": "O goleiro pulou e a bola passou por cima.",
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 3.9
+  },
+  "zoom": 1.15,
+  "fy": 620,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct8-3",
+  "tipo": "passo",
+  "n": "2ª",
+  "etiqueta": "CAVADINHA · +13",
+  "titulo": "DE NOVO:\nENTROU",
+  "texto": "Mais 13 pro Corinthians. Só que o goleiro do jogo aprende.",
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 17.2
+  },
+  "zoom": 1.3,
+  "fy": 480,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct8-4",
+  "tipo": "passo",
+  "n": "3ª",
+  "etiqueta": "ENCAIXOU",
+  "titulo": "A 3ª ELE\nJÁ ESPERAVA",
+  "texto": "Ficou parado no meio e encaixou. A cada cavadinha, ele fica mais no meio.",
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 30.1
+  },
+  "zoom": 1.15,
+  "fy": 620,
+  "fy_alvo": 0.45
+ },
+ {
+  "tipo": "final",
+  "linha": "No canto vale 8. A cavadinha que entra vale 13.",
+  "endereco": true,
+  "id": "ct8-5",
+  "t1": "CANTO OU",
+  "t2": "CAVADINHA?"
+ },
+ {
+  "id": "ex-tdd-1",
+  "tipo": "capa",
+  "etiqueta": "TIME DO DIA",
+  "t1": "O TIME DE ONTEM",
+  "t2": "VOCÊ ACERTAVA?",
+  "fundo": {
+   "video": "gravacao/brutos/v6raw.mp4",
+   "t": 10.0
+  },
+  "zoom": 1.0,
+  "fy": 1380,
+  "fy_alvo": 0.4,
+  "selo": "6 CHUTES",
+  "arrasta": true
+ },
+ {
+  "id": "ex-tdd-2",
+  "tipo": "tdd",
+  "etiqueta": "TIME DO DIA · 30/11",
+  "titulo": "CHUTES 1 E 2",
+  "linhas": [
+   {
+    "clube": "Corinthians",
+    "celulas": [
+     [
+      "SP",
+      "v"
+     ],
+     [
+      "1910↑",
+      "c"
+     ],
+     [
+      "7↓",
+      "c"
+     ],
+     [
+      "A",
+      "c"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "a"
+     ],
+     [
+      "Capital",
+      "c"
+     ]
+    ]
+   },
+   {
+    "clube": "Ponte Preta",
+    "celulas": [
+     [
+      "SP",
+      "v"
+     ],
+     [
+      "1900↑",
+      "c"
+     ],
+     [
+      "0",
+      "v"
+     ],
+     [
+      "B",
+      "a"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "a"
+     ],
+     [
+      "Interior",
+      "v"
+     ]
+    ]
+   }
+  ],
+  "vazias": 1,
+  "rotulos_vazias": [
+   "Chute 3"
+  ],
+  "rodape": "Mesmo estado, série vizinha… ›"
+ },
+ {
+  "id": "ex-tdd-3",
+  "tipo": "tdd",
+  "etiqueta": "TIME DO DIA · 30/11",
+  "titulo": "CHUTE 3",
+  "linhas": [
+   {
+    "clube": "Corinthians",
+    "celulas": [
+     [
+      "SP",
+      "v"
+     ],
+     [
+      "1910↑",
+      "c"
+     ],
+     [
+      "7↓",
+      "c"
+     ],
+     [
+      "A",
+      "c"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "a"
+     ],
+     [
+      "Capital",
+      "c"
+     ]
+    ]
+   },
+   {
+    "clube": "Ponte Preta",
+    "celulas": [
+     [
+      "SP",
+      "v"
+     ],
+     [
+      "1900↑",
+      "c"
+     ],
+     [
+      "0",
+      "v"
+     ],
+     [
+      "B",
+      "a"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "a"
+     ],
+     [
+      "Interior",
+      "v"
+     ]
+    ]
+   },
+   {
+    "clube": "Ituano",
+    "celulas": [
+     [
+      "SP",
+      "v"
+     ],
+     [
+      "1947↑",
+      "a"
+     ],
+     [
+      "0",
+      "v"
+     ],
+     [
+      "C",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#d32f2f;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "c"
+     ],
+     [
+      "Interior",
+      "v"
+     ]
+    ]
+   }
+  ],
+  "rodape": "Já sabe qual é? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ex-tdd-4",
+  "tipo": "tdd",
+  "etiqueta": "TIME DO DIA · 30/11",
+  "titulo": "ERA A FERROVIÁRIA!",
+  "linhas": [
+   {
+    "clube": "Corinthians",
+    "celulas": [
+     [
+      "SP",
+      "v"
+     ],
+     [
+      "1910↑",
+      "c"
+     ],
+     [
+      "7↓",
+      "c"
+     ],
+     [
+      "A",
+      "c"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "a"
+     ],
+     [
+      "Capital",
+      "c"
+     ]
+    ]
+   },
+   {
+    "clube": "Ponte Preta",
+    "celulas": [
+     [
+      "SP",
+      "v"
+     ],
+     [
+      "1900↑",
+      "c"
+     ],
+     [
+      "0",
+      "v"
+     ],
+     [
+      "B",
+      "a"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "a"
+     ],
+     [
+      "Interior",
+      "v"
+     ]
+    ]
+   },
+   {
+    "clube": "Ituano",
+    "celulas": [
+     [
+      "SP",
+      "v"
+     ],
+     [
+      "1947↑",
+      "a"
+     ],
+     [
+      "0",
+      "v"
+     ],
+     [
+      "C",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#d32f2f;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "c"
+     ],
+     [
+      "Interior",
+      "v"
+     ]
+    ]
+   },
+   {
+    "clube": "Ferroviária",
+    "celulas": [
+     [
+      "SP",
+      "v"
+     ],
+     [
+      "1950",
+      "v"
+     ],
+     [
+      "0",
+      "v"
+     ],
+     [
+      "C",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#7a1530;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "v"
+     ],
+     [
+      "Interior",
+      "v"
+     ]
+    ]
+   }
+  ],
+  "rodape": "Acertou no 4º chute: 55 pontos pra torcida."
+ },
+ {
+  "tipo": "final",
+  "linha": "Um clube por dia, o mesmo pra todo mundo. Grátis, sem aposta.",
+  "endereco": true,
+  "id": "ex-tdd-5",
+  "t1": "HOJE TEM",
+  "t2": "OUTRO TIME"
+ },
+ {
+  "id": "st1-1",
+  "formato": "story",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO DIA",
+  "pergunta": "Fundado em 1909, o Internacional tirou o nome de um clube de qual cidade?",
+  "alternativas": [
+   "Rio de Janeiro",
+   "Montevidéu",
+   "São Paulo",
+   "Buenos Aires"
+  ],
+  "rodape": "A resposta tá no próximo story ›",
+  "tam": 66
+ },
+ {
+  "id": "st1-2",
+  "formato": "story",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "O Internacional tirou o nome de um clube de:",
+  "letra": "C",
+  "certa": "São Paulo",
+  "nota": "Pergunta da Prova de Boleiro: 8 perguntas, e cada acerto vai pro placar da sua torcida.",
+  "fonte": ""
+ },
+ {
+  "id": "st1-3",
+  "formato": "story",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Grátis, sem aposta e sem baixar.",
+  "endereco": true,
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 17.2
+  },
+  "zoom": 1.25,
+  "fy": 700
+ }
+]

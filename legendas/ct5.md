@@ -2,7 +2,7 @@
 
 Cartões: `c/ct5-1.jpg` a `c/ct5-5.jpg` (5) · **gerar a partir de 04/12, 0h** (o clube de 04/12 sai da tabela `dia_sorteio`, conector do Supabase, só leitura) (1080×1440, 3:4; gerados por `gravacao/cartoes/cartao.py`)
 Hipótese (uma variável): Time do Dia em carrossel (o jogo do dia seguinte é igual pra todos): mais salvamentos que os de lance?
-Selo de IA: proposta de **desligar** nos cartões (só capturas do jogo e texto em código, sem voz nem imagem gerada; o Buffer não oferece o selo em foto no TikTok). Até o Kauê decidir, o Instagram vai com o selo ligado, como hoje.
+Selo de IA: **ligado** (decisão do Kauê, 01/12, 12h06): no Instagram, `isAiGenerated: true`; no Photo Mode do TikTok o Buffer não tem o campo (o post sai sem selo).
 Sem hashtag de time (entregaria a resposta). Como gerar: `python3 gravacao/cartoes/tdd.py <clube de 04/12> <chute1> <chute2> <chute3> <clube>` e as entradas ct5-1 a ct5-5 no `cartoes.json`, no molde do `ex-tdd` (exemplo do modelo, com o Time do Dia de 30/11).
 
 ## Instagram (carrossel, sáb 05/12, 13h30)

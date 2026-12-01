@@ -2,7 +2,7 @@
 
 Cartões: `c/ct4-1.jpg` a `c/ct4-7.jpg` (7) (1080×1440, 3:4; gerados por `gravacao/cartoes/cartao.py`)
 Hipótese (uma variável): carrossel mais longo (7 cartões) contra os de 5: mais gente chega ao fim ou para no meio?
-Selo de IA: proposta de **desligar** nos cartões (só capturas do jogo e texto em código, sem voz nem imagem gerada; o Buffer não oferece o selo em foto no TikTok). Até o Kauê decidir, o Instagram vai com o selo ligado, como hoje.
+Selo de IA: **ligado** (decisão do Kauê, 01/12, 12h06): no Instagram, `isAiGenerated: true`; no Photo Mode do TikTok o Buffer não tem o campo (o post sai sem selo).
 
 ## Instagram (carrossel, sex 04/12, 16h)
 

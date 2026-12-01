@@ -2,7 +2,7 @@
 
 Cartões: `c/ct1-1.jpg` a `c/ct1-6.jpg` (6) (1080×1440, 3:4; gerados por `gravacao/cartoes/cartao.py`)
 Hipótese (uma variável): o 1º carrossel da conta: os passos em cartões guardam mais salvamentos que o Reel de como jogar (a7, 30/11)? Leitura só descritiva.
-Selo de IA: proposta de **desligar** nos cartões (só capturas do jogo e texto em código, sem voz nem imagem gerada; o Buffer não oferece o selo em foto no TikTok). Até o Kauê decidir, o Instagram vai com o selo ligado, como hoje.
+Selo de IA: **ligado** (decisão do Kauê, 01/12, 12h06): no Instagram, `isAiGenerated: true`; no Photo Mode do TikTok o Buffer não tem o campo (o post sai sem selo).
 
 ## Instagram (carrossel, qua 02/12, 13h30)
 

@@ -1,8 +1,8 @@
-# st1 · Stories de sex 04/12 (exemplo do modelo; só entra se o teste passar e o Kauê aprovar)
+# st1 · Stories de sex 04/12 (modelo aprovado pelo Kauê em 01/12, 12h06: "stories: sim")
 
 Cartões: `c/st1-1.jpg` (pergunta), `c/st1-2.jpg` (resposta), `c/st1-3.jpg` (Bora pro jogo, com o adesivo de link) · 1080×1920, gerados por `gravacao/cartoes/cartao.py`
 Pergunta `internacional-f-02` (dados/perguntas/lote-01.csv do jogo): sem nome de pessoa nem de competição.
-Selo de IA: a mesma proposta dos carrosséis (desligar); o rascunho de teste foi com o selo ligado, como a regra de hoje.
+Selo de IA: **ligado** (decisão do Kauê, 01/12, 12h06): no Instagram, `isAiGenerated: true`; em cada um dos 3 posts.
 
 ## Instagram (Story, 3 posts no Buffer: um por cartão)
 

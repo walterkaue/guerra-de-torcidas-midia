@@ -2,7 +2,7 @@
 
 Cartões: `c/ct7-1.jpg` a `c/ct7-4.jpg` (4) (1080×1440, 3:4; gerados por `gravacao/cartoes/cartao.py`)
 Hipótese (uma variável): Prova em carrossel com a resposta só no último cartão: mais gente vai até o fim que nos carrosséis de passos?
-Selo de IA: proposta de **desligar** nos cartões (só capturas do jogo e texto em código, sem voz nem imagem gerada; o Buffer não oferece o selo em foto no TikTok). Até o Kauê decidir, o Instagram vai com o selo ligado, como hoje.
+Selo de IA: **ligado** (decisão do Kauê, 01/12, 12h06): no Instagram, `isAiGenerated: true`; no Photo Mode do TikTok o Buffer não tem o campo (o post sai sem selo).
 Pergunta `geral-c-03` (dados/perguntas/lote-01.csv do jogo): sem nome de pessoa nem de competição. Fonte: Regras do Jogo da IFAB 2025/26.
 
 ## Instagram (carrossel, dom 06/12, 13h30)

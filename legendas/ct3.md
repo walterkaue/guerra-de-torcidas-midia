@@ -2,7 +2,7 @@
 
 Cartões: `c/ct3-1.jpg` a `c/ct3-5.jpg` (5) (1080×1440, 3:4; gerados por `gravacao/cartoes/cartao.py`)
 Hipótese (uma variável): horário: mesmo dia, 13h30 (ct3) contra 16h (ct4).
-Selo de IA: proposta de **desligar** nos cartões (só capturas do jogo e texto em código, sem voz nem imagem gerada; o Buffer não oferece o selo em foto no TikTok). Até o Kauê decidir, o Instagram vai com o selo ligado, como hoje.
+Selo de IA: **ligado** (decisão do Kauê, 01/12, 12h06): no Instagram, `isAiGenerated: true`; no Photo Mode do TikTok o Buffer não tem o campo (o post sai sem selo).
 
 ## Instagram (carrossel, sex 04/12, 13h30)
 

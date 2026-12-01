@@ -36,7 +36,7 @@ def rodar(lance_titulo, alvos, saida, semente, prefs, extra=90, espera_mira=14, 
                 arraste = [('pointerdown',) + pts[0]] + [('pointermove',) + p for p in pts[1:-1]] + [('pointerup',) + pts[-1]]
             else:
                 espera = 0
-        res = g.js("() => JSON.stringify((window.__lances.resultados || []).map(r => [r.desfecho, r.pontos, r.angulo]))")
+        res = g.js("() => JSON.stringify((window.__lances.resultados || []).map(r => [r.desfecho, r.pontos, r.angulo, !!r.recriou]))")
         sons = g.fim()
         return fases, sons, marcas, res
 

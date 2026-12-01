@@ -41,7 +41,7 @@ def rodar(c):
                 pg.wait_for_timeout(2600); pg.screenshot(path=c['shot'].replace('.png', f'_{n}.png'))
             pg.wait_for_function(f"() => (window.__lances.resultados || []).length >= {n}", timeout=20000)
         pg.wait_for_timeout(500)
-        res = pg.evaluate("() => (window.__lances.resultados || []).map(r => [r.desfecho, r.pontos, r.angulo])")
+        res = pg.evaluate("() => (window.__lances.resultados || []).map(r => [r.desfecho, r.pontos, r.angulo, !!r.recriou])")
         b.close()
         return res
 

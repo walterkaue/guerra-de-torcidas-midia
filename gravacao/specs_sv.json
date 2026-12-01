@@ -1,0 +1,578 @@
+{
+ "r1-ig": {
+  "recorte_topo": 190,
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "r1",
+    "ini": 1.9,
+    "fim": 3.2,
+    "segura": 1.5
+   },
+   {
+    "raw": "r1",
+    "ini": 3.2,
+    "fim": 3.55,
+    "segura": 0.2
+   },
+   {
+    "raw": "r1",
+    "ini": 9.0,
+    "fim": 10.35,
+    "segura": 1.5
+   },
+   {
+    "raw": "r1",
+    "ini": 10.35,
+    "fim": 10.8
+   },
+   {
+    "raw": "r1",
+    "ini": 13.4,
+    "fim": 14.7,
+    "segura": 1.5
+   },
+   {
+    "raw": "r1",
+    "ini": 14.7,
+    "fim": 15.0,
+    "segura": 0.3
+   }
+  ],
+  "titulo": "ANTES DO APITO",
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.04,
+    "legenda": "No ângulo! +12 pra sua torcida."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 10.19,
+    "legenda": "Defendeu: +7."
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 14.53,
+    "legenda": "A rodada final começa 21h30."
+   },
+   {
+    "id": "d",
+    "corte": 5,
+    "legenda": "Bate o pênalti do seu time antes do apito!",
+    "em": 14.75
+   }
+  ]
+ },
+ "r1-tt": {
+  "recorte_topo": 190,
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "r1",
+    "ini": 1.9,
+    "fim": 3.2,
+    "segura": 1.5
+   },
+   {
+    "raw": "r1",
+    "ini": 3.2,
+    "fim": 3.55,
+    "segura": 0.2
+   },
+   {
+    "raw": "r1",
+    "ini": 9.0,
+    "fim": 10.35,
+    "segura": 1.5
+   },
+   {
+    "raw": "r1",
+    "ini": 10.35,
+    "fim": 10.8
+   },
+   {
+    "raw": "r1",
+    "ini": 13.4,
+    "fim": 14.7,
+    "segura": 1.5
+   },
+   {
+    "raw": "r1",
+    "ini": 14.7,
+    "fim": 15.0,
+    "segura": 0.3
+   }
+  ],
+  "titulo": "JOGO DE PÊNALTI",
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.04,
+    "legenda": "Jogo de pênalti: no ângulo vale +12!"
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 10.19,
+    "legenda": "Defendeu: +7."
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 14.53,
+    "legenda": "A rodada final começa 21h30."
+   },
+   {
+    "id": "d",
+    "corte": 5,
+    "legenda": "Bate o pênalti do seu time antes do apito!",
+    "em": 14.75
+   }
+  ]
+ },
+ "ld2": {
+  "titulo": "A VIRADA EM LIMA",
+  "cama": true,
+  "placa": {
+   "l1": "23/11/2019",
+   "l2": "LIMA · ACRÉSCIMOS DO 2º TEMPO",
+   "a": 0,
+   "b": 2.0
+  },
+  "cortes": [
+   {
+    "raw": "ld2",
+    "ini": 1.0,
+    "fim": 4.11,
+    "segura": 2.5
+   },
+   {
+    "raw": "ld2",
+    "ini": 4.11,
+    "fim": 4.43,
+    "segura": 0.2
+   },
+   {
+    "raw": "ld2",
+    "ini": 9.2,
+    "fim": 11.36,
+    "segura": 1.5
+   },
+   {
+    "raw": "ld2",
+    "ini": 11.36,
+    "fim": 11.8,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.95,
+    "legenda": "Carimbou! Do meio da área, igual em Lima: +8."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 11.2,
+    "legenda": "Na 2ª tentativa, o goleiro já sabia."
+   },
+   {
+    "id": "c",
+    "corte": 3,
+    "em": 11.6,
+    "legenda": "Esse lance tá no jogo. Carimba você!"
+   }
+  ]
+ },
+ "ld3": {
+  "titulo": "O GOL ILUMINADO",
+  "cama": true,
+  "placa": {
+   "l1": "14/12/1975",
+   "l2": "BEIRA-RIO · 11' DO 2º TEMPO",
+   "a": 0,
+   "b": 2.0
+  },
+  "cortes": [
+   {
+    "raw": "ld3",
+    "ini": 1.0,
+    "fim": 4.1,
+    "segura": 2.5
+   },
+   {
+    "raw": "ld3",
+    "ini": 4.1,
+    "fim": 4.42,
+    "segura": 0.2
+   },
+   {
+    "raw": "ld3",
+    "ini": 9.2,
+    "fim": 11.35,
+    "segura": 1.5
+   },
+   {
+    "raw": "ld3",
+    "ini": 11.35,
+    "fim": 11.79,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.94,
+    "legenda": "Carimbou! Na marca da história: +8."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 11.19,
+    "legenda": "Gol, mas fora da marca: sem o +8."
+   },
+   {
+    "id": "c",
+    "corte": 3,
+    "em": 11.59,
+    "legenda": "Esse lance tá no jogo. Carimba você!"
+   }
+  ]
+ },
+ "ld4": {
+  "titulo": "A VIRADA DO SÉCULO",
+  "cama": true,
+  "placa": {
+   "l1": "20/12/2000",
+   "l2": "PALESTRA ITÁLIA · 48' DO 2º TEMPO",
+   "a": 0,
+   "b": 2.0
+  },
+  "cortes": [
+   {
+    "raw": "ld4",
+    "ini": 1.0,
+    "fim": 4.11,
+    "segura": 2.5
+   },
+   {
+    "raw": "ld4",
+    "ini": 4.11,
+    "fim": 4.43,
+    "segura": 0.2
+   },
+   {
+    "raw": "ld4",
+    "ini": 9.2,
+    "fim": 11.39,
+    "segura": 1.5
+   },
+   {
+    "raw": "ld4",
+    "ini": 11.39,
+    "fim": 11.83,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.95,
+    "legenda": "Carimbou! Empurrou pro gol, como aos 48: +8."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 11.23,
+    "legenda": "Na 2ª tentativa, o goleiro já sabia."
+   },
+   {
+    "id": "c",
+    "corte": 3,
+    "em": 11.63,
+    "legenda": "Esse lance tá no jogo. Carimba você!"
+   }
+  ]
+ },
+ "sv1": {
+  "titulo": "JOGO DE FALTA",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "sv1",
+    "ini": 1.6,
+    "fim": 3.1,
+    "segura": 2.6
+   },
+   {
+    "raw": "sv1",
+    "ini": 3.1,
+    "fim": 3.5,
+    "segura": 0.2
+   },
+   {
+    "raw": "sv1",
+    "ini": 6.6,
+    "fim": 8.14,
+    "segura": 2.8
+   },
+   {
+    "raw": "sv1",
+    "ini": 8.14,
+    "fim": 9.3,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 2.93,
+    "legenda": "Jogo de falta: a 1ª parou na barreira."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 7.97,
+    "legenda": "A 2ª no ângulo: +42 pro Timão!"
+   },
+   {
+    "id": "c",
+    "corte": 3,
+    "em": 8.3,
+    "legenda": "Cada lance tem 3 chances. Bora?"
+   }
+  ]
+ },
+ "sv2": {
+  "titulo": "CARA A CARA",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "sv2",
+    "ini": 2.9,
+    "fim": 4.57,
+    "segura": 1.5
+   },
+   {
+    "raw": "sv2",
+    "ini": 4.57,
+    "fim": 4.9,
+    "segura": 0.2
+   },
+   {
+    "raw": "sv2",
+    "ini": 9.0,
+    "fim": 10.27,
+    "segura": 1.5
+   },
+   {
+    "raw": "sv2",
+    "ini": 10.27,
+    "fim": 10.6
+   },
+   {
+    "raw": "sv2",
+    "ini": 14.8,
+    "fim": 15.97,
+    "segura": 1.5
+   },
+   {
+    "raw": "sv2",
+    "ini": 15.97,
+    "fim": 16.3,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.4,
+    "legenda": "Cavadinha no cara a cara? O goleiro pegou."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 10.1,
+    "legenda": "Na trave!"
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 15.8,
+    "legenda": "A 3ª estufou: +42 pro Peixe!"
+   },
+   {
+    "id": "d",
+    "corte": 5,
+    "em": 16.15,
+    "legenda": "Cada lance tem 3 chances. Bora?"
+   }
+  ]
+ },
+ "sv3": {
+  "titulo": "CAVADINHA",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "sv3",
+    "ini": 1.6,
+    "fim": 3.97,
+    "segura": 1.5
+   },
+   {
+    "raw": "sv3",
+    "ini": 3.97,
+    "fim": 4.3,
+    "segura": 0.2
+   },
+   {
+    "raw": "sv3",
+    "ini": 10.4,
+    "fim": 11.91,
+    "segura": 1.5
+   },
+   {
+    "raw": "sv3",
+    "ini": 11.91,
+    "fim": 12.3
+   },
+   {
+    "raw": "sv3",
+    "ini": 15.0,
+    "fim": 16.26,
+    "segura": 1.5
+   },
+   {
+    "raw": "sv3",
+    "ini": 16.26,
+    "fim": 16.6,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.8,
+    "legenda": "Cavadinha! +13 pro Bahia."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 11.74,
+    "legenda": "Defendeu: +7."
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 16.09,
+    "legenda": "Na trave e no ângulo: +12!"
+   },
+   {
+    "id": "d",
+    "corte": 5,
+    "em": 16.45,
+    "legenda": "Cada ponto vai pro placar da torcida. Bora?"
+   }
+  ]
+ },
+ "sv4": {
+  "titulo": "PROVA DE BOLEIRO",
+  "cama": true,
+  "recorte_topo": 447,
+  "sons_extra": {
+   "sv4": [
+    [
+     "somApito",
+     [
+      false
+     ],
+     1.55
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.8
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     9.23
+    ]
+   ]
+  },
+  "cortes": [
+   {
+    "raw": "sv4",
+    "ini": 1.5,
+    "fim": 3.95,
+    "segura": 1.5
+   },
+   {
+    "raw": "sv4",
+    "ini": 3.95,
+    "fim": 4.5,
+    "segura": 0.2
+   },
+   {
+    "raw": "sv4",
+    "ini": 6.6,
+    "fim": 9.4,
+    "segura": 1.5
+   },
+   {
+    "raw": "sv4",
+    "ini": 9.4,
+    "fim": 9.8
+   },
+   {
+    "raw": "sv4",
+    "ini": 10.75,
+    "fim": 12.0,
+    "segura": 2.0
+   }
+  ],
+  "falas": [
+   {
+    "id": "o",
+    "corte": 0,
+    "em": 1.52,
+    "dur": 1.6,
+    "legenda": "Pergunta do Remo: sabe essa?"
+   },
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.8,
+    "legenda": "Leão Azul! Acertou."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 9.23,
+    "legenda": "1913! Duas de duas."
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 11.0,
+    "legenda": "Para e leva 16, ou segue? Você parava ou seguia?"
+   }
+  ]
+ }
+}

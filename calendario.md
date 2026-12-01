@@ -44,25 +44,25 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | qua 02/12 | 11h30 | b3 | Bahia | Prova (2 perguntas de regra) | largura do gol e grande área, leva 16 ou segue? (`v/s1-b3-pergunta-regra-c.mp4`) | B1 | agendado IG qua 11h30; **aprovado** TikTok qua 21h |
 | qua 02/12 | 18h | b4 | Atlético-MG | cara a cara (no catálogo não há falta do Atlético) | carimbou o lance, 124 pro Galo (`v/s1-b4-carimbou-c.mp4`) | B1 | agendado IG qua 18h; TikTok guardado p/ semana seguinte |
 | qua 02/12 | 21h | b5 | Santos | Casa do time | Vila Belmiro, 38 taças, manto de 1913 (`v/s1-b5-casa-santos-c.mp4`) | B1 | agendado TikTok qua 11h30; **aprovado** IG qua 21h |
-| qua 02/12 | 13h30 | ct1 | — | carrossel · como jogar | 3 toques até o pênalti (`c/ct1-1.jpg` a `-6`; `legendas/ct1.md`) | CT | pronto IG qua 13h30 |
+| qua 02/12 | 13h30 | ct1 | — | carrossel do Instagram (`type: post`, várias imagens) · como jogar | 3 toques até o pênalti (imagens, na ordem: `https://guerra-de-torcidas-midia.vercel.app/c/ct1-1.jpg` a `ct1-6.jpg`, 6 no total; legenda em `legendas/ct1.md`) | CT | pronto IG qua 13h30 |
 | qui 03/12 | 11h30 | b6 | Fluminense | Prova | para ou segue? seguiu e acertou, +12 (`v/s1-b6-para-ou-segue-c.mp4`) | B1 | agendado YouTube qui 11h30; **aprovado** IG qui 11h30 e TikTok qui 21h (TikTok só depois que a Prova de ter 19h sair) |
 | qui 03/12 | 18h | b7 | Athletico-PR | pênalti | no ângulo +12, defesa +7, canto +8 (`v/s1-b7-no-angulo-c.mp4`) | B1 | agendado YouTube qui 18h; **aprovado** IG qui 18h; TikTok guardado p/ semana seguinte |
 | qui 03/12 | 21h | b8 | Remo | Perfil (vestiário) | o seu boneco: camisa 27 em campo, uniforme e número no vestiário (`v/s1-b8-seu-boneco-c.mp4`) | B1 | **aprovado** IG qui 21h e TikTok qui 11h30 |
-| qui 03/12 | 13h30 | ct2 | Coritiba | carrossel · lance (falta) | barreira ou ângulo? (`c/ct2-*.jpg`) | CT | pronto IG qui 13h30 |
+| qui 03/12 | 13h30 | ct2 | Coritiba | carrossel do Instagram (`type: post`) · lance (falta) | barreira ou ângulo? (imagens, na ordem: `https://guerra-de-torcidas-midia.vercel.app/c/ct2-1.jpg` a `ct2-5.jpg`, 5 no total; legenda em `legendas/ct2.md`) | CT | pronto IG qui 13h30 |
 | sex 04/12 | 11h30 | b9 | (dia anterior) | Time do Dia | adivinhe o de ontem | B | ideia |
 | sex 04/12 | 18h | b10 | Cruzeiro | defesa | você no gol | B | ideia |
 | sex 04/12 | 21h | b11 | Mirassol | desafio por link | manda pro grupo e encara | B | ideia |
-| sex 04/12 | 13h30 | ct3 | Botafogo | carrossel · lance (cara a cara) | canto ou cavadinha? (`c/ct3-*.jpg`) | CT | pronto IG sex 13h30 |
-| sex 04/12 | 16h | ct4 | — | carrossel · como pontua | quanto vale cada gol (`c/ct4-*.jpg`) | CT | pronto IG sex 16h |
-| sex 04/12 | 12h30 a 13h | st1 | — | Stories (3 cartões) | pergunta, resposta e Bora pro jogo com link (`c/st1-*.jpg`) | CT | exemplo do modelo: só com o teste "passou" e o ok do Kauê |
+| sex 04/12 | 13h30 | ct3 | Botafogo | carrossel do Instagram (`type: post`) · lance (cara a cara) | canto ou cavadinha? (imagens, na ordem: `https://guerra-de-torcidas-midia.vercel.app/c/ct3-1.jpg` a `ct3-5.jpg`, 5 no total; legenda em `legendas/ct3.md`) | CT | pronto IG sex 13h30 |
+| sex 04/12 | 16h | ct4 | — | carrossel do Instagram (`type: post`) · como pontua | quanto vale cada gol (imagens, na ordem: `https://guerra-de-torcidas-midia.vercel.app/c/ct4-1.jpg` a `ct4-7.jpg`, 7 no total; legenda em `legendas/ct4.md`) | CT | pronto IG sex 16h |
+| sex 04/12 | 12h30 a 13h | st1 | — | Stories do Instagram (3 posts `type: story`, um por cartão) | pergunta, resposta e Bora pro jogo com link (`https://guerra-de-torcidas-midia.vercel.app/c/st1-1.jpg`, `st1-2.jpg`, `st1-3.jpg`; textos e adesivo em `legendas/st1.md`) | CT | exemplo do modelo: só com o teste "passou" e o ok do Kauê |
 | sáb 05/12 | 11h30 | b12 | Vitória | Prova | pergunta do Vitória | B | ideia |
-| sáb 05/12 | 13h30 | ct5 | (clube de 04/12) | carrossel · Time do Dia de ontem | chute a chute, você acertava? | CT | spec pronta: **gerar em 04/12, depois da 0h**; IG sáb 13h30; TikTok (Photo Mode) sáb 13h30 |
-| sáb 05/12 | 16h | ct6 | — | carrossel · os 3 jogos | 3 jogos, um placar só (`c/ct6-*.jpg`) | CT | pronto IG sáb 16h; TikTok (Photo Mode) sex 04/12 13h30 |
+| sáb 05/12 | 13h30 | ct5 | (clube de 04/12) | carrossel do Instagram (`type: post`) · Time do Dia de ontem | chute a chute, você acertava? | CT | spec pronta: **gerar em 04/12, depois da 0h**; IG sáb 13h30; TikTok (Photo Mode: as mesmas imagens, na ordem) sáb 13h30 |
+| sáb 05/12 | 16h | ct6 | — | carrossel do Instagram (`type: post`) · os 3 jogos | 3 jogos, um placar só (imagens, na ordem: `https://guerra-de-torcidas-midia.vercel.app/c/ct6-1.jpg` a `ct6-5.jpg`, 5 no total; legenda em `legendas/ct6.md`) | CT | pronto IG sáb 16h; TikTok (Photo Mode: as mesmas imagens, na ordem) sex 04/12 13h30 |
 | 30/11 a 06/12 | já agendado\* | a6 | Flamengo × Fluminense | último pênalti | história nova: 3 a 2 na frente, perde a cobrança, o rival empata, faz o 4 a 3 e defende | B | agendado |
 | sáb 05/12 | 21h IG/TT · YT longo | b13 / L1 | Chapecoense · todos | Galeria e Carreira · longo "todos os modos" | | B | ideia |
 | dom 06/12 | 11h30 | b14 | Bragantino | desafio por link | antes do jogo, manda o link | B | ideia |
-| dom 06/12 | 13h30 | ct7 | — | carrossel · Prova | goleiro com a bola mais de 8 s (`c/ct7-*.jpg`) | CT | pronto IG dom 13h30; TikTok (Photo Mode) dom 13h30 |
-| dom 06/12 | 16h | ct8 | Corinthians | carrossel · lance (pênalti) | canto ou cavadinha? (`c/ct8-*.jpg`) | CT | pronto IG dom 16h |
+| dom 06/12 | 13h30 | ct7 | — | carrossel do Instagram (`type: post`) · Prova | goleiro com a bola mais de 8 s (imagens, na ordem: `https://guerra-de-torcidas-midia.vercel.app/c/ct7-1.jpg` a `ct7-4.jpg`, 4 no total; legenda em `legendas/ct7.md`) | CT | pronto IG dom 13h30; TikTok (Photo Mode: as mesmas imagens, na ordem) dom 13h30 |
+| dom 06/12 | 16h | ct8 | Corinthians | carrossel do Instagram (`type: post`) · lance (pênalti) | canto ou cavadinha? (imagens, na ordem: `https://guerra-de-torcidas-midia.vercel.app/c/ct8-1.jpg` a `ct8-5.jpg`, 5 no total; legenda em `legendas/ct8.md`) | CT | pronto IG dom 16h |
 | dom 06/12 | 18h | LD1 | São Paulo | **Lembra desse?** falta (`sao-paulo-2011-gol-100`) | Gol 100 do goleiro: 27/03/2011, Barueri, 8' do 2º tempo, no ângulo, 2 a 1 no Corinthians; carimba no mesmo ângulo (+8). Legendas prontas em `legendas/ld1.md` | B | a gravar na quinta 03/12 (roteiro e legenda com ok do Kauê em 30/11; ainda não vai para a agenda). IG e YouTube dom 18h; TikTok na semana de 07/12 |
 | dom 06/12 | 21h | b16 | todos | Tabela da semana | fecha hoje (número real) | B | ideia |
 | seg 07/12 | 11h30 | c1 | Palmeiras | pênalti | | C | ideia |

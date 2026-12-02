@@ -35,7 +35,7 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | 30/11 a 06/12 | já agendado\* | a1 | (Fortaleza, resposta de 24/11) | Time do Dia | adivinhe o time em 6 chutes | A | agendado |
 | 30/11 a 06/12 | já agendado\* | a2 | — | Prova | 3 segundos pra pensar | A | agendado |
 | 30/11 a 06/12 | já agendado\* | a0 | vários | apresentação (~30 s) | cada gol vai pro placar da sua torcida | A | agendado |
-| 30/11 a 06/12 | já agendado\* | a5 | Coritiba | falta com barreira | na barreira, depois no ângulo | A | agendado |
+| 30/11 a 06/12 | já agendado\* | a5 | Coritiba | falta com barreira | na barreira, depois no ângulo | A | agendado · **TikTok qua 02/12 19h: agendado no TikTok Studio (teste de entrega, ok do Kauê em 02/12, 08h28), sem post no Buffer** |
 | 30/11 a 06/12 | já agendado\* | a3 | São Paulo | cavadinha | o goleiro aprende | A | agendado |
 | 30/11 a 06/12 | já agendado\* | a7 | Internacional | como jogar | do link ao 1º gol | A | agendado |
 | 30/11 a 06/12 | já agendado\* | a4 | Corinthians | goleiro aprende | 3 cavadinhas, a 3ª ele encaixa | A | agendado |
@@ -44,7 +44,7 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | qua 02/12 | 11h30 | b3 | Bahia | Prova (2 perguntas de regra) | largura do gol e grande área, leva 16 ou segue? (`v/s1-b3-pergunta-regra-c.mp4`) | B1 | agendado IG qua 11h30 e TikTok qua 21h (conferido no Buffer em 02/12) |
 | qua 02/12 | 18h | b4 | Atlético-MG | cara a cara (no catálogo não há falta do Atlético) | carimbou o lance, 124 pro Galo (`v/s1-b4-carimbou-c.mp4`) | B1 | agendado IG qua 18h; **aprovado** TikTok sex 04/12 9h30 (grade do item 5, ok 01/12 13h56) |
 | qua 02/12 | 21h | b5 | Santos | Casa do time | Vila Belmiro, 38 taças, manto de 1913 (`v/s1-b5-casa-santos-c.mp4`) | B1 | agendado TikTok qua 11h30 e IG qua 21h (conferido no Buffer em 02/12) |
-| qua 02/12 | 13h30 | ct1 | — | carrossel do Instagram (`type: post`, várias imagens) · como jogar | 3 toques até o pênalti (imagens, na ordem: `https://guerra-de-torcidas-midia.vercel.app/c/ct1-1.jpg` a `ct1-6.jpg`, 6 no total; legenda em `legendas/ct1.md`) | CT | agendado IG qua 13h30 (tarefa das 22h13 de 01/12) |
+| qua 02/12 | 13h30 | ct1 | — | carrossel do Instagram (`type: post`, várias imagens) · como jogar | 3 toques até o pênalti (imagens, na ordem: `https://guerra-de-torcidas-midia.vercel.app/c/ct1-1.jpg` a `ct1-6.jpg`, 6 no total; legenda em `legendas/ct1.md`) | CT | publicado IG qua 02/12 13h32 (Buffer: sent, sem erro, 6 imagens, type post, selo de IA; https://www.instagram.com/p/Dgc_X7LlBlw/; como o app mostra, só o Kauê confirma) |
 | qui 03/12 | 11h30 | b6 | Fluminense | Prova | para ou segue? seguiu e acertou, +12 (`v/s1-b6-para-ou-segue-c.mp4`) | B1 | agendado YouTube qui 11h30, IG qui 11h30 e TikTok qui 21h (o TikTok pela tarefa das 22h13 de 01/12) |
 | qui 03/12 | 18h | b7 | Athletico-PR | pênalti | no ângulo +12, defesa +7, canto +8 (`v/s1-b7-no-angulo-c.mp4`) | B1 | agendado YouTube qui 18h e IG qui 18h (conferido no Buffer em 02/12); **aprovado** TikTok dom 06/12 18h (grade do item 5, ok 01/12 13h56) |
 | qui 03/12 | 21h | b8 | Remo | Perfil (vestiário) | o seu boneco: camisa 27 em campo, uniforme e número no vestiário (`v/s1-b8-seu-boneco-c.mp4`) | B1 | agendado IG qui 21h e TikTok qui 11h30 (conferido no Buffer em 02/12) |

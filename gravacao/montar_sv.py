@@ -9,6 +9,7 @@ cartão final de 2,5 s), com estas diferenças:
 - Sem "Bora pro jogo!" falado (é voz do ElevenLabs): o cartão final fica com o fundo de torcida, que segue do vídeo.
 - Áudio: som do jogo (`vol_jogo`, padrão 0.8 do pico) + cama `cama_rel` dB abaixo do som do jogo (padrão -21),
   volume final em -14 LUFS (ganho + limitador, medido), pico abaixo de -1.5 dBFS, 48 kHz (regra 12).
+  Com 1 só som de jogo no vídeo, use `fundo_alvo` (ex.: -33): o ganho acerta o fundo de torcida, não o integrado (02/12).
 - `cor709` (padrão true): converte da matriz 601 (a que o ffmpeg usa sem instrução) para a 709 e etiqueta
   (bt709/tv), pela regra 12 do prompts-prontos (teste em 01/12; ver LEIA.md, item 21).
 Uso: GRAV=~/grav python3 montar_sv.py specs_sv.json r1-ig [r1-tt ...]  (sai em $GRAV/out_sv/<id>.mp4)
@@ -46,6 +47,31 @@ def loudnorm2(entrada, saida, alvo=-14.0):
         if abs(i - alvo) < 0.25 and k: break
         ganho += alvo - i + (0.2 if k == 0 else 0)
         atual = entrada.rsplit('.', 1)[0] + f'_g{k}.mov'
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', entrada, '-af',
+                        f'volume={ganho:.2f}dB,alimiter=limit=0.79:attack=3:release=50:level=false', '-c:v', 'copy', '-c:a', 'pcm_s24le', atual], check=True)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', atual, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
+                    '-movflags', '+faststart', saida], check=True)
+    return ganho
+
+
+def fundo_mediana(arq):
+    """Mediana do volume momentâneo (LUFS M) do vídeo, sem os trechos mudos: é o nível do fundo de torcida."""
+    o = subprocess.run(['ffmpeg', '-nostats', '-i', arq, '-af', 'ebur128=metadata=1,ametadata=print:key=lavfi.r128.M', '-f', 'null', '-'],
+                       capture_output=True, text=True).stderr
+    v = sorted(float(x) for x in re.findall(r'r128\.M=(-?[\d.]+)', o) if float(x) > -70)
+    return v[len(v) // 2]
+
+
+def por_fundo(entrada, saida, alvo=-33.0):
+    """Para vídeo com 1 só som de jogo (Casa e vestiário com 1 festa, como jogar): o -14 integrado mediria quase só o fundo
+    e o subiria inteiro (02/12: fundo a -16 contra -33 dos aprovados). Aqui o ganho põe a mediana do fundo em `alvo`,
+    com o mesmo limitador; o integrado fica abaixo de -14, de propósito."""
+    atual = entrada; ganho = 0.0
+    for k in range(4):
+        f = fundo_mediana(atual)
+        if abs(f - alvo) < 0.5 and k: break
+        ganho += alvo - f
+        atual = entrada.rsplit('.', 1)[0] + f'_f{k}.mov'
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', entrada, '-af',
                         f'volume={ganho:.2f}dB,alimiter=limit=0.79:attack=3:release=50:level=false', '-c:v', 'copy', '-c:a', 'pcm_s24le', atual], check=True)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', atual, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
@@ -175,7 +201,10 @@ def montar_video(spec, pasta, saida, tmp):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + ins2 + ['-filter_complex', ';'.join(fc2), '-map', '[V]', '-map', a_ult,
                     '-t', f'{total_av:.3f}', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
                     '-profile:v', 'high'] + cor + ['-c:a', 'pcm_s16le', '-ar', '48000', bruto.replace('.mp4', '.mov')], check=True)
-    loudnorm2(bruto.replace('.mp4', '.mov'), saida)
+    if spec.get('fundo_alvo') is not None:
+        por_fundo(bruto.replace('.mp4', '.mov'), saida, spec['fundo_alvo'])
+    else:
+        loudnorm2(bruto.replace('.mp4', '.mov'), saida)
     return {'duracao': round(dur(saida), 2), 'corpo': round(total, 2),
             'falas': {f['id']: [round(t, 2), round(t + f['dur'], 2)] for f, t in zip(falas, ts)},
             'cortes': [[round(a, 2), round(a + c['fim'] - c['ini'], 2), round(c.get('segura', 0), 2)] for a, c in zip(inicios, cortes)]}

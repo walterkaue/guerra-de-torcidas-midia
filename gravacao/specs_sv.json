@@ -708,7 +708,8 @@
      9.15
     ]
    ]
-  }
+  },
+  "fundo_alvo": -33.0
  },
  "sv7": {
   "titulo": "CASA DO GALO",
@@ -813,13 +814,13 @@
     "segura": 0.2
    },
    {
-    "raw": "sv8",
+    "raw": "sv8f",
     "ini": 6.6,
     "fim": 8.55,
     "segura": 0.3
    },
    {
-    "raw": "sv8",
+    "raw": "sv8f",
     "ini": 8.55,
     "fim": 9.3,
     "segura": 0.4
@@ -856,7 +857,8 @@
     "em": 8.6,
     "legenda": "Pronto: já tá jogando pela Chape!"
    }
-  ]
+  ],
+  "fundo_alvo": -33.0
  },
  "sv9": {
   "titulo": "CASA DO VERDÃO",
@@ -991,7 +993,8 @@
      8.2
     ]
    ]
-  }
+  },
+  "fundo_alvo": -33.0
  },
  "sv11": {
   "titulo": "DO LINK AO GOL",
@@ -1022,13 +1025,13 @@
     "segura": 0.2
    },
    {
-    "raw": "sv11",
+    "raw": "sv11f",
     "ini": 6.6,
     "fim": 8.55,
     "segura": 0.3
    },
    {
-    "raw": "sv11",
+    "raw": "sv11f",
     "ini": 8.55,
     "fim": 9.3,
     "segura": 0.4
@@ -1065,6 +1068,7 @@
     "em": 8.6,
     "legenda": "Pronto: já tá jogando pelo Massa Bruta!"
    }
-  ]
+  ],
+  "fundo_alvo": -33.0
  }
 }

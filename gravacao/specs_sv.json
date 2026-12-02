@@ -574,5 +574,497 @@
     "legenda": "Para e leva 16, ou segue? Você parava ou seguia?"
    }
   ]
+ },
+ "sv5": {
+  "titulo": "CASA DO FURACÃO",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "sv5",
+    "ini": 0.0,
+    "fim": 2.8,
+    "segura": 0
+   },
+   {
+    "raw": "sv5",
+    "ini": 2.8,
+    "fim": 4.2,
+    "segura": 1.6
+   },
+   {
+    "raw": "sv5",
+    "ini": 6.2,
+    "fim": 9.4,
+    "segura": 0
+   },
+   {
+    "raw": "sv5",
+    "ini": 9.4,
+    "fim": 13.6,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 0.1,
+    "legenda": "A Casa do Furacão: Arena da Baixada, 42 mil lugares."
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 3.9,
+    "legenda": "33 taças na sala de troféus."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 8.9,
+    "legenda": "Preto e vermelho em listras, desde 1924."
+   },
+   {
+    "id": "d",
+    "corte": 3,
+    "em": 11.4,
+    "legenda": "Toda torcida tem a sua Casa no jogo."
+   }
+  ],
+  "sons_extra": {
+   "sv5": [
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.85
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     8.86
+    ]
+   ]
+  }
+ },
+ "sv6": {
+  "titulo": "VESTIÁRIO DO COXA",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "sv6",
+    "ini": 0.9,
+    "fim": 3.3,
+    "segura": 0.6
+   },
+   {
+    "raw": "sv6",
+    "ini": 3.7,
+    "fim": 7.9,
+    "segura": 0.5
+   },
+   {
+    "raw": "sv6",
+    "ini": 8.7,
+    "fim": 11.9,
+    "segura": 1.2
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 1.35,
+    "legenda": "Vestiário do Coxa: uniforme 2…"
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 6.2,
+    "legenda": "…e a 11 nas costas."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 9.15,
+    "legenda": "Salvou: é ele que bate pela sua torcida."
+   },
+   {
+    "id": "d",
+    "corte": 2,
+    "em": 11.88,
+    "legenda": "Monta o seu boneco no jogo."
+   }
+  ],
+  "sons_extra": {
+   "sv6": [
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     9.15
+    ]
+   ]
+  }
+ },
+ "sv7": {
+  "titulo": "CASA DO GALO",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "sv7",
+    "ini": 0.0,
+    "fim": 2.8,
+    "segura": 0
+   },
+   {
+    "raw": "sv7",
+    "ini": 2.8,
+    "fim": 4.2,
+    "segura": 1.6
+   },
+   {
+    "raw": "sv7",
+    "ini": 6.25,
+    "fim": 9.45,
+    "segura": 0
+   },
+   {
+    "raw": "sv7",
+    "ini": 9.45,
+    "fim": 13.6,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 0.1,
+    "legenda": "A Casa do Galo: arena de 2023, 44 mil lugares."
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 3.9,
+    "legenda": "61 taças na sala de troféus."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 8.95,
+    "legenda": "Preto e branco, em listras verticais."
+   },
+   {
+    "id": "d",
+    "corte": 3,
+    "em": 11.4,
+    "legenda": "Toda torcida tem a sua Casa no jogo."
+   }
+  ],
+  "sons_extra": {
+   "sv7": [
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.87
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     8.93
+    ]
+   ]
+  }
+ },
+ "sv8": {
+  "titulo": "DO LINK AO GOL",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "sv8",
+    "ini": 7.1,
+    "fim": 8.55,
+    "segura": 1.2
+   },
+   {
+    "raw": "sv8",
+    "ini": 8.55,
+    "fim": 8.9,
+    "segura": 0.2
+   },
+   {
+    "raw": "sv8",
+    "ini": 0.2,
+    "fim": 2.95,
+    "segura": 0
+   },
+   {
+    "raw": "sv8",
+    "ini": 3.3,
+    "fim": 4.88,
+    "segura": 0.2
+   },
+   {
+    "raw": "sv8",
+    "ini": 6.6,
+    "fim": 8.55,
+    "segura": 0.3
+   },
+   {
+    "raw": "sv8",
+    "ini": 8.55,
+    "fim": 9.3,
+    "segura": 0.4
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 8.42,
+    "legenda": "Gol! E nem precisou baixar nada."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 0.3,
+    "legenda": "Do link ao gol: escolhe o seu time…"
+   },
+   {
+    "id": "c",
+    "corte": 3,
+    "em": 3.45,
+    "legenda": "…diz a idade…"
+   },
+   {
+    "id": "d",
+    "corte": 4,
+    "em": 6.7,
+    "legenda": "…e arrasta da bola pro gol."
+   },
+   {
+    "id": "e",
+    "corte": 5,
+    "em": 8.6,
+    "legenda": "Pronto: já tá jogando pela Chape!"
+   }
+  ]
+ },
+ "sv9": {
+  "titulo": "CASA DO VERDÃO",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "sv9",
+    "ini": 0.0,
+    "fim": 2.8,
+    "segura": 0
+   },
+   {
+    "raw": "sv9",
+    "ini": 2.8,
+    "fim": 4.2,
+    "segura": 1.6
+   },
+   {
+    "raw": "sv9",
+    "ini": 6.2,
+    "fim": 9.4,
+    "segura": 0
+   },
+   {
+    "raw": "sv9",
+    "ini": 9.4,
+    "fim": 13.6,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 0.1,
+    "legenda": "A Casa do Verdão: arena de 2014, 43 mil lugares."
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 3.9,
+    "legenda": "51 taças na sala de troféus."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 8.9,
+    "legenda": "Verde desde o primeiro jogo, em 1915."
+   },
+   {
+    "id": "d",
+    "corte": 3,
+    "em": 11.4,
+    "legenda": "Toda torcida tem a sua Casa no jogo."
+   }
+  ],
+  "sons_extra": {
+   "sv9": [
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.86
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     8.87
+    ]
+   ]
+  }
+ },
+ "sv10": {
+  "titulo": "VESTIÁRIO DO IMORTAL",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "sv10",
+    "ini": 0.9,
+    "fim": 3.3,
+    "segura": 0.6
+   },
+   {
+    "raw": "sv10",
+    "ini": 3.7,
+    "fim": 7.0,
+    "segura": 0.5
+   },
+   {
+    "raw": "sv10",
+    "ini": 7.8,
+    "fim": 10.95,
+    "segura": 1.2
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 1.35,
+    "legenda": "Vestiário do Imortal: uniforme 2…"
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 6.25,
+    "legenda": "…e a 7 nas costas."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 8.2,
+    "legenda": "Salvou: é ele que bate pela sua torcida."
+   },
+   {
+    "id": "d",
+    "corte": 2,
+    "em": 10.9,
+    "legenda": "Monta o seu boneco no jogo."
+   }
+  ],
+  "sons_extra": {
+   "sv10": [
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     8.2
+    ]
+   ]
+  }
+ },
+ "sv11": {
+  "titulo": "DO LINK AO GOL",
+  "cama": true,
+  "cortes": [
+   {
+    "raw": "sv11",
+    "ini": 7.1,
+    "fim": 8.55,
+    "segura": 1.2
+   },
+   {
+    "raw": "sv11",
+    "ini": 8.55,
+    "fim": 8.9,
+    "segura": 0.2
+   },
+   {
+    "raw": "sv11",
+    "ini": 0.2,
+    "fim": 2.95,
+    "segura": 0
+   },
+   {
+    "raw": "sv11",
+    "ini": 3.3,
+    "fim": 4.88,
+    "segura": 0.2
+   },
+   {
+    "raw": "sv11",
+    "ini": 6.6,
+    "fim": 8.55,
+    "segura": 0.3
+   },
+   {
+    "raw": "sv11",
+    "ini": 8.55,
+    "fim": 9.3,
+    "segura": 0.4
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 8.42,
+    "legenda": "Gol! E nem precisou baixar nada."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 0.3,
+    "legenda": "Do link ao gol: escolhe o seu time…"
+   },
+   {
+    "id": "c",
+    "corte": 3,
+    "em": 3.45,
+    "legenda": "…diz a idade…"
+   },
+   {
+    "id": "d",
+    "corte": 4,
+    "em": 6.7,
+    "legenda": "…e arrasta da bola pro gol."
+   },
+   {
+    "id": "e",
+    "corte": 5,
+    "em": 8.6,
+    "legenda": "Pronto: já tá jogando pelo Massa Bruta!"
+   }
+  ]
  }
 }

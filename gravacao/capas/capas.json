@@ -382,5 +382,89 @@
   "t1": "O APELIDO",
   "t2": "DO REMO?",
   "saida": "gravacao/capas/sv4-prova-remo.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/sv5.png",
+  "zoom": 1.35,
+  "fx": 447,
+  "fy": 420,
+  "fy_alvo": 0.62,
+  "pilar": "CASA DO TIME",
+  "t1": "BEM-VINDO À CASA",
+  "t2": "DO FURACÃO",
+  "saida": "gravacao/capas/sv5-casa-furacao.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/sv6.png",
+  "zoom": 1.5,
+  "fx": 447,
+  "fy": 430,
+  "fy_alvo": 0.55,
+  "pilar": "VESTIÁRIO",
+  "t1": "MONTA O BONECO",
+  "t2": "DO COXA",
+  "saida": "gravacao/capas/sv6-vestiario-coxa.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/sv7.png",
+  "zoom": 1.35,
+  "fx": 447,
+  "fy": 420,
+  "fy_alvo": 0.62,
+  "pilar": "CASA DO TIME",
+  "t1": "QUANTAS TAÇAS",
+  "t2": "TEM O GALO?",
+  "saida": "gravacao/capas/sv7-casa-galo.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/sv8.png",
+  "zoom": 1.15,
+  "fx": 447,
+  "fy": 820,
+  "fy_alvo": 0.6,
+  "pilar": "COMO JOGAR",
+  "t1": "SEM BAIXAR NADA",
+  "t2": "E JÁ É GOL",
+  "saida": "gravacao/capas/sv8-do-link-ao-gol-chape.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/sv9.png",
+  "zoom": 1.35,
+  "fx": 447,
+  "fy": 420,
+  "fy_alvo": 0.62,
+  "pilar": "CASA DO TIME",
+  "t1": "A CASA DO VERDÃO",
+  "t2": "TÁ NO JOGO",
+  "saida": "gravacao/capas/sv9-casa-verdao.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/sv10.png",
+  "zoom": 1.5,
+  "fx": 447,
+  "fy": 430,
+  "fy_alvo": 0.55,
+  "pilar": "VESTIÁRIO",
+  "t1": "MONTA O BONECO",
+  "t2": "DO IMORTAL",
+  "saida": "gravacao/capas/sv10-vestiario-imortal.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/sv11.png",
+  "zoom": 1.15,
+  "fx": 447,
+  "fy": 820,
+  "fy_alvo": 0.6,
+  "pilar": "COMO JOGAR",
+  "t1": "SEM CADASTRO",
+  "t2": "E JÁ É GOL",
+  "saida": "gravacao/capas/sv11-do-link-ao-gol-braga.png"
  }
 ]

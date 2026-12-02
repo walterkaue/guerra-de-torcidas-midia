@@ -70,6 +70,13 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 | sáb 05/12 | 21h | sv2 | Santos | cara a cara, sem voz | cavadinha defendida, no poste e a 3ª estufou, +42 pro Peixe (`v/sv2-cara-a-cara-peixe-c.mp4`; `legendas/sv2.md`) | SV | **aprovado** IG sáb 05/12 21h; TikTok sáb 12/12 9h30 |
 | qua 09/12 | 9h30 | sv3 | Bahia | pênalti (cavadinha), sem voz | cavadinha +13, defesa +7, na trave e no ângulo +12 (`v/sv3-cavadinha-bahia-c.mp4`; `legendas/sv3.md`) | SV | **aprovado** IG qua 09/12 9h30; TikTok qua 09/12 9h30 |
 | sex 11/12 | 9h30 | sv4 | Remo | Prova, sem voz | `remo-f-02` e `remo-c-02`, para e leva 16 ou segue? (`v/sv4-prova-remo-c.mp4`; `legendas/sv4.md`) | SV | **aprovado** IG sex 11/12 9h30; TikTok sex 11/12 9h30 |
+| sex 04/12 | 9h30 | sv5 | Athletico-PR | **Casa do time**, sem voz | A Casa do Furacão: Arena da Baixada, 42 mil lugares, 33 taças, o manto de 1924 (`v/sv5-casa-furacao-c.mp4`; `legendas/sv5.md`) | SV | pronto IG sex 04/12 9h30 (só entra com o ok até qui 03/12, 22h13) |
+| sex 04/12 | 21h | sv6 | Coritiba | **Perfil (vestiário)**, sem voz | uniforme 2 e a 11 nas costas, Salvou (`v/sv6-vestiario-coxa-c.mp4`; `legendas/sv6.md`) | SV | pronto IG sex 04/12 21h (só entra com o ok até qui 03/12, 22h13) |
+| sáb 05/12 | 18h | sv7 | Atlético-MG | **Casa do time**, sem voz | A Casa do Galo: arena de 2023, 44 mil lugares, 61 taças, listras pretas e brancas (`v/sv7-casa-galo-c.mp4`; `legendas/sv7.md`) | SV | pronto IG sáb 05/12 18h; TikTok sáb 05/12 18h |
+| dom 06/12 | 9h30 | sv8 | Chapecoense | **como jogar**, sem voz | abre no 1º gol e volta: time, idade e o arraste (`v/sv8-do-link-ao-gol-chape-c.mp4`; `legendas/sv8.md`) | SV | pronto IG dom 06/12 9h30 |
+| qui 10/12 | 9h30 | sv9 | Palmeiras | **Casa do time**, sem voz | A Casa do Verdão: arena de 2014, 43 mil lugares, 51 taças, o verde de 1915 (`v/sv9-casa-verdao-c.mp4`; `legendas/sv9.md`) | SV | pronto TikTok qui 10/12 9h30 |
+| sáb 12/12 | 9h30 | sv10 | Grêmio | **Perfil (vestiário)**, sem voz | uniforme 2 e a 7 nas costas, Salvou (`v/sv10-vestiario-imortal-c.mp4`; `legendas/sv10.md`) | SV | pronto IG sáb 12/12 9h30 |
+| dom 13/12 | 9h30 | sv11 | Bragantino | **como jogar**, sem voz | abre no 1º gol e volta: time, idade e o arraste (`v/sv11-do-link-ao-gol-braga-c.mp4`; `legendas/sv11.md`) | SV | pronto TikTok dom 13/12 9h30 |
 | seg 07/12 | 11h30 | c1 | Palmeiras | pênalti | | C | ideia |
 | seg 07/12 | 18h | c2 | Grêmio | falta | | C | ideia |
 | seg 07/12 | 21h | c3 | todos | Tabela | zerou: semana nova (depende do A03) | C | ideia |
@@ -95,24 +102,26 @@ Status: `ideia` → `roteiro` → `pronto` (vídeo e legendas no repositório) �
 
 **Sem voz (01/12, item 5 da Ofensiva, ids `r` e `sv`; prefixo SV no lote):** vídeos só com o som do jogo, o fundo de torcida e a legenda da fala na tela, sem a linha "Voz: ElevenLabs" e com o selo de IA ligado; montagem `gravacao/montar_sv.py` (`specs_sv.json`) e capa `gravacao/capas/prepor709_sv.sh` (`gravacao/LEIA.md`, item 22). Status **pronto** até o ok do Kauê na folha; aprovado, vira `aprovado` e a tarefa das 22h13 agenda (o "aplica" do texto novo dela veio em 01/12, 11h34: ela não acrescenta a linha "Voz" em vídeo sem voz). O r1 precisa do ok antes das 22h13 de hoje para sair quarta às 20h. **Folha aprovada pelo Kauê (01/12, 13h56):** "aprovado" para r1, LD2 a LD4 e sv1 a sv4; r1 a menos de 24 h do b2 e do b7, sem mexer em post agendado; horários pela grade de 04 a 13/12; palavra de busca no 3º bloco da legenda do "Lembra desse?"; sv1 com 14,9 s.
 
+**Sem voz, 2ª conversa (02/12, item 5; sv5 a sv11):** as 8 vagas da grade viraram 7 vídeos (a de sáb 05/12, 18h, é o mesmo vídeo no Instagram e no TikTok), nos 3 modos que cabiam: Casa do time (`gravacao/sv_rt.py casa`, com o valor de "Recorde do clube aqui" borrado porque cita competição), Perfil/vestiário (`sv_rt.py vest`) e como jogar (`comojogar_rt.py`, aberto no 1º gol). Casa só de estádio sem nome de pessoa (Arena da Baixada, Arena do Atlético-MG, Arena do Palmeiras). Status **pronto** até o ok do Kauê; **as de sex 04/12 (sv5 e sv6) só entram com o ok até qui 03/12, 22h13**. Nenhum crédito de voz.
+
 ### Grade de 04 a 13/12 (item 5, 01/12; aprovada pelo Kauê às 13h56)
 
 Instagram e TikTok com 4 vídeos por dia (9h30, 11h30, 18h e 21h) e YouTube com 2. "Agendado" e "aprovado" vêm do Buffer e deste calendário (lidos em 01/12, 13h); "proposta" é dos itens 4 e 6, que ainda passam pela folha; **VAGA** é o que falta gravar. O mesmo modo nunca a menos de 24 h no mesmo canal (vale para os cartões: carrosséis às 13h30 e às 16h, Photo Mode no TikTok).
 
 | Dia | Instagram (Reels) | TikTok | YouTube |
 |---|---|---|---|
-| sex 04/12 | 9h30 **VAGA** (só como jogar, Casa ou Perfil cabem) · 11h30 b9 · 18h sv1 · 21h **VAGA** (cara a cara não cabe: carrossel ct3 às 13h30; o b11 foi para seg 07/12 9h30) | 9h30 b4 (guardado) · 11h30 b9 · 19h a4 (agendado) · 21h sv1 | b10 18h e b11 21h |
-| sáb 05/12 | 9h30 a6 (agendado) · 11h30 b12 · 18h **VAGA** (só Casa ou Perfil cabem) · 21h sv2 | 9h30 a6 (agendado) · 11h30 b12 · 18h **VAGA** (Casa ou Perfil) · 21h b11 | L1 (item 1) e b12 11h30 |
-| dom 06/12 | 9h30 **VAGA** (como jogar, Casa ou Perfil; o b13 é pênalti e bate no ct8 das 16h) · 11h30 b14 · 18h LD1 (item 1) · 21h b16 (item 1) | 9h30 a7 (agendado) · 11h30 b14 · 18h b7 (guardado; o b13 fica para 08/12) · 21h b16 | a6 9h30 (agendado) e LD1 18h |
+| sex 04/12 | 9h30 sv5 (Casa; pronto) · 11h30 b9 · 18h sv1 · 21h sv6 (Perfil, 24 h depois do b8; pronto) | 9h30 b4 (guardado) · 11h30 b9 · 19h a4 (agendado) · 21h sv1 | b10 18h e b11 21h |
+| sáb 05/12 | 9h30 a6 (agendado) · 11h30 b12 · 18h sv7 (Casa; pronto) · 21h sv2 | 9h30 a6 (agendado) · 11h30 b12 · 18h sv7 (Casa; pronto) · 21h b11 | L1 (item 1) e b12 11h30 |
+| dom 06/12 | 9h30 sv8 (como jogar; pronto) · 11h30 b14 · 18h LD1 (item 1) · 21h b16 (item 1) | 9h30 a7 (agendado) · 11h30 b14 · 18h b7 (guardado; o b13 fica para 08/12) · 21h b16 | a6 9h30 (agendado) e LD1 18h |
 | seg 07/12 | 9h30 b11 (Manda pro grupo, cara a cara) · c1 11h30 · c2 18h · c3 21h | 9h30 b1 (guardado) · c1 · c2 · c3 | 2 do lote C |
 | ter 08/12 | c4 · c5 · LD2 18h · c6 (dia do "Lembra desse?": o LD2 é o 4º) | 9h30 b13 (pênalti, se o lote C não puser pênalti entre 07 9h30 e 09 9h30 no TikTok) · c4 · c5 · c6 | LD2 18h e 1 do lote C |
 | qua 09/12 | 9h30 sv3 · c7 · c8 · c9 (lote C sem pênalti de 08 9h30 a 10 9h30) | 9h30 sv3 · c7 · c8 · c9 | 2 do lote C |
-| qui 10/12 | c10 · c11 · LD3 18h · c12 | 9h30 **VAGA** · c10 · c11 · c12 | LD3 18h e 1 do lote C |
+| qui 10/12 | c10 · c11 · LD3 18h · c12 | 9h30 sv9 (Casa; pronto) · c10 · c11 · c12 | LD3 18h e 1 do lote C |
 | sex 11/12 | 9h30 sv4 · c13 · c14 · c15 (lote C sem Prova de 10 9h30 a 12 9h30) | 9h30 sv4 · c13 · c14 · c15 | 2 do lote C |
-| sáb 12/12 | 9h30 **VAGA** · c16 · c17 · c18 | 9h30 sv2 (cara a cara) · c16 · c17 · c18 | L2 e 1 do lote C |
-| dom 13/12 | c19 · c20 · LD4 18h · c21 | 9h30 **VAGA** · c19 · c20 · c21 | LD4 18h e 1 do lote C |
+| sáb 12/12 | 9h30 sv10 (Perfil; pronto) · c16 · c17 · c18 | 9h30 sv2 (cara a cara) · c16 · c17 · c18 | L2 e 1 do lote C |
+| dom 13/12 | c19 · c20 · LD4 18h · c21 | 9h30 sv11 (como jogar; pronto) · c19 · c20 · c21 | LD4 18h e 1 do lote C |
 
-**O que a grade pede aos outros itens:** (1) o b11 no TikTok vai para sáb 21h (o b4, guardado, fica na sexta 9h30) e no Instagram bate no carrossel ct3 (cara a cara, mesmo dia): mover um dos dois; (2) o b13 (pênalti) sai do Instagram de domingo (bate no ct8) e vai ao TikTok de ter 08/12 9h30; (3) o lote C respeita as janelas de pênalti (08 a 10/12) e de Prova (10 a 12/12) acima e, nos dias de "Lembra desse?", fica com 3 no Instagram; (4) o b10 fica no YouTube de sexta e entra no Instagram e no TikTok numa vaga de 07/12 em diante (pênalti). **Vagas que sobram para a 2ª conversa do item 5:** Instagram 04/12 9h30, 04/12 21h, 05/12 18h, 06/12 9h30 e 12/12 9h30; TikTok 05/12 18h, 10/12 9h30 e 13/12 9h30 (e o sv1, o sv2 e o sv3 no TikTok de 14/12 em diante, se o lote D tiver vaga).
+**O que a grade pede aos outros itens:** (1) o b11 no TikTok vai para sáb 21h (o b4, guardado, fica na sexta 9h30) e no Instagram bate no carrossel ct3 (cara a cara, mesmo dia): mover um dos dois; (2) o b13 (pênalti) sai do Instagram de domingo (bate no ct8) e vai ao TikTok de ter 08/12 9h30; (3) o lote C respeita as janelas de pênalti (08 a 10/12) e de Prova (10 a 12/12) acima e, nos dias de "Lembra desse?", fica com 3 no Instagram; (4) o b10 fica no YouTube de sexta e entra no Instagram e no TikTok numa vaga de 07/12 em diante (pênalti). **Vagas da 2ª conversa do item 5: preenchidas em 02/12** com o sv5 a sv11 (pronto, esperando a folha). Sobram o sv1, o sv2 e o sv3 para o TikTok de 14/12 em diante, se o lote D tiver vaga. **Achado na releitura de 02/12 (Time do Dia a menos de 24 h, não mexido):** no TikTok, o a1 (agendado, qui 03/12 19h) e o b9 (sex 04/12 11h30, item 1) ficam a 16,5 h; no Instagram e no TikTok, o ct5 (sáb 05/12 13h30) e o b14 (dom 06/12 11h30) ficam a 22 h. Quem decide é o Kauê; o item 1 (b9) e o item 4 (ct5) podem trocar a hora.
 
 **Teste de formatos no Buffer (01/12, 11h45, só rascunho, com o ok do Kauê das 10h24; nada agendado nem publicado; rascunho só se apaga com ordem dele):**
 - Teste de formatos: **passou** · carrossel do Instagram (post com 6 imagens, `ct1`; rascunho `6b0edd648083b9c2f07b91d3`). O Buffer aceitou o `post` com vários JPEG 1080×1440 e guardou o selo de IA. O que só se confirma no 1º post de verdade: que o Instagram o mostre como carrossel (o conector não nomeia "carrossel").
@@ -128,21 +137,21 @@ Instagram e TikTok com 4 vídeos por dia (9h30, 11h30, 18h e 21h) e YouTube com 
 
 | Time | 1ª | 2ª | 3ª |
 |---|---|---|---|
-| Athletico-PR | b7 | | |
-| Atlético-MG | b4 | LD6 | |
+| Athletico-PR | b7 | sv5 |  |
+| Atlético-MG | b4 | LD6 | sv7 |
 | Bahia | b3 | sv3 | |
 | Botafogo | b1 | LD7 | |
-| Bragantino | b14 | | |
-| Chapecoense | b13 | | |
+| Bragantino | b14 | sv11 |  |
+| Chapecoense | b13 | sv8 |  |
 | Corinthians | a4 | LD5 | sv1 |
-| Coritiba | a5 | | |
+| Coritiba | a5 | sv6 |  |
 | Cruzeiro | b10 | | |
 | Flamengo | a6 | LD2 | |
 | Fluminense | b6 | a6 | |
-| Grêmio | c2 | | |
+| Grêmio | c2 | sv10 |  |
 | Internacional | a7 | LD3 | |
 | Mirassol | b11 | | |
-| Palmeiras | c1 | | |
+| Palmeiras | c1 | sv9 |  |
 | Remo | b8 | sv4 | |
 | Santos | b5 | sv2 | |
 | São Paulo | a3 | LD1 | |

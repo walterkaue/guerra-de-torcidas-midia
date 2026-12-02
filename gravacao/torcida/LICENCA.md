@@ -1,0 +1,7 @@
+# Fundo de torcida (gravação real)
+
+- **T3** (o arquivo **não fica neste repositório**, que é público: a licença não deixa distribuir o som sozinho): "Crowd Cheering in Stadium" (vishiv, Pixabay, item 435357, https://pixabay.com/sound-effects/people-crowd-cheering-in-stadium-435357/), 30 s, com passa-alta de 120 Hz, entrada e saída suaves, estéreo, 48 kHz.
+- **Licença:** Licença de Conteúdo da Pixabay: uso comercial e não comercial, inclusive nas redes, sem crédito, pode modificar; **não pode distribuir o arquivo sozinho** (vale só dentro dos vídeos). Mesmo caso da rede do gol do jogo (`src/jogo/sons/LICENCAS.md` no repositório do jogo).
+- **Escolhida pelo Kauê em 02/12/2026, 17h09** ("gostei da sugestão T3 vibrando"), na página "Torcida de verdade" (https://claude.ai/artifact/A7RiuFg8s1zZ42UkvXQjRz), contra o ruído filtrado da `trilha.ts`, que soava como chiado. Transcritor (Whisper base): só aplauso e torcida vibrando, sem fala nem coro.
+- **Como cada conversa obtém o arquivo:** o Kauê anexa `torcida-t3-crowd-cheering-in-stadium-435357.mp3` (Downloads do computador dele; também baixável na página da Pixabay acima, pelo navegador dele: o Chat não alcança a Pixabay) e a conversa roda `python3 torcida.py --preparar <arquivo.mp3>` (grava `~/torcida/torcida-t3.wav`). O `.gitignore` barra `.wav` e `.mp3` nesta pasta.
+- **Uso:** `torcida.py` (mistura nos vídeos sem voz) e `"cama": "real"` no `montar2.py` e no `montar_sv.py`. Fundo com mediana do volume momentâneo perto de −28 LUFS, por baixo do som do jogo (pico perto de −10).

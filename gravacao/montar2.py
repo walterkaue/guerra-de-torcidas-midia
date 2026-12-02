@@ -14,7 +14,8 @@ O que mudou no ajuste (tudo opcional no specs, com padrão):
   corte do vídeo, na última fala). Antes esticava a do corte em que a fala começava.
 - `"recorte_topo": N` (px do bruto em 1080x1920): tira N px do alto da tela do jogo (ex.: o cabeçalho da Prova), para
   o que importa subir e sair dos 350 px de baixo.
-- `"cama": true`: fundo baixo de torcida no vídeo inteiro (o mesmo ruído da "festa" do jogo, sustentado), para os
+- `"cama": "real"`: fundo de torcida gravado (torcida/torcida-t3.wav, Pixabay; escolhido pelo Kauê em 02/12, no lugar do ruído).
+- `"cama": true`: (antigo, soa como chiado; não usar em vídeo novo) fundo baixo de torcida no vídeo inteiro (o mesmo ruído da "festa" do jogo, sustentado), para os
   modos sem som não ficarem em silêncio digital entre as falas.
 - Cartão final de 2,5 s (era 1,5) e "Bora pro jogo!" 0,4 s depois de o cartão entrar; a última fala não é mais cortada.
 """
@@ -144,7 +145,11 @@ def montar_video(spec, pasta, saida, tmp):
     pico = montar.trilha(eventos, total + 0.6, f'{tmp}/jogo.wav') if eventos else 0
     g_jogo = (0.84 / max(pico, 1e-3)) * spec.get('vol_jogo', 0.42) if eventos else 0
     cama = None
-    if spec.get('cama'):
+    if spec.get('cama') == 'real':
+        import torcida
+        cama = f'{tmp}/cama.wav'
+        torcida._laco(total + 0.6, cama)  # gravação real (02/12); o nivel_cama vale igual
+    elif spec.get('cama'):
         cama = f'{tmp}/cama.wav'
         montar.trilha([['somCama', [total + 0.4], 0.02]], total + 0.6, cama)
 

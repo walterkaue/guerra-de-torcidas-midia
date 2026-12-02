@@ -10,7 +10,8 @@ cartão final de 2,5 s), com estas diferenças:
 - Áudio: som do jogo (`vol_jogo`, padrão 0.8 do pico) + cama `cama_rel` dB abaixo do som do jogo (padrão -21),
   volume final em -14 LUFS (ganho + limitador, medido), pico abaixo de -1.5 dBFS, 48 kHz (regra 12).
   Com 1 só som de jogo no vídeo, use `fundo_alvo` (ex.: -33): o ganho acerta o fundo de torcida, não o integrado (02/12).
-  `"cama": false` tira o fundo de torcida (02/12: o ruído filtrado soa como chiado); sem nenhum som de jogo o vídeo sai
+  `"cama": "real"` usa a gravação de torcida (torcida/torcida-t3.wav, escolhida pelo Kauê em 02/12) a ~-28 LUFS M
+  por baixo (`torcida_alvo`); `"cama": false` tira o fundo de torcida (02/12: o ruído filtrado soa como chiado); sem nenhum som de jogo o vídeo sai
   mudo, e com som de jogo o ganho põe o pico momentâneo em `pico_alvo` (padrão -9,5 LUFS M).
 - `cor709` (padrão true): converte da matriz 601 (a que o ffmpeg usa sem instrução) para a 709 e etiqueta
   (bt709/tv), pela regra 12 do prompts-prontos (teste em 01/12; ver LEIA.md, item 21).
@@ -194,7 +195,7 @@ def montar_video(spec, pasta, saida, tmp):
     # a cama fica `cama_rel` dB abaixo do som do jogo (padrão -21), medido no próprio vídeo
     l_jogo = (lufs(f'{tmp}/jogo.wav') + 20 * math.log10(max(g_jogo, 1e-6))) if eventos else -30.0
     g_cama = 10 ** ((l_jogo + spec.get('cama_rel', -21.0) - lufs(cama)) / 20)
-    if spec.get('cama') is False:
+    if spec.get('cama') in (False, 'real'):
         g_cama = 0.0  # sem fundo de torcida (02/12: o ruído filtrado soa como chiado; o Kauê prefere sem som)
     ins2 = ['-i', corpo, '-loop', '1', '-framerate', str(FPS), '-i', spec.get('cartao', os.path.join(pasta, 'cartao.png')), '-i', cama]
     fc2 = [f"[1:v]scale={W}:{H},setsar=1,format=yuv420p,trim=duration={dc:.3f},setpts=PTS-STARTPTS[vk]",
@@ -211,15 +212,20 @@ def montar_video(spec, pasta, saida, tmp):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + ins2 + ['-filter_complex', ';'.join(fc2), '-map', '[V]', '-map', a_ult,
                     '-t', f'{total_av:.3f}', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
                     '-profile:v', 'high'] + cor + ['-c:a', 'pcm_s16le', '-ar', '48000', bruto.replace('.mp4', '.mov')], check=True)
-    if spec.get('cama') is False and not eventos:
+    if spec.get('cama') in (False, 'real') and not eventos:
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', bruto.replace('.mp4', '.mov'), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k',
                         '-ar', '48000', '-movflags', '+faststart', saida], check=True)  # mudo de propósito
-    elif spec.get('cama') is False:
+    elif spec.get('cama') in (False, 'real'):
         por_fundo(bruto.replace('.mp4', '.mov'), saida, spec.get('pico_alvo', -9.5), medida='pico')
     elif spec.get('fundo_alvo') is not None:
         por_fundo(bruto.replace('.mp4', '.mov'), saida, spec['fundo_alvo'])
     else:
         loudnorm2(bruto.replace('.mp4', '.mov'), saida)
+    if spec.get('cama') == 'real':
+        import torcida, shutil
+        tmp_t = saida.replace('.mp4', '_t.mp4')
+        torcida.misturar(saida, tmp_t, spec.get('torcida_alvo', -28.0))
+        shutil.move(tmp_t, saida)
     return {'duracao': round(dur(saida), 2), 'corpo': round(total, 2),
             'falas': {f['id']: [round(t, 2), round(t + f['dur'], 2)] for f, t in zip(falas, ts)},
             'cortes': [[round(a, 2), round(a + c['fim'] - c['ini'], 2), round(c.get('segura', 0), 2)] for a, c in zip(inicios, cortes)]}

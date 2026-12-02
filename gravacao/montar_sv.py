@@ -10,6 +10,8 @@ cartão final de 2,5 s), com estas diferenças:
 - Áudio: som do jogo (`vol_jogo`, padrão 0.8 do pico) + cama `cama_rel` dB abaixo do som do jogo (padrão -21),
   volume final em -14 LUFS (ganho + limitador, medido), pico abaixo de -1.5 dBFS, 48 kHz (regra 12).
   Com 1 só som de jogo no vídeo, use `fundo_alvo` (ex.: -33): o ganho acerta o fundo de torcida, não o integrado (02/12).
+  `"cama": false` tira o fundo de torcida (02/12: o ruído filtrado soa como chiado); sem nenhum som de jogo o vídeo sai
+  mudo, e com som de jogo o ganho põe o pico momentâneo em `pico_alvo` (padrão -9,5 LUFS M).
 - `cor709` (padrão true): converte da matriz 601 (a que o ffmpeg usa sem instrução) para a 709 e etiqueta
   (bt709/tv), pela regra 12 do prompts-prontos (teste em 01/12; ver LEIA.md, item 21).
 Uso: GRAV=~/grav python3 montar_sv.py specs_sv.json r1-ig [r1-tt ...]  (sai em $GRAV/out_sv/<id>.mp4)
@@ -62,13 +64,19 @@ def fundo_mediana(arq):
     return v[len(v) // 2]
 
 
-def por_fundo(entrada, saida, alvo=-33.0):
+def pico_m(arq):
+    o = subprocess.run(['ffmpeg', '-nostats', '-i', arq, '-af', 'ebur128=metadata=1,ametadata=print:key=lavfi.r128.M', '-f', 'null', '-'],
+                       capture_output=True, text=True).stderr
+    return max(float(x) for x in re.findall(r'r128\.M=(-?[\d.]+)', o))
+
+
+def por_fundo(entrada, saida, alvo=-33.0, medida='fundo'):
     """Para vídeo com 1 só som de jogo (Casa e vestiário com 1 festa, como jogar): o -14 integrado mediria quase só o fundo
     e o subiria inteiro (02/12: fundo a -16 contra -33 dos aprovados). Aqui o ganho põe a mediana do fundo em `alvo`,
     com o mesmo limitador; o integrado fica abaixo de -14, de propósito."""
     atual = entrada; ganho = 0.0
     for k in range(4):
-        f = fundo_mediana(atual)
+        f = fundo_mediana(atual) if medida == 'fundo' else pico_m(atual)
         if abs(f - alvo) < 0.5 and k: break
         ganho += alvo - f
         atual = entrada.rsplit('.', 1)[0] + f'_f{k}.mov'
@@ -186,6 +194,8 @@ def montar_video(spec, pasta, saida, tmp):
     # a cama fica `cama_rel` dB abaixo do som do jogo (padrão -21), medido no próprio vídeo
     l_jogo = (lufs(f'{tmp}/jogo.wav') + 20 * math.log10(max(g_jogo, 1e-6))) if eventos else -30.0
     g_cama = 10 ** ((l_jogo + spec.get('cama_rel', -21.0) - lufs(cama)) / 20)
+    if spec.get('cama') is False:
+        g_cama = 0.0  # sem fundo de torcida (02/12: o ruído filtrado soa como chiado; o Kauê prefere sem som)
     ins2 = ['-i', corpo, '-loop', '1', '-framerate', str(FPS), '-i', spec.get('cartao', os.path.join(pasta, 'cartao.png')), '-i', cama]
     fc2 = [f"[1:v]scale={W}:{H},setsar=1,format=yuv420p,trim=duration={dc:.3f},setpts=PTS-STARTPTS[vk]",
            "[0:v][vk]concat=n=2:v=1:a=0[Vc]"]
@@ -201,7 +211,12 @@ def montar_video(spec, pasta, saida, tmp):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + ins2 + ['-filter_complex', ';'.join(fc2), '-map', '[V]', '-map', a_ult,
                     '-t', f'{total_av:.3f}', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
                     '-profile:v', 'high'] + cor + ['-c:a', 'pcm_s16le', '-ar', '48000', bruto.replace('.mp4', '.mov')], check=True)
-    if spec.get('fundo_alvo') is not None:
+    if spec.get('cama') is False and not eventos:
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', bruto.replace('.mp4', '.mov'), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k',
+                        '-ar', '48000', '-movflags', '+faststart', saida], check=True)  # mudo de propósito
+    elif spec.get('cama') is False:
+        por_fundo(bruto.replace('.mp4', '.mov'), saida, spec.get('pico_alvo', -9.5), medida='pico')
+    elif spec.get('fundo_alvo') is not None:
         por_fundo(bruto.replace('.mp4', '.mov'), saida, spec['fundo_alvo'])
     else:
         loudnorm2(bruto.replace('.mp4', '.mov'), saida)

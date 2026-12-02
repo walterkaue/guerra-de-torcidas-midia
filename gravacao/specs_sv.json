@@ -577,7 +577,7 @@
  },
  "sv5": {
   "titulo": "CASA DO FURACÃO",
-  "cama": true,
+  "cama": false,
   "cortes": [
    {
     "raw": "sv5",
@@ -629,29 +629,11 @@
     "em": 11.4,
     "legenda": "Toda torcida tem a sua Casa no jogo."
    }
-  ],
-  "sons_extra": {
-   "sv5": [
-    [
-     "somTorcida",
-     [
-      "festa"
-     ],
-     3.85
-    ],
-    [
-     "somTorcida",
-     [
-      "festa"
-     ],
-     8.86
-    ]
-   ]
-  }
+  ]
  },
  "sv6": {
   "titulo": "VESTIÁRIO DO COXA",
-  "cama": true,
+  "cama": false,
   "cortes": [
    {
     "raw": "sv6",
@@ -697,23 +679,11 @@
     "em": 11.88,
     "legenda": "Monta o seu boneco no jogo."
    }
-  ],
-  "sons_extra": {
-   "sv6": [
-    [
-     "somTorcida",
-     [
-      "festa"
-     ],
-     9.15
-    ]
-   ]
-  },
-  "fundo_alvo": -33.0
+  ]
  },
  "sv7": {
   "titulo": "CASA DO GALO",
-  "cama": true,
+  "cama": false,
   "cortes": [
    {
     "raw": "sv7",
@@ -765,29 +735,11 @@
     "em": 11.4,
     "legenda": "Toda torcida tem a sua Casa no jogo."
    }
-  ],
-  "sons_extra": {
-   "sv7": [
-    [
-     "somTorcida",
-     [
-      "festa"
-     ],
-     3.87
-    ],
-    [
-     "somTorcida",
-     [
-      "festa"
-     ],
-     8.93
-    ]
-   ]
-  }
+  ]
  },
  "sv8": {
   "titulo": "DO LINK AO GOL",
-  "cama": true,
+  "cama": false,
   "cortes": [
    {
     "raw": "sv8",
@@ -857,12 +809,11 @@
     "em": 8.6,
     "legenda": "Pronto: já tá jogando pela Chape!"
    }
-  ],
-  "fundo_alvo": -33.0
+  ]
  },
  "sv9": {
   "titulo": "CASA DO VERDÃO",
-  "cama": true,
+  "cama": false,
   "cortes": [
    {
     "raw": "sv9",
@@ -914,29 +865,11 @@
     "em": 11.4,
     "legenda": "Toda torcida tem a sua Casa no jogo."
    }
-  ],
-  "sons_extra": {
-   "sv9": [
-    [
-     "somTorcida",
-     [
-      "festa"
-     ],
-     3.86
-    ],
-    [
-     "somTorcida",
-     [
-      "festa"
-     ],
-     8.87
-    ]
-   ]
-  }
+  ]
  },
  "sv10": {
   "titulo": "VESTIÁRIO DO IMORTAL",
-  "cama": true,
+  "cama": false,
   "cortes": [
    {
     "raw": "sv10",
@@ -982,23 +915,11 @@
     "em": 10.9,
     "legenda": "Monta o seu boneco no jogo."
    }
-  ],
-  "sons_extra": {
-   "sv10": [
-    [
-     "somTorcida",
-     [
-      "festa"
-     ],
-     8.2
-    ]
-   ]
-  },
-  "fundo_alvo": -33.0
+  ]
  },
  "sv11": {
   "titulo": "DO LINK AO GOL",
-  "cama": true,
+  "cama": false,
   "cortes": [
    {
     "raw": "sv11",
@@ -1068,7 +989,6 @@
     "em": 8.6,
     "legenda": "Pronto: já tá jogando pelo Massa Bruta!"
    }
-  ],
-  "fundo_alvo": -33.0
+  ]
  }
 }

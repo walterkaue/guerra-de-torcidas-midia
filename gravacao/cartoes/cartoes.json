@@ -859,5 +859,28 @@
   },
   "zoom": 1.25,
   "fy": 700
+ },
+ {
+  "id": "ct6t-3",
+  "tipo": "passo",
+  "n": 2,
+  "etiqueta": "PROVA DE BOLEIRO",
+  "titulo": "8 PERGUNTAS\nDE FUTEBOL",
+  "texto": "Cada acerto vai pro placar da sua torcida.",
+  "fundo": {
+   "video": "gravacao/brutos/sv4raw.mp4",
+   "t": 4.2
+  },
+  "zoom": 1.0,
+  "fy": 860,
+  "fy_alvo": 0.42
+ },
+ {
+  "id": "ct6t-5",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Cada ponto vai pro placar da sua torcida. Link no perfil.",
+  "endereco": false
  }
 ]

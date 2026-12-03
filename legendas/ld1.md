@@ -8,7 +8,7 @@ Vídeo: `v/s1-ld1-gol-100-c.mp4` (gravar na quinta 03/12). Legenda aprovada pelo
 Esse lance tá no meu jogo. Bate no mesmo ângulo e carimba: vale +8 pro placar do Tricolor.
 Onde você tava nesse dia? Conta aqui 👇
 Grátis, sem aposta, abre no navegador. Link no perfil.
-#saopaulofc #futebol #jogodefutebol #falta
+#saopaulofc #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)
 
 ## TikTok

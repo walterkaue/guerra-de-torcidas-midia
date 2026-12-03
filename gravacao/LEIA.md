@@ -89,6 +89,16 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Capa:** rota B com a etiqueta "LEMBRA DESSE?" e a chamada do lance (item 17).
     - **Legenda:** modelo de 4 blocos do `serie-lembra-desse.md` (memória, sentimento, desafio de carimbar, pergunta para comentário), só com fatos da ficha, sem nome de pessoa nem de competição. Arquivo `legendas/ld<n>.md`.
 
+## Hashtags e título do YouTube (marcadores, aprovados pelo Kauê em 30/11)
+
+19. **Marcadores em todo post novo** (regras completas em `claude/marcadores-redes.md`, na base do Chat; aplicados ao repositório em 03/12, item 1).
+    - **Instagram e TikTok:** de 3 a 5 hashtags: a de categoria (`#jogodefutebol`), a do modo (`#penalti`, `#quizdefutebol`, `#adivinheotime`, `#cavadinha`, `#futebolraiz` na falta e no "Lembra desse?"), `#futebol` e a do time quando o vídeo é de um time. A palavra buscada vem antes, na 1ª linha, no título da tela e na fala.
+    - **YouTube:** 3 hashtags; quando o vídeo é de um time, a do time entra **no lugar de `#futebol`**.
+    - **Sem hashtag de time:** Time do Dia (entregaria a resposta), Prova sem time e apresentação. **Nunca:** `#guerradetorcidas`, hashtag com "aposta", `#fyp`, `#viral`, `#falta` (o topo é música), `#coxa`, `#furacao`, `#saopaulo`, `#cruzeiro` e `#bahia`/`#santos`/`#remo`/`#vitoria` (misturam cidade, estado, nome de pessoa ou outra coisa).
+    - **Tabela dos 20 (uma por post; no clássico, a do time de quem joga):** Athletico-PR `#athletico` · Atlético-MG `#atleticomg` · Bahia `#ecbahia` · Botafogo `#botafogo` · Bragantino `#bragantino` · Chapecoense `#chapecoense` · Corinthians `#corinthians` · Coritiba `#coritiba` · Cruzeiro `#cruzeiroesporteclube` · Flamengo `#flamengo` · Fluminense `#fluminense` · Grêmio `#gremio` · Internacional `#internacional` · Mirassol `#mirassol` · Palmeiras `#palmeiras` · Remo `#clubedoremo` · Santos `#santosfc` · São Paulo `#saopaulofc` · Vasco `#vasco` · Vitória `#ecvitoria`.
+    - **Título do YouTube:** palavra buscada, gancho e o time, até 60 caracteres, com a palavra e o time nos 40 primeiros. O time entra **como torcida** ("pro Vasco", "da torcida do Vasco"), nunca como dono ("jogo do Vasco"), para não parecer produto oficial do clube. Títulos já agendados ficam como estão.
+    - **Alinhamento de 03/12:** `legendas/b3.md` (`#ecbahia`), `b5.md` (`#santosfc`), `b8.md` (`#clubedoremo`), o YouTube de `b2`, `b3`, `b6`, `b7` e `b8` (o time no lugar de `#futebol`) e `ld1.md` (sem `#falta`). Posts já agendados só mudam com o ok do Kauê.
+
 ## Cartões: carrossel, Photo Mode e Story (01/12)
 
 20. **Gerador de cartões (Ofensiva, decisão do Kauê em 01/12, 10h24).** `python3 gravacao/cartoes/cartao.py gravacao/cartoes/cartoes.json [ids]` (da raiz; com o clone do jogo em `/home/claude/jogo` ou `JOGO=...`, para as fontes e a marca). Uma entrada do `cartoes.json` = um cartão (uma imagem), no estilo do `capas/capa.py`; a imagem sai em `c/<id>.jpg` (ids `ct<n>-<slide>` nos carrosséis, `st<n>-<k>` nos Stories, `ex-` nos exemplos de modelo). O cabeçalho do `cartao.py` descreve os campos.

@@ -1,0 +1,140 @@
+{
+ "ld1": {
+  "titulo": "GOL 100 DO GOLEIRO",
+  "cama": "real",
+  "placa": {
+   "l1": "27/03/2011",
+   "l2": "BARUERI · 8' DO 2º TEMPO",
+   "a": 0,
+   "b": 2.0
+  },
+  "cortes": [
+   {
+    "raw": "ld1",
+    "ini": 0.45,
+    "fim": 3.1,
+    "segura": 1.2
+   },
+   {
+    "raw": "ld1",
+    "ini": 3.1,
+    "fim": 3.4,
+    "segura": 0.2
+   },
+   {
+    "raw": "ld1",
+    "ini": 4.9,
+    "fim": 8.0,
+    "segura": 1.6
+   },
+   {
+    "raw": "ld1",
+    "ini": 8.0,
+    "fim": 8.4,
+    "segura": 1.8
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 0.5,
+    "legenda": "Falta na entrada da área… e quem vai pra bola é o goleiro.",
+    "dur": 2.6
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 7.85,
+    "legenda": "No ângulo! O gol 100! Carimbou o lance!"
+   },
+   {
+    "id": "c",
+    "corte": 3,
+    "em": 8.3,
+    "legenda": "Esse lance tá no jogo. Carimba você!"
+   }
+  ]
+ },
+ "b9": {
+  "titulo": "ADIVINHE O TIME",
+  "cama": "real",
+  "sons_extra": {
+   "b9": [
+    [
+     "somApito",
+     [
+      false
+     ],
+     2.5
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     12.75
+    ]
+   ]
+  },
+  "cortes": [
+   {
+    "raw": "b9",
+    "ini": 2.25,
+    "fim": 3.45,
+    "segura": 1.0
+   },
+   {
+    "raw": "b9",
+    "ini": 4.6,
+    "fim": 6.75,
+    "segura": 0.8
+   },
+   {
+    "raw": "b9",
+    "ini": 8.3,
+    "fim": 10.1,
+    "segura": 0.8
+   },
+   {
+    "raw": "b9",
+    "ini": 11.7,
+    "fim": 15.3,
+    "segura": 2.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 2.6,
+    "legenda": "Time do Dia de ontem: Flamengo? As cores batem… não é."
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 6.2,
+    "legenda": "Sport: Nordeste, tá esquentando."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 9.6,
+    "legenda": "Bahia: estado certo!"
+   },
+   {
+    "id": "d",
+    "corte": 3,
+    "em": 12.55,
+    "legenda": "Era o Vitória, no 4º chute: +55 pro Cruzeiro.",
+    "dur": 2.4
+   },
+   {
+    "id": "e",
+    "corte": 3,
+    "em": 15.25,
+    "legenda": "Hoje tem outro. Em quantos você acha?"
+   }
+  ]
+ }
+}

@@ -466,5 +466,32 @@
   "t1": "SEM CADASTRO",
   "t2": "E JÁ É GOL",
   "saida": "gravacao/capas/sv11-do-link-ao-gol-braga.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/ld1.png",
+  "zoom": 1.0,
+  "fx": 447,
+  "fy": 650,
+  "fy_alvo": 0.55,
+  "pilar": "LEMBRA DESSE?",
+  "t1": "GOL 100",
+  "t2": "DO GOLEIRO",
+  "saida": "gravacao/capas/s1-ld1-gol-100.png",
+  "selo": "2011",
+  "sx": 700,
+  "sy": 1420
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/b9.png",
+  "zoom": 1.15,
+  "fx": 447,
+  "fy": 330,
+  "fy_alvo": 0.55,
+  "pilar": "TIME DO DIA",
+  "t1": "QUAL ERA O",
+  "t2": "TIME DE ONTEM?",
+  "saida": "gravacao/capas/s1-b9-time-de-ontem.png"
  }
 ]

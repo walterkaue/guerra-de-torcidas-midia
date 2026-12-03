@@ -187,9 +187,9 @@
     "cortes": [
      {
       "raw": "sv1",
-      "ini": 1.9,
+      "ini": 0.0,
       "fim": 3.1,
-      "segura": 1.0,
+      "segura": 1.2,
       "painel": {
        "n": "0",
        "t": "NA BARREIRA"
@@ -197,9 +197,9 @@
      },
      {
       "raw": "sv1",
-      "ini": 6.4,
+      "ini": 4.2,
       "fim": 8.15,
-      "segura": 1.2,
+      "segura": 1.8,
       "painel": {
        "n": "+42",
        "t": "NO ÂNGULO"
@@ -395,7 +395,7 @@
       "raw": "b2r",
       "ini": 0.4,
       "fim": 8.9,
-      "segura": 0.6
+      "segura": 1.7
      }
     ]
    },

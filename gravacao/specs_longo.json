@@ -58,6 +58,29 @@
      ],
      12.75
     ]
+   ],
+   "sv4": [
+    [
+     "somApito",
+     [
+      false
+     ],
+     1.55
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.8
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     9.23
+    ]
    ]
   },
   "blocos": [
@@ -67,8 +90,8 @@
     "nar": {
      "id": "l1a",
      "audio": "nar/l1a.wav",
-     "legenda": "Joguei todos os modos do Guerra de Torcidas: jogo de futebol grátis no navegador, sem aposta, e cada ponto vai pro placar da sua torcida.",
-     "texto": "Joguei todos os modos do Guerra de Torcidas: jogo de futebol grátis no navegador, sem aposta, e cada ponto vai pro placar da sua torcida."
+     "legenda": "Joguei todos os modos do Guerra de Torcidas: jogo de futebol grátis no navegador, e cada ponto vai pro placar da sua torcida.",
+     "texto": "Joguei todos os modos do Guerra de Torcidas: jogo de futebol grátis no navegador, e cada ponto vai pro placar da sua torcida."
     },
     "cortes": [
      {
@@ -265,38 +288,27 @@
     "nar": {
      "id": "l1e",
      "audio": "nar/l1e.wav",
-     "legenda": "Prova de Boleiro: da terceira pergunta em diante, você para ou segue.",
-     "texto": "Prova de Boleiro: da terceira pergunta em diante, você para... ou segue."
+     "legenda": "Prova de Boleiro: perguntas de futebol, e cada acerto vai pro placar da sua torcida.",
+     "texto": "Prova de Boleiro: perguntas de futebol, e cada acerto vai pro placar da sua torcida."
     },
     "cortes": [
      {
-      "raw": "b6",
-      "ini": 1.9,
-      "fim": 4.2,
-      "segura": 0.8
+      "raw": "sv4",
+      "ini": 1.2,
+      "fim": 3.95,
+      "segura": 1.6
      },
      {
-      "raw": "b6",
-      "ini": 6.3,
-      "fim": 9.3,
-      "segura": 0.4
+      "raw": "sv4",
+      "ini": 3.95,
+      "fim": 4.5,
+      "segura": 0.2
      },
      {
-      "raw": "b6",
-      "ini": 10.6,
-      "fim": 13.6,
-      "segura": 0.4
-     },
-     {
-      "raw": "b6",
-      "ini": 13.6,
-      "fim": 17.6,
-      "segura": 1.4,
-      "painel": {
-       "n": "+12",
-       "t": "SEGUIU E ACERTOU",
-       "em": 17.4
-      }
+      "raw": "sv4",
+      "ini": 6.6,
+      "fim": 9.6,
+      "segura": 2.0
      }
     ]
    },
@@ -427,6 +439,7 @@
      }
     ]
    }
-  ]
+  ],
+  "cartao_dur": 1.5
  }
 }

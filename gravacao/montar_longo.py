@@ -3,7 +3,7 @@ nos lados, escolhida pelo Kauê em 01/12, 08h45 (claude/plano-redes-2026-12-01.m
 
 - Fundo "Meio-Campo" (gramado em faixas verticais #0e4625/#0b3d1f, o círculo central em papel #f4f1e8) e duas placas de
   estádio: à esquerda os capítulos (os modos), com o atual aceso; à direita os pontos do lance que está na tela, como o
-  jogo os mostra (`painel`: {"n": "+12", "t": "NO ÂNGULO"}). Sem `painel`, a placa da direita mostra o endereço do jogo.
+  jogo os mostra (`painel`: {"n": "+12", "t": "NO ÂNGULO"}). Sem `painel`, a placa da direita mostra "GRÁTIS / SEM BAIXAR / SEM CADASTRO" e "link na descrição".
   Poucas palavras e letra grande: quase todo mundo vê pelo celular. Só número que o jogo mostra de verdade.
 - O jogo (brutos 1080x1920 ou 894x1590) entra em 608x1080 no centro (x 656). Pausas congeladas (`segura`) com zoom leve,
   como no montar_sv.py.
@@ -13,7 +13,8 @@ nos lados, escolhida pelo Kauê em 01/12, 08h45 (claude/plano-redes-2026-12-01.m
 - Fundo de torcida: `"cama": "real"` (torcida/torcida-t3.wav, regra 3) a `nivel_cama` LUFS antes do volume final
   (padrão -40, ~26 dB abaixo da voz); `"cama": false`, sem fundo.
 - Volume final -14 LUFS, pico -1,5 dBTP, 48 kHz; cor convertida para a matriz 709 e etiquetada (regra 12).
-- Cartão final 16:9 (2,5 s) com a marca, "BORA PRO JOGO!" e o endereço.
+- Cartão final 16:9 com a marca, "BORA PRO JOGO!" e "link na descrição" (sem a palavra "aposta" e sem o endereço na tela:
+  revisão crítica de 03/12, regra 3 e 11 do prompts-prontos); `cartao_dur` no specs (no L1, 1,5 s).
 - Também grava `<saida>.srt` (legendas das falas, para subir no YouTube Studio) e `<saida>.capitulos.txt`
   (os tempos dos capítulos para a descrição: o 1º precisa ser 0:00).
 
@@ -67,8 +68,8 @@ def html_fundo(capitulos, atual, painel, titulo):
         dir_ = (f'<div class="rot">NO LANCE</div><div class="num" id="n">{painel["n"]}</div>'
                 f'<div class="txt">{painel.get("t", "")}</div>')
     else:
-        dir_ = ('<div class="rot">JOGA NO NAVEGADOR</div><div class="cta">GRÁTIS<br>SEM APOSTA<br>SEM BAIXAR</div>'
-                '<div class="end">torcida.kauewalter.com.br</div>')
+        dir_ = ('<div class="rot">JOGA NO NAVEGADOR</div><div class="cta">GRÁTIS<br>SEM BAIXAR<br>SEM CADASTRO</div>'
+                '<div class="end">link na descrição</div>')
     return f"""<html><head><style>{FONTES}{CAMPO}
 .esq {{ left: 48px; transform: rotate(-1.5deg); }}
 .dir {{ right: 48px; transform: rotate(1.5deg); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }}
@@ -98,8 +99,8 @@ def html_cartao():
 .e {{ font-family: Barlow; font-weight: 700; color: #f4f1e8; font-size: 52px; margin-top: 8px; }}
 .s {{ font-family: BarlowC; color: #b9c9be; font-size: 40px; letter-spacing: 2px; margin-top: 18px; }}
 </style></head><body><div class="circ"></div><div class="linha"></div>
-<div class="c">{_marca()}<div class="b">BORA PRO JOGO!</div><div class="e">torcida.kauewalter.com.br</div>
-<div class="s">GRÁTIS · SEM CADASTRO · SEM APOSTA</div></div></body></html>"""
+<div class="c">{_marca()}<div class="b">BORA PRO JOGO!</div><div class="e">link na descrição</div>
+<div class="s">GRÁTIS · NO NAVEGADOR · SEM CADASTRO</div></div></body></html>"""
 
 
 def html_faixa(txt):
@@ -297,7 +298,7 @@ def montar_video(spec, pasta, saida, tmp):
         fc2.append("[narrA][jgd]amix=inputs=2:normalize=0[Ab]")
     else:
         fc2.append("[jg]anull[Ab]")
-    fc2.append("[Ab]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[A]")
+    fc2.append("[Ab]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.79:level=false:attack=2:release=60[A]")  # o loudnorm de uma passada deixou passar pico de +1,1 dB no L1 (03/12)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + ins2 + ['-filter_complex', ';'.join(fc2), '-map', '[V]', '-map', '[A]',
                     '-t', f'{total_av:.3f}', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
                     '-profile:v', 'high'] + COR709 + ['-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', saida], check=True)

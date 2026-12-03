@@ -1,35 +1,35 @@
 1
-00:00:00,250 --> 00:00:09,583
-Joguei todos os modos do Guerra de Torcidas: jogo de futebol grátis no navegador, sem aposta, e cada ponto vai pro placar da sua torcida.
+00:00:00,250 --> 00:00:08,783
+Joguei todos os modos do Guerra de Torcidas: jogo de futebol grátis no navegador, e cada ponto vai pro placar da sua torcida.
 
 2
-00:00:10,150 --> 00:00:15,883
+00:00:09,350 --> 00:00:15,083
 Pênaltis: você bate e você defende. No canto vale 8, no ângulo 12, de cavadinha 13.
 
 3
-00:00:23,417 --> 00:00:28,017
+00:00:22,617 --> 00:00:27,217
 Falta com barreira: na primeira, a barreira; na segunda, o ângulo.
 
 4
-00:00:33,450 --> 00:00:38,050
+00:00:32,650 --> 00:00:37,250
 Cara a cara: gol no mesmo lugar do gol de verdade carimba o lance.
 
 5
-00:00:43,417 --> 00:00:48,217
-Prova de Boleiro: da terceira pergunta em diante, você para ou segue.
+00:00:42,617 --> 00:00:48,417
+Prova de Boleiro: perguntas de futebol, e cada acerto vai pro placar da sua torcida.
 
 6
-00:00:58,717 --> 00:01:01,650
+00:00:52,683 --> 00:00:55,617
 Time do Dia: o clube secreto em 6 chutes.
 
 7
-00:01:08,983 --> 00:01:14,783
+00:01:02,950 --> 00:01:08,750
 E cada torcida tem a sua Casa: estádio, taças e o manto. No vestiário, o seu boneco.
 
 8
-00:01:25,383 --> 00:01:30,850
+00:01:19,350 --> 00:01:24,817
 Na semana vale a média dos 30 melhores de cada torcida: ganha quem joga melhor.
 
 9
-00:01:35,583 --> 00:01:42,183
+00:01:29,550 --> 00:01:36,150
 Sem cadastro: escolhe o time e já tá batendo pênalti. O endereço tá na descrição. Bora pro jogo!

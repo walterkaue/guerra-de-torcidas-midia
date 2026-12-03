@@ -11,9 +11,9 @@
   "cortes": [
    {
     "raw": "ld1",
-    "ini": 0.45,
+    "ini": 1.0,
     "fim": 3.1,
-    "segura": 1.2
+    "segura": 1.8
    },
    {
     "raw": "ld1",
@@ -25,20 +25,20 @@
     "raw": "ld1",
     "ini": 4.9,
     "fim": 8.0,
-    "segura": 1.6
+    "segura": 2.6
    },
    {
     "raw": "ld1",
     "ini": 8.0,
     "fim": 8.4,
-    "segura": 1.8
+    "segura": 1.0
    }
   ],
   "falas": [
    {
     "id": "a",
     "corte": 0,
-    "em": 0.5,
+    "em": 1.05,
     "legenda": "Falta na entrada da área… e quem vai pra bola é o goleiro.",
     "dur": 2.6
    },
@@ -54,7 +54,9 @@
     "em": 8.3,
     "legenda": "Esse lance tá no jogo. Carimba você!"
    }
-  ]
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  },
  "b9": {
   "titulo": "ADIVINHE O TIME",
@@ -80,62 +82,69 @@
   "cortes": [
    {
     "raw": "b9",
+    "ini": 12.45,
+    "fim": 13.5,
+    "segura": 0.6
+   },
+   {
+    "raw": "b9",
     "ini": 2.25,
     "fim": 3.45,
-    "segura": 1.0
+    "segura": 0.8
    },
    {
     "raw": "b9",
     "ini": 4.6,
     "fim": 6.75,
-    "segura": 0.8
+    "segura": 0.6
    },
    {
     "raw": "b9",
     "ini": 8.3,
     "fim": 10.1,
-    "segura": 0.8
+    "segura": 0.6
    },
    {
     "raw": "b9",
-    "ini": 11.7,
+    "ini": 13.5,
     "fim": 15.3,
-    "segura": 2.6
+    "segura": 2.2
    }
   ],
   "falas": [
    {
     "id": "a",
     "corte": 0,
-    "em": 2.6,
-    "legenda": "Time do Dia de ontem: Flamengo? As cores batem… não é."
+    "em": 12.5,
+    "legenda": "Achou no 4º chute! O Time do Dia de ontem era o Vitória."
    },
    {
     "id": "b",
     "corte": 1,
-    "em": 6.2,
-    "legenda": "Sport: Nordeste, tá esquentando."
+    "em": 2.6,
+    "legenda": "Chute 1: Flamengo. As cores batem… não é."
    },
    {
     "id": "c",
     "corte": 2,
-    "em": 9.6,
-    "legenda": "Bahia: estado certo!"
+    "em": 6.2,
+    "legenda": "Sport: Nordeste, tá esquentando."
    },
    {
     "id": "d",
     "corte": 3,
-    "em": 12.55,
-    "legenda": "Era o Vitória, no 4º chute: +55 pro Cruzeiro.",
-    "dur": 2.4
+    "em": 9.6,
+    "legenda": "Bahia: estado certo!"
    },
    {
     "id": "e",
-    "corte": 3,
-    "em": 15.25,
-    "legenda": "Hoje tem outro. Em quantos você acha?"
+    "corte": 4,
+    "em": 14.0,
+    "legenda": "+55 pro Cruzeiro. Hoje tem outro: em quantos você acha?"
    }
-  ]
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  },
  "b16": {
   "titulo": "A SEMANA FECHA HOJE",
@@ -184,6 +193,8 @@
     "em": 8.4,
     "legenda": "Segunda começa outra. Bora?"
    }
-  ]
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  }
 }

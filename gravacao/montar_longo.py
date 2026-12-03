@@ -8,7 +8,7 @@ nos lados, escolhida pelo Kauê em 01/12, 08h45 (claude/plano-redes-2026-12-01.m
 - O jogo (brutos 1080x1920 ou 894x1590) entra em 608x1080 no centro (x 656). Pausas congeladas (`segura`) com zoom leve,
   como no montar_sv.py.
 - Narração só na abertura e no começo de cada capítulo (`nar` do bloco: `legenda` e, se houver, `audio`). Sem `audio`,
-  o tempo da fala é estimado (~15 caracteres por segundo) e o vídeo sai sem voz, só para conferir a montagem.
+  o tempo da fala é estimado (~15 caracteres por segundo) e a fala entra na tela, numa faixa embaixo (`"falas_na_tela": false` tira).
   Quando a fala não cabe no bloco, a última pausa do bloco estica. O som do jogo abaixa debaixo da voz (sidechain).
 - Fundo de torcida: `"cama": "real"` (torcida/torcida-t3.wav, regra 3) a `nivel_cama` LUFS antes do volume final
   (padrão -40, ~26 dB abaixo da voz); `"cama": false`, sem fundo.
@@ -102,7 +102,15 @@ def html_cartao():
 <div class="s">GRÁTIS · SEM CADASTRO · SEM APOSTA</div></div></body></html>"""
 
 
-def render(pedidos):
+def html_faixa(txt):
+    return f"""<html><head><style>{FONTES}
+html, body {{ background: transparent; }}
+.f {{ position: absolute; left: 220px; right: 220px; bottom: 34px; background: rgba(10,19,14,.92); border-top: 6px solid #e9c75a; border-radius: 14px;
+     padding: 18px 34px; text-align: center; font-family: Barlow; font-weight: 700; color: #f4f1e8; font-size: 50px; line-height: 60px; text-wrap: balance; }}
+</style></head><body><div class="f">{txt}</div></body></html>"""
+
+
+def render(pedidos, transp=False):
     with sync_playwright() as pw:
         b = pw.chromium.launch(executable_path='/usr/bin/google-chrome')
         pg = b.new_page(viewport={'width': W, 'height': H})
@@ -110,7 +118,7 @@ def render(pedidos):
         for html, saida in pedidos:
             pg.set_content(html); pg.wait_for_timeout(350)
             pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(150)
-            pg.screenshot(path=saida)
+            pg.screenshot(path=saida, omit_background=transp)
         b.close()
 
 
@@ -242,9 +250,22 @@ def montar_video(spec, pasta, saida, tmp):
         n = b.get('nar')
         if n: falas.append(dict(n, t=inicio_bloco[bi] + n.get('em', 0.25)))
     ins2 = ['-i', corpo, '-loop', '1', '-framerate', str(FPS), '-i', f'{tmp}/cartao.png']
-    fc2 = [f"[1:v]setsar=1,format=yuv420p,trim=duration={dc:.3f},setpts=PTS-STARTPTS[vk]", "[0:v][vk]concat=n=2:v=1:a=0[Vc]",
-           f"[Vc]{VF709}[V]"]
-    k = 2; na = []
+    fc2 = [f"[1:v]setsar=1,format=yuv420p,trim=duration={dc:.3f},setpts=PTS-STARTPTS[vk]", "[0:v][vk]concat=n=2:v=1:a=0[Vc0]"]
+    k = 2
+    # sem o áudio da fala (vídeo sem voz), a fala vai para a tela: uma faixa embaixo, só enquanto ela "duraria"
+    sem_audio = [f for f in falas if not f['arq']]
+    if sem_audio and spec.get('falas_na_tela', True):
+        render([(html_faixa(f['legenda']), f"{tmp}/faixa_{f['id']}.png") for f in sem_audio], transp=True)
+        ult = '[Vc0]'
+        for j, f in enumerate(sem_audio):
+            ins2 += ['-loop', '1', '-framerate', str(FPS), '-i', f"{tmp}/faixa_{f['id']}.png"]
+            fc2.append(f"[{k}:v]format=rgba[fx{j}]")
+            fc2.append(f"{ult}[fx{j}]overlay=0:0:shortest=1:enable='between(t,{f['t']:.3f},{f['t'] + f['dur'] + 0.4:.3f})'[vf{j}]")
+            ult = f'[vf{j}]'; k += 1
+        fc2.append(f"{ult}{VF709}[V]")
+    else:
+        fc2.append(f"[Vc0]{VF709}[V]")
+    na = []
     for j, f in enumerate(falas):
         if not f['arq']: continue
         ins2 += ['-i', f['arq']]; ms = int(f['t'] * 1000)

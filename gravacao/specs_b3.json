@@ -136,5 +136,54 @@
     "legenda": "Hoje tem outro. Em quantos você acha?"
    }
   ]
+ },
+ "b16": {
+  "titulo": "A SEMANA FECHA HOJE",
+  "cama": "real",
+  "cortes": [
+   {
+    "raw": "b7",
+    "ini": 2.0,
+    "fim": 3.2,
+    "segura": 1.2
+   },
+   {
+    "raw": "b2r",
+    "ini": 0.4,
+    "fim": 3.0
+   },
+   {
+    "raw": "b2r",
+    "ini": 3.0,
+    "fim": 8.9,
+    "segura": 0.8
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.05,
+    "legenda": "Cada gol vai pro placar da sua torcida. E a semana fecha à meia-noite."
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 0.6,
+    "legenda": "Na semana, vale a média dos 30 melhores de cada torcida."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 4.4,
+    "legenda": "Ganha quem joga melhor, não quem tem mais gente."
+   },
+   {
+    "id": "d",
+    "corte": 2,
+    "em": 8.4,
+    "legenda": "Segunda começa outra. Bora?"
+   }
+  ]
  }
 }

@@ -1,0 +1,432 @@
+{
+ "l1": {
+  "titulo": "TODOS OS MODOS",
+  "capitulos": [
+   "PÊNALTIS",
+   "FALTA",
+   "CARA A CARA",
+   "PROVA DE BOLEIRO",
+   "TIME DO DIA",
+   "CASA DO TIME",
+   "COMO PONTUA",
+   "COMO JOGAR"
+  ],
+  "cama": "real",
+  "sons_extra": {
+   "b6": [
+    [
+     "somApito",
+     [
+      false
+     ],
+     1.95
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.9
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     9.2
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     17.4
+    ]
+   ],
+   "b9": [
+    [
+     "somApito",
+     [
+      false
+     ],
+     2.5
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     12.75
+    ]
+   ]
+  },
+  "blocos": [
+   {
+    "cap": null,
+    "nome": "Abertura",
+    "nar": {
+     "id": "l1a",
+     "audio": "nar/l1a.wav",
+     "legenda": "Joguei todos os modos do Guerra de Torcidas: jogo de futebol grátis no navegador, sem aposta, e cada ponto vai pro placar da sua torcida.",
+     "texto": "Joguei todos os modos do Guerra de Torcidas: jogo de futebol grátis no navegador, sem aposta, e cada ponto vai pro placar da sua torcida."
+    },
+    "cortes": [
+     {
+      "raw": "b7",
+      "ini": 2.0,
+      "fim": 3.2,
+      "segura": 0.8,
+      "painel": {
+       "n": "+12",
+       "t": "NO ÂNGULO"
+      }
+     },
+     {
+      "raw": "b10",
+      "ini": 7.0,
+      "fim": 8.1,
+      "segura": 0.8,
+      "painel": {
+       "n": "+7",
+       "t": "DEFESA"
+      }
+     },
+     {
+      "raw": "sv1",
+      "ini": 6.6,
+      "fim": 8.15,
+      "segura": 0.8,
+      "painel": {
+       "n": "+42",
+       "t": "NO ÂNGULO"
+      }
+     },
+     {
+      "raw": "b4",
+      "ini": 10.3,
+      "fim": 11.35,
+      "segura": 0.8,
+      "painel": {
+       "n": "+44",
+       "t": "CARIMBOU"
+      }
+     }
+    ]
+   },
+   {
+    "cap": 0,
+    "nome": "Pênaltis",
+    "nar": {
+     "id": "l1b",
+     "audio": "nar/l1b.wav",
+     "legenda": "Pênaltis: você bate e você defende. No canto vale 8, no ângulo 12, de cavadinha 13.",
+     "texto": "Pênaltis: você bate e você defende. No canto vale oito, no ângulo doze, de cavadinha treze."
+    },
+    "cortes": [
+     {
+      "raw": "b13",
+      "ini": 1.7,
+      "fim": 3.2,
+      "segura": 1.0,
+      "painel": {
+       "n": "+8",
+       "t": "NO CANTO"
+      }
+     },
+     {
+      "raw": "b13",
+      "ini": 13.3,
+      "fim": 14.7,
+      "segura": 1.0,
+      "painel": {
+       "n": "+12",
+       "t": "NO ÂNGULO"
+      }
+     },
+     {
+      "raw": "b13",
+      "ini": 24.8,
+      "fim": 26.95,
+      "segura": 1.4,
+      "painel": {
+       "n": "+13",
+       "t": "DE CAVADINHA"
+      }
+     },
+     {
+      "raw": "b7",
+      "ini": 8.6,
+      "fim": 10.35,
+      "segura": 1.0,
+      "painel": {
+       "n": "+7",
+       "t": "DEFESA"
+      }
+     },
+     {
+      "raw": "b10",
+      "ini": 16.4,
+      "fim": 17.3,
+      "segura": 1.2,
+      "painel": {
+       "n": "+7",
+       "t": "DEFESA"
+      }
+     }
+    ]
+   },
+   {
+    "cap": 1,
+    "nome": "Falta",
+    "nar": {
+     "id": "l1c",
+     "audio": "nar/l1c.wav",
+     "legenda": "Falta com barreira: na primeira, a barreira; na segunda, o ângulo.",
+     "texto": "Falta com barreira: na primeira, a barreira... na segunda, o ângulo!"
+    },
+    "cortes": [
+     {
+      "raw": "sv1",
+      "ini": 1.9,
+      "fim": 3.1,
+      "segura": 1.0,
+      "painel": {
+       "n": "0",
+       "t": "NA BARREIRA"
+      }
+     },
+     {
+      "raw": "sv1",
+      "ini": 6.4,
+      "fim": 8.15,
+      "segura": 1.2,
+      "painel": {
+       "n": "+42",
+       "t": "NO ÂNGULO"
+      }
+     }
+    ]
+   },
+   {
+    "cap": 2,
+    "nome": "Cara a cara",
+    "nar": {
+     "id": "l1d",
+     "audio": "nar/l1d.wav",
+     "legenda": "Cara a cara: gol no mesmo lugar do gol de verdade carimba o lance.",
+     "texto": "Cara a cara: gol no mesmo lugar do gol de verdade carimba o lance."
+    },
+    "cortes": [
+     {
+      "raw": "b4",
+      "ini": 2.9,
+      "fim": 4.15,
+      "segura": 1.2,
+      "painel": {
+       "n": "+44",
+       "t": "CARIMBOU"
+      }
+     },
+     {
+      "raw": "b1",
+      "ini": 10.0,
+      "fim": 11.35,
+      "segura": 1.0,
+      "painel": {
+       "n": "0",
+       "t": "O GOLEIRO PEGOU"
+      }
+     },
+     {
+      "raw": "b1",
+      "ini": 15.6,
+      "fim": 16.9,
+      "segura": 1.0,
+      "painel": {
+       "n": "+36",
+       "t": "NO ÂNGULO"
+      }
+     },
+     {
+      "raw": "b4",
+      "ini": 16.9,
+      "fim": 18.35,
+      "segura": 1.4,
+      "painel": {
+       "n": "124",
+       "t": "PONTOS NA PARTIDA"
+      }
+     }
+    ]
+   },
+   {
+    "cap": 3,
+    "nome": "Prova de Boleiro",
+    "nar": {
+     "id": "l1e",
+     "audio": "nar/l1e.wav",
+     "legenda": "Prova de Boleiro: da terceira pergunta em diante, você para ou segue.",
+     "texto": "Prova de Boleiro: da terceira pergunta em diante, você para... ou segue."
+    },
+    "cortes": [
+     {
+      "raw": "b6",
+      "ini": 1.9,
+      "fim": 4.2,
+      "segura": 0.8
+     },
+     {
+      "raw": "b6",
+      "ini": 6.3,
+      "fim": 9.3,
+      "segura": 0.4
+     },
+     {
+      "raw": "b6",
+      "ini": 10.6,
+      "fim": 13.6,
+      "segura": 0.4
+     },
+     {
+      "raw": "b6",
+      "ini": 13.6,
+      "fim": 17.6,
+      "segura": 1.4,
+      "painel": {
+       "n": "+12",
+       "t": "SEGUIU E ACERTOU",
+       "em": 17.4
+      }
+     }
+    ]
+   },
+   {
+    "cap": 4,
+    "nome": "Time do Dia",
+    "nar": {
+     "id": "l1f",
+     "audio": "nar/l1f.wav",
+     "legenda": "Time do Dia: o clube secreto em 6 chutes.",
+     "texto": "Time do Dia: o clube secreto em seis chutes."
+    },
+    "cortes": [
+     {
+      "raw": "b9",
+      "ini": 2.25,
+      "fim": 3.45,
+      "segura": 0.6
+     },
+     {
+      "raw": "b9",
+      "ini": 4.6,
+      "fim": 6.75,
+      "segura": 0.5
+     },
+     {
+      "raw": "b9",
+      "ini": 8.3,
+      "fim": 10.1,
+      "segura": 0.5
+     },
+     {
+      "raw": "b9",
+      "ini": 11.7,
+      "fim": 13.8,
+      "segura": 1.4,
+      "painel": {
+       "n": "+55",
+       "t": "EM 4 CHUTES",
+       "em": 12.7
+      }
+     }
+    ]
+   },
+   {
+    "cap": 5,
+    "nome": "Casa do time",
+    "nar": {
+     "id": "l1g",
+     "audio": "nar/l1g.wav",
+     "legenda": "E cada torcida tem a sua Casa: estádio, taças e o manto. No vestiário, o seu boneco.",
+     "texto": "E cada torcida tem a sua Casa: estádio, taças e o manto. No vestiário, o seu boneco."
+    },
+    "cortes": [
+     {
+      "raw": "sv5",
+      "ini": 0.0,
+      "fim": 2.8
+     },
+     {
+      "raw": "sv5",
+      "ini": 2.8,
+      "fim": 4.2,
+      "segura": 1.2,
+      "painel": {
+       "n": "33",
+       "t": "TAÇAS",
+       "em": 3.9
+      }
+     },
+     {
+      "raw": "sv7",
+      "ini": 6.25,
+      "fim": 9.45,
+      "segura": 0.3
+     },
+     {
+      "raw": "b8v",
+      "ini": 3.9,
+      "fim": 11.0,
+      "segura": 0.4
+     }
+    ]
+   },
+   {
+    "cap": 6,
+    "nome": "Como a torcida pontua",
+    "nar": {
+     "id": "l1h",
+     "audio": "nar/l1h.wav",
+     "legenda": "Na semana vale a média dos 30 melhores de cada torcida: ganha quem joga melhor.",
+     "texto": "Na semana vale a média dos trinta melhores de cada torcida: ganha quem joga melhor."
+    },
+    "cortes": [
+     {
+      "raw": "b2r",
+      "ini": 0.4,
+      "fim": 8.9,
+      "segura": 0.6
+     }
+    ]
+   },
+   {
+    "cap": 7,
+    "nome": "Como começar",
+    "nar": {
+     "id": "l1i",
+     "audio": "nar/l1i.wav",
+     "legenda": "Sem cadastro: escolhe o time e já tá batendo pênalti. O endereço tá na descrição. Bora pro jogo!",
+     "texto": "Sem cadastro: escolhe o time e já tá batendo pênalti. O endereço tá na descrição. Bora pro jogo!"
+    },
+    "cortes": [
+     {
+      "raw": "sv8",
+      "ini": 0.2,
+      "fim": 2.95
+     },
+     {
+      "raw": "sv8",
+      "ini": 3.3,
+      "fim": 4.88
+     },
+     {
+      "raw": "sv8",
+      "ini": 6.6,
+      "fim": 8.9,
+      "segura": 1.2
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -493,5 +493,17 @@
   "t1": "QUAL ERA O",
   "t2": "TIME DE ONTEM?",
   "saida": "gravacao/capas/s1-b9-time-de-ontem.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/b16.png",
+  "zoom": 1.0,
+  "fx": 447,
+  "fy": 980,
+  "fy_alvo": 0.66,
+  "pilar": "TABELA DA SEMANA",
+  "t1": "FECHA À",
+  "t2": "MEIA-NOITE",
+  "saida": "gravacao/capas/s1-b16-semana-fecha.png"
  }
 ]

@@ -428,12 +428,12 @@
   "fonte": "Fonte: Regras do Jogo da IFAB, edição 2025/26."
  },
  {
-  "tipo": "final",
-  "linha": "Cada acerto vai pro placar da sua torcida. Grátis, sem aposta.",
-  "endereco": true,
   "id": "ct7-4",
-  "t1": "8 PERGUNTAS",
-  "t2": "NA PROVA"
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "8 perguntas na Prova. Link no perfil.",
+  "endereco": false
  },
  {
   "id": "ct8-1",
@@ -881,6 +881,318 @@
   "t1": "BORA",
   "t2": "PRO JOGO!",
   "linha": "Cada ponto vai pro placar da sua torcida. Link no perfil.",
+  "endereco": false
+ },
+ {
+  "id": "ct9-1",
+  "tipo": "capa",
+  "etiqueta": "PROVA DE BOLEIRO",
+  "t1": "O VASCO NASCEU",
+  "t2": "DE QUAL ESPORTE?",
+  "fundo": {
+   "video": "gravacao/brutos/b2raw.mp4",
+   "t": 13.0
+  },
+  "zoom": 1.1,
+  "fy": 1200,
+  "fy_alvo": 0.6,
+  "arrasta": true
+ },
+ {
+  "id": "ct9-2",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO VASCO",
+  "pergunta": "Fundado em 21 de agosto de 1898, o Vasco nasceu como clube de qual esporte?",
+  "alternativas": [
+   "Futebol",
+   "Remo",
+   "Críquete",
+   "Natação"
+  ],
+  "rodape": "Quem é Vasco sabe de cor. A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct9-3",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "O Vasco nasceu, em 1898, como clube de:",
+  "letra": "B",
+  "certa": "Remo",
+  "nota": "Começou na regata. A bola veio depois. Pergunta da Prova de Boleiro: cada acerto vai pro placar da sua torcida.",
+  "fonte": "Fonte: Lance! (a origem do nome do Vasco)."
+ },
+ {
+  "id": "ct9-4",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Link no perfil.",
+  "endereco": false
+ },
+ {
+  "id": "ct10-1",
+  "tipo": "capa",
+  "etiqueta": "CARA A CARA",
+  "t1": "CANTO OU",
+  "t2": "CAVADINHA?",
+  "fundo": {
+   "video": "gravacao/brutos/sv2raw.mp4",
+   "t": 3.0
+  },
+  "zoom": 1.0,
+  "fy": 1150,
+  "fy_alvo": 0.55,
+  "selo": "PRO SANTOS",
+  "arrasta": true
+ },
+ {
+  "id": "ct10-2",
+  "tipo": "passo",
+  "n": 1,
+  "etiqueta": "O GOLEIRO PEGOU",
+  "titulo": "DE CAVADINHA:\nNO COLO",
+  "texto": "Cavadinha no colo do goleiro! Ele agradece o presente.",
+  "fundo": {
+   "video": "gravacao/brutos/sv2raw.mp4",
+   "t": 4.0
+  },
+  "zoom": 1.3,
+  "fy": 560,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct10-3",
+  "tipo": "passo",
+  "n": 2,
+  "etiqueta": "NA TRAVE",
+  "titulo": "NO CANTO:\nNO POSTE",
+  "texto": "No poste! Faltou um tiquinho assim.",
+  "fundo": {
+   "video": "gravacao/brutos/sv2raw.mp4",
+   "t": 10.0
+  },
+  "zoom": 1.3,
+  "fy": 560,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct10-4",
+  "tipo": "passo",
+  "n": 3,
+  "etiqueta": "ESTUFOU",
+  "titulo": "AGORA:\nESTUFOU",
+  "texto": "Agora entrou: +42 pro Santos.",
+  "fundo": {
+   "video": "gravacao/brutos/sv2raw.mp4",
+   "t": 16.4
+  },
+  "zoom": 1.3,
+  "fy": 560,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct10-5",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Três chances por lance. Link no perfil.",
+  "endereco": false
+ },
+ {
+  "id": "ct11-1",
+  "tipo": "capa",
+  "etiqueta": "PÊNALTI · VOCÊ NO GOL",
+  "t1": "DEFESA VALE 7",
+  "t2": "PRO CRUZEIRO",
+  "fundo": {
+   "video": "gravacao/brutos/b10raw.mp4",
+   "t": 7.8
+  },
+  "zoom": 1.35,
+  "fy": 560,
+  "fy_alvo": 0.45,
+  "arrasta": true
+ },
+ {
+  "id": "ct11-2",
+  "tipo": "passo",
+  "n": 1,
+  "etiqueta": "DEFESA · +7",
+  "titulo": "VOCÊ NO GOL:\nPEGOU",
+  "texto": "Na disputa, você bate e também defende. Cada defesa vale 7.",
+  "fundo": {
+   "video": "gravacao/brutos/b10raw.mp4",
+   "t": 8.4
+  },
+  "zoom": 1.35,
+  "fy": 560,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct11-3",
+  "tipo": "passo",
+  "n": 2,
+  "etiqueta": "DEFESA · +7",
+  "titulo": "PEGOU\nDE NOVO",
+  "texto": "Mais 7 pro Cruzeiro.",
+  "fundo": {
+   "video": "gravacao/brutos/b10raw.mp4",
+   "t": 17.4
+  },
+  "zoom": 1.35,
+  "fy": 560,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct11-4",
+  "tipo": "passo",
+  "n": 3,
+  "etiqueta": "PRA FORA",
+  "titulo": "ESSA NEM\nPRECISOU",
+  "texto": "Pra fora! O batedor sentiu a pressão da torcida do Cruzeiro!",
+  "fundo": {
+   "video": "gravacao/brutos/b10raw.mp4",
+   "t": 26.0
+  },
+  "zoom": 1.35,
+  "fy": 560,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct11-5",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Gol vale ponto. Defesa também. Link no perfil.",
+  "endereco": false
+ },
+ {
+  "id": "ct12-1",
+  "tipo": "capa",
+  "etiqueta": "COMO JOGAR",
+  "t1": "DO LINK",
+  "t2": "AO GOL",
+  "fundo": {
+   "video": "gravacao/brutos/sv11raw.mp4",
+   "t": 9.0
+  },
+  "zoom": 1.0,
+  "fy": 800,
+  "fy_alvo": 0.45,
+  "arrasta": true
+ },
+ {
+  "id": "ct12-2",
+  "tipo": "passo",
+  "n": 1,
+  "etiqueta": "SEM CADASTRO",
+  "titulo": "ESCOLHE\nO TIME",
+  "texto": "Toca no time da sua torcida, diz a idade e bora.",
+  "fundo": {
+   "video": "gravacao/brutos/sv11raw.mp4",
+   "t": 1.5
+  },
+  "zoom": 1.0,
+  "fy": 700,
+  "fy_alvo": 0.4
+ },
+ {
+  "id": "ct12-3",
+  "tipo": "passo",
+  "n": 2,
+  "etiqueta": "PÊNALTI",
+  "titulo": "ARRASTA\nPRO GOL",
+  "texto": "Arrasta a bola pro canto. Valendo, cada gol vai pro placar da sua torcida.",
+  "fundo": {
+   "video": "gravacao/brutos/sv11raw.mp4",
+   "t": 6.5
+  },
+  "zoom": 1.0,
+  "fy": 850,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct12-4",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Abre no navegador do celular. Link no perfil.",
+  "endereco": false
+ },
+ {
+  "id": "ct13-1",
+  "tipo": "capa",
+  "etiqueta": "PÊNALTI",
+  "t1": "CANTO, ÂNGULO",
+  "t2": "OU CAVADINHA?",
+  "fundo": {
+   "video": "gravacao/brutos/b13raw.mp4",
+   "t": 25.5
+  },
+  "zoom": 1.0,
+  "fy": 1150,
+  "fy_alvo": 0.55,
+  "arrasta": true
+ },
+ {
+  "id": "ct13-2",
+  "tipo": "passo",
+  "n": "+8",
+  "etiqueta": "NO CANTO",
+  "titulo": "NO CANTO:\nVALE 8",
+  "texto": "Tocou no poste e morreu na rede! Que emoção desnecessária!",
+  "fundo": {
+   "video": "gravacao/brutos/b13raw.mp4",
+   "t": 3.4
+  },
+  "zoom": 1.35,
+  "fy": 560,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct13-3",
+  "tipo": "passo",
+  "n": "+12",
+  "etiqueta": "NO ÂNGULO",
+  "titulo": "NO ÂNGULO:\nVALE 12",
+  "texto": "Onde a coruja dorme! Arquibancada em pé!",
+  "fundo": {
+   "video": "gravacao/brutos/b13raw.mp4",
+   "t": 14.2
+  },
+  "zoom": 1.35,
+  "fy": 560,
+  "fy_alvo": 0.45
+ },
+ {
+  "id": "ct13-4",
+  "tipo": "passo",
+  "n": "+13",
+  "etiqueta": "DE CAVADINHA",
+  "titulo": "DE CAVADINHA:\nVALE 13",
+  "texto": "A que mais vale, e a que mais arrisca: o goleiro do jogo aprende.",
+  "fundo": {
+   "video": "gravacao/brutos/b13raw.mp4",
+   "t": 27.2
+  },
+  "zoom": 1.35,
+  "fy": 470,
+  "fy_alvo": 0.5
+ },
+ {
+  "id": "ct13-5",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "E a Chape, bate como? Link no perfil.",
+  "endereco": false
+ },
+ {
+  "id": "ct8n-5",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "No canto vale 8. A cavadinha que entra vale 13. Link no perfil.",
   "endereco": false
  }
 ]

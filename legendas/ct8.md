@@ -17,3 +17,11 @@ Jogo de pênalti: canto ou cavadinha? Na 3ª, o goleiro já esperava.
 Grátis, sem aposta, abre no navegador: torcida.kauewalter.com.br
 #penalti #cavadinha #jogodefutebol #corinthians
 Palavras-chave (TikTok): jogo de pênalti; pênalti de cavadinha
+
+## Instagram · versão nova (proposta do item 4, 2ª parte, 04/12; só com o ok do Kauê)
+
+O ct8 está aprovado (dom 06/12, 16h) com a legenda e o último cartão antigos ("sem aposta" e o endereço) e ainda não foi agendado (a fila do Instagram estava cheia). Proposta: trocar o último cartão por `c/ct8n-5.jpg` ("Bora pro jogo · link no perfil") e a legenda por esta. Sem o ok, sai o antigo.
+
+Jogo de pênalti: canto ou cavadinha? Duas de cavadinha entraram, +13 cada. Na 3ª, o goleiro já esperava no meio.
+Torcida do Timão: com o goleiro aprendendo, você insistia na cavadinha? Link no perfil.
+#penalti #cavadinha #jogodefutebol #corinthians

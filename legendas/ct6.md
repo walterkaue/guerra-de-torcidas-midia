@@ -25,3 +25,12 @@ Regras de 03/12 (revisão crítica, propostas 3 e 4): sem a palavra "aposta", se
 Jogo de futebol grátis: pênalti, falta, cara a cara, pergunta de futebol e um clube secreto por dia.
 Cada ponto vai pro placar da sua torcida. Qual desses você joga primeiro?
 #jogodefutebol #futebol #quizdefutebol
+
+## Instagram · versão nova (proposta do item 4, 2ª parte, 04/12: sai de sáb 05/12, 16h, e vai a ter 08/12, 13h30)
+
+Cartões, na ordem: `c/ct6-1.jpg`, `c/ct6-2.jpg`, `c/ct6t-3.jpg`, `c/ct6-4.jpg`, `c/ct6t-5.jpg` (os mesmos da volta do TikTok: o 3 sem "Parar e levar" e o 5 "Bora pro jogo · link no perfil"). Motivo: no nível Forte, 1 carrossel por dia, e o sábado já tem o ct5; os cartões antigos (ct6-3 com "para e leva ou segue" e ct6-5 com "sem aposta" e o endereço) não saem mais.
+"Grátis, no navegador": **sim** (1 de cada 3).
+
+Jogo de futebol grátis no navegador: pênalti, falta, cara a cara, pergunta de futebol e um clube secreto por dia.
+Tudo vale ponto pro placar da sua torcida. Qual desses você joga primeiro? Link no perfil.
+#jogodefutebol #futebol #quizdefutebol

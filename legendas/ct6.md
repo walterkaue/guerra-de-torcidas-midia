@@ -4,7 +4,7 @@ Cartões: `c/ct6-1.jpg` a `c/ct6-5.jpg` (5) (1080×1440, 3:4; gerados por `grava
 Hipótese (uma variável): apresentação do jogo inteiro em cartões: mais visitas ao perfil que os carrosséis de um lance só?
 Selo de IA: **ligado** (decisão do Kauê, 01/12, 12h06): no Instagram, `isAiGenerated: true`; no Photo Mode do TikTok o Buffer não tem o campo (o post sai sem selo).
 
-## Instagram (carrossel, sáb 05/12, 16h)
+## Instagram · versão antiga (sáb 05/12, 16h; não usar: o ct6 foi para ter 08/12, folha de 04/12)
 
 Jogo de futebol grátis no navegador: 3 jogos e um placar só, o da sua torcida.
 Lances (pênalti, falta e cara a cara), a Prova de Boleiro e o Time do Dia. Grátis, sem aposta e sem baixar. Link no perfil.
@@ -26,7 +26,7 @@ Jogo de futebol grátis: pênalti, falta, cara a cara, pergunta de futebol e um 
 Cada ponto vai pro placar da sua torcida. Qual desses você joga primeiro?
 #jogodefutebol #futebol #quizdefutebol
 
-## Instagram · versão nova (proposta do item 4, 2ª parte, 04/12: sai de sáb 05/12, 16h, e vai a ter 08/12, 13h30)
+## Instagram (carrossel, ter 08/12, 13h30; aprovado pelo Kauê em 04/12, ~10h10: "ct6 terça")
 
 Cartões, na ordem: `c/ct6-1.jpg`, `c/ct6-2.jpg`, `c/ct6t-3.jpg`, `c/ct6-4.jpg`, `c/ct6t-5.jpg` (os mesmos da volta do TikTok: o 3 sem "Parar e levar" e o 5 "Bora pro jogo · link no perfil"). Motivo: no nível Forte, 1 carrossel por dia, e o sábado já tem o ct5; os cartões antigos (ct6-3 com "para e leva ou segue" e ct6-5 com "sem aposta" e o endereço) não saem mais.
 "Grátis, no navegador": **sim** (1 de cada 3).

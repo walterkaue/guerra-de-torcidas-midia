@@ -884,52 +884,6 @@
   "endereco": false
  },
  {
-  "id": "ct9-1",
-  "tipo": "capa",
-  "etiqueta": "PROVA DE BOLEIRO",
-  "t1": "O VASCO NASCEU",
-  "t2": "DE QUAL ESPORTE?",
-  "fundo": {
-   "video": "gravacao/brutos/b2raw.mp4",
-   "t": 13.0
-  },
-  "zoom": 1.1,
-  "fy": 1200,
-  "fy_alvo": 0.6,
-  "arrasta": true
- },
- {
-  "id": "ct9-2",
-  "tipo": "pergunta",
-  "etiqueta": "PERGUNTA DO VASCO",
-  "pergunta": "Fundado em 21 de agosto de 1898, o Vasco nasceu como clube de qual esporte?",
-  "alternativas": [
-   "Futebol",
-   "Remo",
-   "Críquete",
-   "Natação"
-  ],
-  "rodape": "Quem é Vasco sabe de cor. A resposta tá no próximo ›"
- },
- {
-  "id": "ct9-3",
-  "tipo": "resposta",
-  "etiqueta": "RESPOSTA",
-  "pergunta": "O Vasco nasceu, em 1898, como clube de:",
-  "letra": "B",
-  "certa": "Remo",
-  "nota": "Começou na regata. A bola veio depois. Pergunta da Prova de Boleiro: cada acerto vai pro placar da sua torcida.",
-  "fonte": "Fonte: Lance! (a origem do nome do Vasco)."
- },
- {
-  "id": "ct9-4",
-  "tipo": "final",
-  "t1": "BORA",
-  "t2": "PRO JOGO!",
-  "linha": "Link no perfil.",
-  "endereco": false
- },
- {
   "id": "ct10-1",
   "tipo": "capa",
   "etiqueta": "CARA A CARA",
@@ -1193,6 +1147,368 @@
   "t1": "BORA",
   "t2": "PRO JOGO!",
   "linha": "No canto vale 8. A cavadinha que entra vale 13. Link no perfil.",
+  "endereco": false
+ },
+ {
+  "id": "ct5-1",
+  "tipo": "capa",
+  "etiqueta": "TIME DO DIA",
+  "t1": "O TIME DE ONTEM",
+  "t2": "VOCÊ ACERTAVA?",
+  "fundo": {
+   "video": "gravacao/brutos/v6raw.mp4",
+   "t": 0.2
+  },
+  "zoom": 1.0,
+  "fy": 1330,
+  "fy_alvo": 0.4,
+  "selo": "6 CHUTES",
+  "arrasta": true
+ },
+ {
+  "id": "ct5-2",
+  "tipo": "tdd",
+  "etiqueta": "TIME DO DIA · 04/12",
+  "titulo": "CHUTES 1 E 2",
+  "linhas": [
+   {
+    "clube": "Corinthians",
+    "celulas": [
+     [
+      "SP",
+      "a"
+     ],
+     [
+      "1910↓",
+      "c"
+     ],
+     [
+      "7↓",
+      "c"
+     ],
+     [
+      "A",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "v"
+     ],
+     [
+      "Capital",
+      "v"
+     ]
+    ]
+   },
+   {
+    "clube": "Botafogo",
+    "celulas": [
+     [
+      "RJ",
+      "v"
+     ],
+     [
+      "1904↓",
+      "a"
+     ],
+     [
+      "3↑",
+      "a"
+     ],
+     [
+      "A",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "v"
+     ],
+     [
+      "Capital",
+      "v"
+     ]
+    ]
+   }
+  ],
+  "vazias": 1,
+  "rotulos_vazias": [
+   "Chute 3"
+  ],
+  "rodape": "Preto e branco, no Rio, mais antigo… ›"
+ },
+ {
+  "id": "ct5-3",
+  "tipo": "tdd",
+  "etiqueta": "TIME DO DIA · 04/12",
+  "titulo": "CHUTE 3",
+  "linhas": [
+   {
+    "clube": "Corinthians",
+    "celulas": [
+     [
+      "SP",
+      "a"
+     ],
+     [
+      "1910↓",
+      "c"
+     ],
+     [
+      "7↓",
+      "c"
+     ],
+     [
+      "A",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "v"
+     ],
+     [
+      "Capital",
+      "v"
+     ]
+    ]
+   },
+   {
+    "clube": "Botafogo",
+    "celulas": [
+     [
+      "RJ",
+      "v"
+     ],
+     [
+      "1904↓",
+      "a"
+     ],
+     [
+      "3↑",
+      "a"
+     ],
+     [
+      "A",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "v"
+     ],
+     [
+      "Capital",
+      "v"
+     ]
+    ]
+   },
+   {
+    "clube": "Fluminense",
+    "celulas": [
+     [
+      "RJ",
+      "v"
+     ],
+     [
+      "1902↓",
+      "a"
+     ],
+     [
+      "4",
+      "v"
+     ],
+     [
+      "A",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#7a1530;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#1b8a3a;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "c"
+     ],
+     [
+      "Capital",
+      "v"
+     ]
+    ]
+   }
+  ],
+  "rodape": "Já sabe qual é? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct5-4",
+  "tipo": "tdd",
+  "etiqueta": "TIME DO DIA · 04/12",
+  "titulo": "ERA O VASCO!",
+  "linhas": [
+   {
+    "clube": "Corinthians",
+    "celulas": [
+     [
+      "SP",
+      "a"
+     ],
+     [
+      "1910↓",
+      "c"
+     ],
+     [
+      "7↓",
+      "c"
+     ],
+     [
+      "A",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "v"
+     ],
+     [
+      "Capital",
+      "v"
+     ]
+    ]
+   },
+   {
+    "clube": "Botafogo",
+    "celulas": [
+     [
+      "RJ",
+      "v"
+     ],
+     [
+      "1904↓",
+      "a"
+     ],
+     [
+      "3↑",
+      "a"
+     ],
+     [
+      "A",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "v"
+     ],
+     [
+      "Capital",
+      "v"
+     ]
+    ]
+   },
+   {
+    "clube": "Fluminense",
+    "celulas": [
+     [
+      "RJ",
+      "v"
+     ],
+     [
+      "1902↓",
+      "a"
+     ],
+     [
+      "4",
+      "v"
+     ],
+     [
+      "A",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#7a1530;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#1b8a3a;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "c"
+     ],
+     [
+      "Capital",
+      "v"
+     ]
+    ]
+   },
+   {
+    "clube": "Vasco",
+    "celulas": [
+     [
+      "RJ",
+      "v"
+     ],
+     [
+      "1898",
+      "v"
+     ],
+     [
+      "4",
+      "v"
+     ],
+     [
+      "A",
+      "v"
+     ],
+     [
+      "<span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#111111;border:3px solid #0a130e;margin:0 3px\"></span><span style=\"display:inline-block;width:34px;height:34px;border-radius:50%;background:#ffffff;border:3px solid #0a130e;margin:0 3px\"></span>",
+      "v"
+     ],
+     [
+      "Capital",
+      "v"
+     ]
+    ]
+   }
+  ],
+  "rodape": "Achou no 4º chute: 55 pontos pra torcida."
+ },
+ {
+  "id": "ct5-5",
+  "tipo": "final",
+  "t1": "HOJE TEM",
+  "t2": "OUTRO TIME",
+  "linha": "Um clube por dia, o mesmo pra todo mundo. Link no perfil.",
+  "endereco": false
+ },
+ {
+  "id": "ct9-1",
+  "tipo": "capa",
+  "etiqueta": "PROVA DE BOLEIRO",
+  "t1": "O BEIRA-RIO ABRIU",
+  "t2": "CONTRA QUEM?",
+  "fundo": {
+   "video": "gravacao/brutos/ld3raw.mp4",
+   "t": 3.2
+  },
+  "zoom": 1.0,
+  "fy": 1150,
+  "fy_alvo": 0.55,
+  "arrasta": true
+ },
+ {
+  "id": "ct9-2",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO INTER",
+  "pergunta": "Em 6 de abril de 1969, o Internacional inaugurou o Beira-Rio vencendo qual time?",
+  "alternativas": [
+   "Peñarol",
+   "Santos",
+   "Benfica",
+   "Grêmio"
+  ],
+  "rodape": "Quem é Inter sabe de cor. A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct9-3",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Na inauguração do Beira-Rio, em 1969, o Inter venceu o:",
+  "letra": "C",
+  "certa": "Benfica",
+  "nota": "Pergunta da Prova de Boleiro: cada acerto vai pro placar da sua torcida.",
+  "fonte": "Fonte: site oficial do Internacional (história, anos 1960)."
+ },
+ {
+  "id": "ct9-4",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Link no perfil.",
   "endereco": false
  }
 ]

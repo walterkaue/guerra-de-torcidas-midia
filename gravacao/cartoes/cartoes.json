@@ -1976,5 +1976,97 @@
   "zoom": 1.25,
   "fy": 700,
   "id": "st3-3"
+ },
+ {
+  "id": "ct16-1",
+  "tipo": "capa",
+  "etiqueta": "PROVA DE BOLEIRO",
+  "t1": "COM QUE COR",
+  "t2": "O CLUBE NASCEU?",
+  "fundo": {
+   "video": "gravacao/brutos/b5raw.mp4",
+   "t": 0.5
+  },
+  "zoom": 1.0,
+  "fy": 400,
+  "fy_alvo": 0.45,
+  "arrasta": true
+ },
+ {
+  "id": "ct16-2a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO TIMÃO",
+  "pergunta": "Quando nasceu, em 1910, o Corinthians jogava com camisa de qual cor?",
+  "alternativas": [
+   "Preta",
+   "Creme",
+   "Azul-clara",
+   "Cinza"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct16-2b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1910, a camisa do Corinthians era:",
+  "letra": "B",
+  "certa": "Creme",
+  "nota": "Com as lavagens, o creme desbotou e o clube adotou o branco, com calção preto: nascia o alvinegro.",
+  "fonte": "Fonte: site oficial do Corinthians."
+ },
+ {
+  "id": "ct16-3a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO MENGÃO",
+  "pergunta": "O Flamengo nasceu em 1895 como clube de regatas. De quais cores era a primeira camisa?",
+  "alternativas": [
+   "Verde e branco",
+   "Branco e preto",
+   "Azul e ouro",
+   "Vermelho e branco"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct16-3b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "A primeira camisa do Flamengo era:",
+  "letra": "C",
+  "certa": "Azul e ouro",
+  "nota": "O azul desbotava fácil, e o clube adotou o vermelho e preto. As listras horizontais são de 1916.",
+  "fonte": "Fonte: Lance (Lancepédia do Flamengo)."
+ },
+ {
+  "id": "ct16-4a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO PEIXE",
+  "pergunta": "Na fundação do Santos, em 1912, quais cores foram sugeridas pra camisa?",
+  "alternativas": [
+   "Preto e dourado",
+   "Branco e vermelho",
+   "Verde e branco",
+   "Branco e azul"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct16-4b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1912, as cores sugeridas foram:",
+  "letra": "D",
+  "certa": "Branco e azul",
+  "nota": "Com um friso dourado. Essa camisa nunca foi usada: em 31 de março de 1913, o Santos virou alvinegro.",
+  "fonte": "Fonte: site oficial do Santos."
+ },
+ {
+  "id": "ct16-5",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Acertou quantas? Conta nos comentários. Link no perfil.",
+  "endereco": false
  }
 ]

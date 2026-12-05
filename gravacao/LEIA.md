@@ -209,3 +209,8 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
    - **Adesivo:** Edit > More stickers > Link (clique de verdade, pelo ref; o clique por JS põe o adesivo sem abrir a caixa) > Link `https://torcida.kauewalter.com.br` > texto do adesivo (até 25 letras) > Apply > Apply.
    - **Horário:** Schedule > data (`mm/dd/yyyy`) e os campos hours, minutes e meridiem; o navegador está em America/Sao_Paulo. Depois de agendar, a página vai para o Planner com `focus_time` = horário em segundos UTC: confira por ele.
    - **Um Story por cartão** (a caixa aceita até 10 mídias, mas todas saem no mesmo horário). Nunca deixe o mesmo Story também no Buffer.
+
+## Limite diário de envios do YouTube (05/12)
+
+30. **Todo envio ao canal conta no mesmo limite, venha do Buffer ou do YouTube Studio.** Em sáb 05/12, 18h, o L1 falhou no Buffer com "The daily posting limit for this channel has been reached". Nas ~24 h antes tinham entrado b10 (sex 18h) e b11 (sex 21h) pelo Buffer, o b12 (sáb 11h30) e os Shorts sh1 e sh2 do Quiz da origem, subidos direto no Studio ("fora do Buffer"). O Buffer só enxerga os posts dele; o YouTube conta todos os envios, e um Short agendado no Studio conta no dia em que é **enviado**, não no dia em que vai ao ar. Regra: ao planejar o YouTube, somar os envios das últimas 24 h dos dois caminhos e não passar de **3 envios em 24 h** (com 5 já falhou; o número exato que o YouTube aceita para este canal não é público). Se um post falhar por esse limite, reagendar para um horário com até 2 envios nas 24 h anteriores, com o ok do Kauê (o L1 foi para dom 06/12, 15h).
+

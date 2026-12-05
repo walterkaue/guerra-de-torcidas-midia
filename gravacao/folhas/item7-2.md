@@ -21,3 +21,5 @@ Sem vaga no YouTube: c8 e c10 (vão para o lote D). Carrosséis ct12, ct7 e ct13
 **Para o seu ouvido:** o fundo T3 nos 12 vídeos (c1 a c11 e sv6n); a Casa do Timão fica só com o fundo.
 
 Resposta sugerida: **"aprovado; b10n, b13n e sv6n sim; peças C e A; aviso desligado"**.
+
+**Resposta do Kauê (05/12, 08h00):** "Pode ajustar tudo". Aplicado no `calendario.md` como a resposta sugerida (aprovado; b10n, b13n e sv6n sim; peças C e A; aviso do L2 desligado) e com o sv4 trocado pela versão `sv4n` (sem a tela "Para ou segue?", abre no verde, T3, cartão de 1 s, legenda nova).

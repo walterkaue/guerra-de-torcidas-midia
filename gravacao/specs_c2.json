@@ -325,5 +325,93 @@
     "legenda": "Cada lance tem 3 chances. Bora?"
    }
   ]
+ },
+ "sv4n": {
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "recorte_topo": 447,
+  "titulo": "PROVA DE BOLEIRO",
+  "sons_extra": {
+   "sv4": [
+    [
+     "somApito",
+     [
+      false
+     ],
+     1.55
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.8
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     9.23
+    ]
+   ]
+  },
+  "cortes": [
+   {
+    "raw": "sv4",
+    "ini": 3.7,
+    "fim": 4.5,
+    "segura": 2.2
+   },
+   {
+    "raw": "sv4",
+    "ini": 1.5,
+    "fim": 3.95
+   },
+   {
+    "raw": "sv4",
+    "ini": 3.95,
+    "fim": 4.5,
+    "segura": 1.4
+   },
+   {
+    "raw": "sv4",
+    "ini": 6.3,
+    "fim": 9.4
+   },
+   {
+    "raw": "sv4",
+    "ini": 9.4,
+    "fim": 9.8,
+    "segura": 3.2
+   }
+  ],
+  "falas": [
+   {
+    "id": "o",
+    "corte": 0,
+    "em": 3.75,
+    "legenda": "Leão Azul! Acertou o apelido do Remo."
+   },
+   {
+    "id": "a",
+    "corte": 1,
+    "em": 1.6,
+    "legenda": "Fundado em 1905: qual o apelido do Remo?"
+   },
+   {
+    "id": "b",
+    "corte": 3,
+    "em": 6.4,
+    "legenda": "E o futebol, o Remo implantou em que ano?"
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 9.4,
+    "legenda": "1913! Duas de duas pro Remo."
+   }
+  ]
  }
 }

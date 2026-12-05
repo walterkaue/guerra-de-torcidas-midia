@@ -1938,6 +1938,49 @@
   "id": "st2-3"
  },
  {
+  "id": "st2l-1",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO DIA",
+  "pergunta": "Em 12 de agosto de 1904, o Botafogo foi fundado com qual nome?",
+  "alternativas": [
+   "Botafogo Football Club",
+   "Botafogo de Futebol e Regatas",
+   "Botafogo Sport Club",
+   "Club Atlético Botafogo"
+  ],
+  "rodape": "A resposta tá no próximo story ›",
+  "formato": "story",
+  "link_meio": true
+ },
+ {
+  "id": "st2l-2",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1904, o Botafogo nasceu como:",
+  "letra": "A",
+  "certa": "Botafogo Football Club",
+  "nota": "O nome de hoje, Botafogo de Futebol e Regatas, veio da fusão com o clube de regatas, em 1942.",
+  "fonte": "Fonte: site oficial do Botafogo e Lance.",
+  "formato": "story",
+  "link_meio": true
+ },
+ {
+  "formato": "story",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Toca no link e joga a Prova.",
+  "endereco": false,
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 17.2
+  },
+  "zoom": 1.25,
+  "fy": 700,
+  "id": "st2l-3",
+  "link_meio": true
+ },
+ {
   "id": "st3-1",
   "tipo": "pergunta",
   "etiqueta": "PERGUNTA DO DIA",

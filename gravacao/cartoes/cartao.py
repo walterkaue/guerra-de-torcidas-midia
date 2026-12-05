@@ -15,6 +15,8 @@ Por tipo:
   tdd      etiqueta, titulo, linhas [{clube, celulas: [[texto, cor], ...6]}], vazias (linhas vazias), rodape
            cor: v (verde, igual), a (amarelo, perto), c (cinza, longe)
   final    t1, t2, linha (texto pequeno), endereco (true: mostra o endereço do jogo)
+  link_meio (story, opcional; pergunta, resposta e final) deixa livre a faixa do meio (y ~870 a 1050), onde a
+           Meta Business Suite prende o adesivo de link (ele não se arrasta no computador). Ver o LEIA, item 29.
 Áreas livres (regra 4 do prompts-prontos, seção 0.1):
   story: nada importante nos 150 px de cima, nos 350 de baixo nem nos 120 da direita (conteúdo em x 80 a 960, y 150 a 1570);
   3x4: o TikTok mostra o 3:4 no meio da tela 9:16 (240 px de folga em cima e embaixo), então a mesma regra vira
@@ -143,6 +145,16 @@ def pergunta(p, H):
     g = H == 1920
     alts = ''.join(_alt('ABCD'[i], a, g=g) for i, a in enumerate(p['alternativas']))
     rod = f'<div class="txt" style="font-size:{44 if H == 1920 else 38}px;color:#e9c75a;margin-top:40px;text-align:right">{E(p["rodape"])}</div>' if p.get('rodape') else ''
+    if p.get('link_meio') and g:
+        a1 = ''.join(_alt('ABCD'[i], a) for i, a in enumerate(p['alternativas'][:2]))
+        a2 = ''.join(_alt('ABCD'[i + 2], a) for i, a in enumerate(p['alternativas'][2:]))
+        return f"""<div style="position:absolute;inset:0;background:linear-gradient(180deg,#0a130e 0,#0f2418 100%)"></div>
+    {marca(t + 10)}
+    <div style="position:absolute;left:90px;top:{t + 100}px" class="etq">{E(p['etiqueta'])}</div>
+    <div style="position:absolute;left:90px;right:120px;top:{t + 190}px">
+      <div class="txt" style="font-size:{p.get('tam', 70)}px;line-height:1.16">{E(p['pergunta'])}</div>
+      <div style="margin-top:20px">{a1}</div></div>
+    <div style="position:absolute;left:90px;right:120px;top:1040px">{a2}{rod}</div>"""
     return f"""<div style="position:absolute;inset:0;background:linear-gradient(180deg,#0a130e 0,#0f2418 100%)"></div>
     {marca(t + 10)}
     <div style="position:absolute;left:90px;top:{t + 100}px" class="etq">{E(p['etiqueta'])}</div>
@@ -163,7 +175,8 @@ def resposta(p, H):
       <div class="txt" style="font-size:{60 if g else 50}px;line-height:1.2;color:rgba(245,245,240,.75)">{E(p['pergunta'])}</div>
       {_alt(p['letra'], p['certa'], 'certa', g)}
       <div class="anton amar" style="font-size:{170 if g else 140}px;margin-top:50px">{E(p.get('grito', 'É ESSA!'))}</div>
-      {nota}{fonte}</div>"""
+      {'' if p.get('link_meio') and g else nota + fonte}</div>""" + (f"""
+    <div style="position:absolute;left:90px;right:120px;top:1030px">{nota}{fonte}</div>""" if p.get('link_meio') and g else '')
 
 
 CORES = {'v': ('#3aa15a', '#f5f5f0'), 'a': ('#e9c75a', '#0a130e'), 'c': ('#d9d9d2', '#0a130e')}
@@ -195,7 +208,7 @@ def final(p, H):
     linha = f'<div class="txt" style="font-size:44px;margin-top:30px;color:rgba(245,245,240,.9)">{E(p["linha"])}</div>' if p.get('linha') else ''
     fundo = (f'<div style="{fundo_css(p, 0, H)}"></div><div style="position:absolute;inset:0;background:rgba(10,19,14,.78)"></div>') if p.get('fundo') else ''
     return f"""<div style="position:absolute;inset:0;background:#0a130e"></div>{fundo}
-    <div style="position:absolute;left:90px;right:120px;top:{meio - 330}px;text-align:center">
+    <div style="position:absolute;left:90px;right:120px;top:{meio - 330 - (200 if p.get('link_meio') else 0)}px;text-align:center">
       <div style="width:170px;height:170px;border-radius:34px;overflow:hidden;margin:0 auto 46px">{MARCA.replace('<svg', '<svg width=170 height=170')}</div>
       <div class="anton" style="font-size:{p.get('tam', 150)}px;color:#f5f5f0">{E(p.get('t1', 'BORA'))}</div>
       <div class="anton amar" style="font-size:{p.get('tam', 150)}px">{E(p.get('t2', 'PRO JOGO!'))}</div>{linha}{end}</div>

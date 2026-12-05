@@ -2021,6 +2021,50 @@
   "id": "st3-3"
  },
  {
+  "id": "st3l-1",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO DIA",
+  "pergunta": "Em 8 de janeiro de 1928, o clube de Bragança Paulista foi fundado com qual nome?",
+  "alternativas": [
+   "Bragança Futebol Clube",
+   "Clube Atlético Bragantino",
+   "Sport Club Bragança",
+   "Associação Atlética Bragança"
+  ],
+  "rodape": "A resposta tá no próximo story ›",
+  "formato": "story",
+  "link_meio": true,
+  "tam": 60
+ },
+ {
+  "id": "st3l-2",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1928, o Braga nasceu como:",
+  "letra": "B",
+  "certa": "Clube Atlético Bragantino",
+  "nota": "O Massa Bruta nasceu Clube Atlético Bragantino, em Bragança Paulista.",
+  "fonte": "Fonte: site oficial do Bragantino.",
+  "formato": "story",
+  "link_meio": true
+ },
+ {
+  "formato": "story",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Toca no link e joga a Prova.",
+  "endereco": false,
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 17.2
+  },
+  "zoom": 1.25,
+  "fy": 700,
+  "id": "st3l-3",
+  "link_meio": true
+ },
+ {
   "id": "ct16-1",
   "tipo": "capa",
   "etiqueta": "PROVA DE BOLEIRO",

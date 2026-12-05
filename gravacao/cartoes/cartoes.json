@@ -1510,5 +1510,471 @@
   "t2": "PRO JOGO!",
   "linha": "Link no perfil.",
   "endereco": false
+ },
+ {
+  "tipo": "capa",
+  "etiqueta": "PROVA DE BOLEIRO",
+  "t1": "DE ONDE VEIO",
+  "t2": "O NOME DO CLUBE?",
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 30.1
+  },
+  "zoom": 1.6,
+  "fy": 470,
+  "fy_alvo": 0.5,
+  "selo": "3 CLUBES",
+  "arrasta": true,
+  "id": "ct14-1"
+ },
+ {
+  "id": "ct14-2a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO CRUZEIRO",
+  "pergunta": "Em 1942, o Palestra Itália de Belo Horizonte virou Cruzeiro. O nome novo lembra o quê?",
+  "alternativas": [
+   "Um navio de cruzeiro",
+   "A constelação do Cruzeiro do Sul",
+   "A Cruz de Malta",
+   "Uma rua do centro de BH"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct14-2b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "O nome Cruzeiro, de 1942, lembra:",
+  "letra": "B",
+  "certa": "A constelação do Cruzeiro do Sul",
+  "nota": "Fundado em 1921 como Palestra Itália, o clube virou Cruzeiro em 1942, de azul e branco.",
+  "fonte": "Fonte: Lance (história da camisa do Cruzeiro)."
+ },
+ {
+  "id": "ct14-3a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO FLU",
+  "pergunta": "Segundo o próprio clube, o Fluminense, de 1902, foi o primeiro do Brasil a ter qual palavra no nome?",
+  "alternativas": [
+   "Regatas",
+   "Athletic",
+   "Football",
+   "Sport"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct14-3b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "O Fluminense foi o primeiro do Brasil com:",
+  "letra": "C",
+  "certa": "Football",
+  "nota": "Fluminense Football Club: o primeiro do Brasil a ter o futebol no nome, segundo o clube.",
+  "fonte": "Fonte: site oficial do Fluminense."
+ },
+ {
+  "id": "ct14-4a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO REMO",
+  "pergunta": "Em 5 de fevereiro de 1905, em Belém, o Remo foi fundado com qual nome?",
+  "alternativas": [
+   "Sport Club do Pará",
+   "Rowing Club",
+   "Clube Náutico Paraense",
+   "Grupo do Remo"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct14-4b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1905, o Remo nasceu como:",
+  "letra": "D",
+  "certa": "Grupo do Remo",
+  "nota": "Nasceu Grupo do Remo, no remo mesmo. O futebol só chegou ao clube em 1913.",
+  "fonte": "Fonte: site oficial do Clube do Remo."
+ },
+ {
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Acertou quantas? Conta nos comentários. Link no perfil.",
+  "endereco": false,
+  "id": "ct14-5"
+ },
+ {
+  "tipo": "capa",
+  "etiqueta": "PROVA DE BOLEIRO",
+  "t1": "COMO NASCEU",
+  "t2": "O SEU CLUBE?",
+  "fundo": {
+   "video": "gravacao/brutos/sv5raw.mp4",
+   "t": 0.5
+  },
+  "zoom": 1.0,
+  "fy": 400,
+  "fy_alvo": 0.45,
+  "arrasta": true,
+  "id": "ct15-1"
+ },
+ {
+  "id": "ct15-2a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO FURACÃO",
+  "pergunta": "Em 1924, o Athletico nasceu da união de quais dois clubes de Curitiba?",
+  "alternativas": [
+   "Britânia e Palestra Itália",
+   "América e Internacional",
+   "Coritiba e Ferroviário",
+   "Savóia e Operário"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct15-2b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1924, o Athletico nasceu da união de:",
+  "letra": "B",
+  "certa": "América e Internacional",
+  "nota": "As diretorias dos dois clubes se uniram e escolheram o preto e vermelho, em listras horizontais.",
+  "fonte": "Fonte: site oficial do Athletico."
+ },
+ {
+  "id": "ct15-3a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DA CHAPE",
+  "pergunta": "Em 1973, a Chapecoense nasceu da fusão do Atlético Chapecó com qual clube?",
+  "alternativas": [
+   "Ipiranga",
+   "Guarani",
+   "Independente",
+   "Juventude"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct15-3b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1973, o Atlético Chapecó se juntou ao:",
+  "letra": "C",
+  "certa": "Independente",
+  "nota": "Da união dos dois nasceu a Chapecoense, em 10 de maio de 1973, de verde e branco.",
+  "fonte": "Fonte: site oficial da Chapecoense."
+ },
+ {
+  "id": "ct15-4a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO VASCO",
+  "pergunta": "Fundado em 21 de agosto de 1898, o Vasco nasceu como clube de qual esporte?",
+  "alternativas": [
+   "Futebol",
+   "Críquete",
+   "Natação",
+   "Remo"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›"
+ },
+ {
+  "id": "ct15-4b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1898, o Vasco nasceu no:",
+  "letra": "D",
+  "certa": "Remo",
+  "nota": "Nasceu no remo, no Rio. O futebol só entrou no clube em 1915.",
+  "fonte": "Fonte: Lance (história do Vasco)."
+ },
+ {
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Acertou quantas? Conta nos comentários. Link no perfil.",
+  "endereco": false,
+  "id": "ct15-5"
+ },
+ {
+  "tipo": "capa",
+  "etiqueta": "PROVA DE BOLEIRO",
+  "t1": "DE ONDE VEIO",
+  "t2": "O NOME DO CLUBE?",
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 30.1
+  },
+  "zoom": 1.6,
+  "fy": 470,
+  "fy_alvo": 0.5,
+  "selo": "3 CLUBES",
+  "arrasta": true,
+  "id": "sh1-1",
+  "formato": "story"
+ },
+ {
+  "id": "sh1-2a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO CRUZEIRO",
+  "pergunta": "Em 1942, o Palestra Itália de Belo Horizonte virou Cruzeiro. O nome novo lembra o quê?",
+  "alternativas": [
+   "Um navio de cruzeiro",
+   "A constelação do Cruzeiro do Sul",
+   "A Cruz de Malta",
+   "Uma rua do centro de BH"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›",
+  "formato": "story"
+ },
+ {
+  "id": "sh1-2b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "O nome Cruzeiro, de 1942, lembra:",
+  "letra": "B",
+  "certa": "A constelação do Cruzeiro do Sul",
+  "nota": "Fundado em 1921 como Palestra Itália, o clube virou Cruzeiro em 1942, de azul e branco.",
+  "fonte": "Fonte: Lance (história da camisa do Cruzeiro).",
+  "formato": "story"
+ },
+ {
+  "id": "sh1-3a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO FLU",
+  "pergunta": "Segundo o próprio clube, o Fluminense, de 1902, foi o primeiro do Brasil a ter qual palavra no nome?",
+  "alternativas": [
+   "Regatas",
+   "Athletic",
+   "Football",
+   "Sport"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›",
+  "formato": "story"
+ },
+ {
+  "id": "sh1-3b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "O Fluminense foi o primeiro do Brasil com:",
+  "letra": "C",
+  "certa": "Football",
+  "nota": "Fluminense Football Club: o primeiro do Brasil a ter o futebol no nome, segundo o clube.",
+  "fonte": "Fonte: site oficial do Fluminense.",
+  "formato": "story"
+ },
+ {
+  "id": "sh1-4a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO REMO",
+  "pergunta": "Em 5 de fevereiro de 1905, em Belém, o Remo foi fundado com qual nome?",
+  "alternativas": [
+   "Sport Club do Pará",
+   "Rowing Club",
+   "Clube Náutico Paraense",
+   "Grupo do Remo"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›",
+  "formato": "story"
+ },
+ {
+  "id": "sh1-4b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1905, o Remo nasceu como:",
+  "letra": "D",
+  "certa": "Grupo do Remo",
+  "nota": "Nasceu Grupo do Remo, no remo mesmo. O futebol só chegou ao clube em 1913.",
+  "fonte": "Fonte: site oficial do Clube do Remo.",
+  "formato": "story"
+ },
+ {
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Acertou quantas? Conta nos comentários. Link no perfil.",
+  "endereco": false,
+  "id": "sh1-5",
+  "formato": "story"
+ },
+ {
+  "tipo": "capa",
+  "etiqueta": "PROVA DE BOLEIRO",
+  "t1": "COMO NASCEU",
+  "t2": "O SEU CLUBE?",
+  "fundo": {
+   "video": "gravacao/brutos/sv5raw.mp4",
+   "t": 0.5
+  },
+  "zoom": 1.0,
+  "fy": 330,
+  "fy_alvo": 0.45,
+  "arrasta": true,
+  "id": "sh2-1",
+  "formato": "story"
+ },
+ {
+  "id": "sh2-2a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO FURACÃO",
+  "pergunta": "Em 1924, o Athletico nasceu da união de quais dois clubes de Curitiba?",
+  "alternativas": [
+   "Britânia e Palestra Itália",
+   "América e Internacional",
+   "Coritiba e Ferroviário",
+   "Savóia e Operário"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›",
+  "formato": "story"
+ },
+ {
+  "id": "sh2-2b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1924, o Athletico nasceu da união de:",
+  "letra": "B",
+  "certa": "América e Internacional",
+  "nota": "As diretorias dos dois clubes se uniram e escolheram o preto e vermelho, em listras horizontais.",
+  "fonte": "Fonte: site oficial do Athletico.",
+  "formato": "story"
+ },
+ {
+  "id": "sh2-3a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DA CHAPE",
+  "pergunta": "Em 1973, a Chapecoense nasceu da fusão do Atlético Chapecó com qual clube?",
+  "alternativas": [
+   "Ipiranga",
+   "Guarani",
+   "Independente",
+   "Juventude"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›",
+  "formato": "story"
+ },
+ {
+  "id": "sh2-3b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1973, o Atlético Chapecó se juntou ao:",
+  "letra": "C",
+  "certa": "Independente",
+  "nota": "Da união dos dois nasceu a Chapecoense, em 10 de maio de 1973, de verde e branco.",
+  "fonte": "Fonte: site oficial da Chapecoense.",
+  "formato": "story"
+ },
+ {
+  "id": "sh2-4a",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO VASCO",
+  "pergunta": "Fundado em 21 de agosto de 1898, o Vasco nasceu como clube de qual esporte?",
+  "alternativas": [
+   "Futebol",
+   "Críquete",
+   "Natação",
+   "Remo"
+  ],
+  "rodape": "Marcou a sua? A resposta tá no próximo ›",
+  "formato": "story"
+ },
+ {
+  "id": "sh2-4b",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1898, o Vasco nasceu no:",
+  "letra": "D",
+  "certa": "Remo",
+  "nota": "Nasceu no remo, no Rio. O futebol só entrou no clube em 1915.",
+  "fonte": "Fonte: Lance (história do Vasco).",
+  "formato": "story"
+ },
+ {
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Acertou quantas? Conta nos comentários. Link no perfil.",
+  "endereco": false,
+  "id": "sh2-5",
+  "formato": "story"
+ },
+ {
+  "id": "st2-1",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO DIA",
+  "pergunta": "Em 12 de agosto de 1904, o Botafogo foi fundado com qual nome?",
+  "alternativas": [
+   "Botafogo Football Club",
+   "Botafogo de Futebol e Regatas",
+   "Botafogo Sport Club",
+   "Club Atlético Botafogo"
+  ],
+  "rodape": "A resposta tá no próximo story ›",
+  "formato": "story"
+ },
+ {
+  "id": "st2-2",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1904, o Botafogo nasceu como:",
+  "letra": "A",
+  "certa": "Botafogo Football Club",
+  "nota": "O nome de hoje, Botafogo de Futebol e Regatas, veio da fusão com o clube de regatas, em 1942.",
+  "fonte": "Fonte: site oficial do Botafogo e Lance.",
+  "formato": "story"
+ },
+ {
+  "formato": "story",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Toca no link e joga a Prova.",
+  "endereco": false,
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 17.2
+  },
+  "zoom": 1.25,
+  "fy": 700,
+  "id": "st2-3"
+ },
+ {
+  "id": "st3-1",
+  "tipo": "pergunta",
+  "etiqueta": "PERGUNTA DO DIA",
+  "pergunta": "Em 8 de janeiro de 1928, o clube de Bragança Paulista foi fundado com qual nome?",
+  "alternativas": [
+   "Bragança Futebol Clube",
+   "Clube Atlético Bragantino",
+   "Sport Club Bragança",
+   "Associação Atlética Bragança"
+  ],
+  "rodape": "A resposta tá no próximo story ›",
+  "formato": "story"
+ },
+ {
+  "id": "st3-2",
+  "tipo": "resposta",
+  "etiqueta": "RESPOSTA",
+  "pergunta": "Em 1928, o Braga nasceu como:",
+  "letra": "B",
+  "certa": "Clube Atlético Bragantino",
+  "nota": "O Massa Bruta nasceu Clube Atlético Bragantino, em Bragança Paulista.",
+  "fonte": "Fonte: site oficial do Bragantino.",
+  "formato": "story"
+ },
+ {
+  "formato": "story",
+  "tipo": "final",
+  "t1": "BORA",
+  "t2": "PRO JOGO!",
+  "linha": "Toca no link e joga a Prova.",
+  "endereco": false,
+  "fundo": {
+   "video": "gravacao/brutos/v3raw.mp4",
+   "t": 17.2
+  },
+  "zoom": 1.25,
+  "fy": 700,
+  "id": "st3-3"
  }
 ]

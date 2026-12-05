@@ -169,3 +169,11 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Anton e o ordinal:** "1ª", "2ª", "3ª" saem como expoente também no número do passo (`n`) e no título; use `n: 1, 2, 3` e títulos sem ordinal ("AGORA: ESTUFOU", "ESSA NEM PRECISOU").
     - **Gênero neutro na legenda e no cartão:** "Torcida do Vasco", "Quem é Vasco", "Torcida do Peixe", e não "vascaíno", "santista" ou "torcedor do" (checklist de tom do `docs/narrador.md`).
     - **Como jogar honesto:** o 1º acesso tem time, idade e o arraste: o cartão diz "escolhe o time, diz a idade e bora", e não "2 toques".
+
+## Série extra do fim de semana (04/12): Quiz da origem
+
+26. **ct14, ct15, st2, st3, sh1 e sh2** (pedido do Kauê em 04/12, ~21h: tema, TikTok à mão e +3 por dia escolhidos por ele; legendas em `legendas/`, linhas `EXTRA` no `calendario.md`, folha `c/folha-2026-12-05.jpg`):
+    - **Carrossel de 3 clubes:** capa, depois pergunta e resposta de cada clube (ids `ct14-2a`, `ct14-2b`… para a ordem alfabética bater com a ordem do carrossel) e o final "Acertou quantas? Conta nos comentários. Link no perfil.". A letra certa varia (B, C, D; C, C, D).
+    - **Capa sem selo quando o quadro tem texto do jogo:** no `sv5raw` (Casa), o selo "3 CLUBES" cobria o "Fundado em" ou o "ARRASTA"; sem selo, com `fy` 400, a faixa esconde o título da Casa e fica o "Fundado em 26/03/1924".
+    - **Short a partir de cartões** (`sh1`, `sh2`: as mesmas entradas em `formato: story`): capa 0,4 s, pergunta 5 s com uma barra amarela de tempo em y 1500 (fora dos 350 px de baixo), resposta 3 s, final 1 s; 25,4 s, sem som (a T3 não fica no repositório). Montagem: um trecho por cartão (`-loop 1 -t`), a barra como `color` em `overlay=x='-W+W*t/5'`, `concat` e uma faixa de áudio muda (`anullsrc`), para o YouTube não reclamar.
+    - **Limite do YouTube no Buffer:** sábado e domingo já tinham 2 Shorts; os Shorts extras sobem pelo YouTube Studio (Chrome do jogo) ou pelo app, fora do Buffer.

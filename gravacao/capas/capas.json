@@ -577,5 +577,65 @@
   "t1": "3 CAVADINHAS",
   "t2": "NO CARA A CARA",
   "saida": "gravacao/capas/c6-cavadinha-leao.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c7.png",
+  "zoom": 1.15,
+  "fx": 447,
+  "fy": 420,
+  "fy_alvo": 0.6,
+  "pilar": "MANDA PRO GRUPO",
+  "t1": "FIZ 100",
+  "t2": "QUEM PASSA?",
+  "saida": "gravacao/capas/c7-manda-pro-grupo-fla.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c8.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 650,
+  "fy_alvo": 0.55,
+  "pilar": "CARA A CARA",
+  "t1": "O GOL DE 1989",
+  "t2": "NO MESMO CANTO",
+  "saida": "gravacao/capas/c8-cara-a-cara-fogao.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c9.png",
+  "zoom": 1.35,
+  "fx": 447,
+  "fy": 420,
+  "fy_alvo": 0.6,
+  "pilar": "CASA DO TIME",
+  "t1": "A CASA DO",
+  "t2": "TIMÃO",
+  "saida": "gravacao/capas/c9-casa-timao.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c10.png",
+  "zoom": 1.15,
+  "fx": 447,
+  "fy": 420,
+  "fy_alvo": 0.6,
+  "pilar": "MANDA PRO GRUPO",
+  "t1": "ACHEI EM 4",
+  "t2": "QUEM PASSA?",
+  "saida": "gravacao/capas/c10-manda-pro-grupo-furacao.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c11.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 650,
+  "fy_alvo": 0.55,
+  "pilar": "CARA A CARA",
+  "t1": "CARIMBOU,",
+  "t2": "ELE APRENDEU",
+  "saida": "gravacao/capas/c11-cara-a-cara-tricolor.png"
  }
 ]

@@ -441,5 +441,210 @@
    }
   ],
   "cartao_dur": 1.5
+ },
+ "l2": {
+  "titulo": "10 CAVADINHAS",
+  "capitulos": [
+   "PARTIDA 1",
+   "ELE APRENDE",
+   "PARTIDA 2",
+   "3 DE 10"
+  ],
+  "cama": "real",
+  "cartao_dur": 1.5,
+  "blocos": [
+   {
+    "cap": null,
+    "nome": "Abertura",
+    "nar": {
+     "id": "l2a",
+     "legenda": "10 cavadinhas seguidas contra o goleiro que aprende. Quantas entram?"
+    },
+    "cortes": [
+     {
+      "raw": "l2b",
+      "ini": 1.5,
+      "fim": 3.98,
+      "segura": 2.0,
+      "painel": {
+       "n": "+13",
+       "t": "DE CAVADINHA"
+      }
+     },
+     {
+      "raw": "l2b",
+      "ini": 27.4,
+      "fim": 30.08,
+      "segura": 2.0,
+      "painel": {
+       "n": "0",
+       "t": "ENCAIXOU"
+      }
+     },
+     {
+      "raw": "l2a",
+      "ini": 11.2,
+      "fim": 13.92,
+      "segura": 2.0,
+      "painel": {
+       "n": "+13",
+       "t": "DE CAVADINHA"
+      }
+     }
+    ]
+   },
+   {
+    "cap": 0,
+    "nome": "Partida 1",
+    "nar": {
+     "id": "l2b",
+     "legenda": "Partida 1, Atlético-MG: cavadinha e gol. Bati de novo: gol. +13 cada."
+    },
+    "cortes": [
+     {
+      "raw": "l2b",
+      "ini": 1.5,
+      "fim": 3.98,
+      "segura": 2.0,
+      "painel": {
+       "n": "+13",
+       "t": "DE CAVADINHA"
+      }
+     },
+     {
+      "raw": "l2b",
+      "ini": 9.97,
+      "fim": 11.92,
+      "segura": 1.2
+     },
+     {
+      "raw": "l2b",
+      "ini": 14.33,
+      "fim": 17.05,
+      "segura": 2.0,
+      "painel": {
+       "n": "+13",
+       "t": "DE CAVADINHA"
+      }
+     }
+    ]
+   },
+   {
+    "cap": 1,
+    "nome": "Ele aprende",
+    "nar": {
+     "id": "l2c",
+     "legenda": "Na terceira ele já não cai: fica parado no meio e encaixa. E de novo. E de novo."
+    },
+    "cortes": [
+     {
+      "raw": "l2b",
+      "ini": 27.4,
+      "fim": 30.08,
+      "segura": 2.0,
+      "painel": {
+       "n": "0",
+       "t": "ENCAIXOU"
+      }
+     },
+     {
+      "raw": "l2b",
+      "ini": 37.33,
+      "fim": 40.05,
+      "segura": 2.0,
+      "painel": {
+       "n": "0",
+       "t": "ENCAIXOU"
+      }
+     },
+     {
+      "raw": "l2b",
+      "ini": 47.3,
+      "fim": 50.02,
+      "segura": 2.0,
+      "painel": {
+       "n": "0",
+       "t": "ENCAIXOU"
+      }
+     }
+    ]
+   },
+   {
+    "cap": 2,
+    "nome": "Partida 2",
+    "nar": {
+     "id": "l2d",
+     "legenda": "Partida nova, goleiro zerado. A primeira ele pega no chute. A segunda entra."
+    },
+    "cortes": [
+     {
+      "raw": "l2a",
+      "ini": 1.6,
+      "fim": 3.95,
+      "segura": 2.0,
+      "painel": {
+       "n": "0",
+       "t": "ENCAIXOU"
+      }
+     },
+     {
+      "raw": "l2a",
+      "ini": 6.87,
+      "fim": 8.82,
+      "segura": 1.2
+     },
+     {
+      "raw": "l2a",
+      "ini": 11.2,
+      "fim": 13.92,
+      "segura": 2.0,
+      "painel": {
+       "n": "+13",
+       "t": "DE CAVADINHA"
+      }
+     }
+    ]
+   },
+   {
+    "cap": 3,
+    "nome": "3 de 10",
+    "nar": {
+     "id": "l2e",
+     "legenda": "Depois, tudo no meio. 3 de 10: cavadinha repetida, ele espera. Varia o jeito e bora pro jogo!"
+    },
+    "cortes": [
+     {
+      "raw": "l2a",
+      "ini": 24.27,
+      "fim": 26.98,
+      "segura": 2.0,
+      "painel": {
+       "n": "0",
+       "t": "ENCAIXOU"
+      }
+     },
+     {
+      "raw": "l2a",
+      "ini": 34.27,
+      "fim": 36.95,
+      "segura": 2.0,
+      "painel": {
+       "n": "0",
+       "t": "ENCAIXOU"
+      }
+     },
+     {
+      "raw": "l2a",
+      "ini": 44.2,
+      "fim": 46.92,
+      "segura": 2.0,
+      "painel": {
+       "n": "0",
+       "t": "ENCAIXOU"
+      }
+     }
+    ]
+   }
+  ]
  }
 }

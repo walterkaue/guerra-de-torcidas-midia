@@ -1,0 +1,329 @@
+{
+ "c7": {
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "titulo": "MANDA PRO GRUPO",
+  "cortes": [
+   {
+    "raw": "c7",
+    "ini": 6.3,
+    "fim": 8.12,
+    "segura": 1.5
+   },
+   {
+    "raw": "c7r",
+    "ini": 0.0,
+    "fim": 3.2
+   },
+   {
+    "raw": "c7r",
+    "ini": 3.2,
+    "fim": 8.4,
+    "segura": 0.5
+   },
+   {
+    "raw": "c7p",
+    "ini": 0.0,
+    "fim": 4.5
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 7.97,
+    "legenda": "Jogo de falta: no ângulo, onde o gol de verdade entrou! +50 pro Flamengo!"
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 1.2,
+    "legenda": "Fez? Agora manda."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 3.6,
+    "legenda": "O card: 2 gols em 3, 100 pontos pro Flamengo."
+   },
+   {
+    "id": "d",
+    "corte": 3,
+    "em": 0.3,
+    "legenda": "Cada ponto vai pro placar da torcida de quem joga."
+   }
+  ]
+ },
+ "c8": {
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "titulo": "CARA A CARA",
+  "cortes": [
+   {
+    "raw": "c8",
+    "ini": 2.3,
+    "fim": 4.13,
+    "segura": 2.0
+   },
+   {
+    "raw": "c8",
+    "ini": 4.13,
+    "fim": 4.5,
+    "segura": 0.2
+   },
+   {
+    "raw": "c8",
+    "ini": 7.87,
+    "fim": 9.69,
+    "segura": 2.0
+   },
+   {
+    "raw": "c8",
+    "ini": 9.69,
+    "fim": 10.03,
+    "segura": 0.2
+   },
+   {
+    "raw": "c8",
+    "ini": 15.13,
+    "fim": 16.96,
+    "segura": 2.6
+   },
+   {
+    "raw": "c8",
+    "ini": 16.96,
+    "fim": 17.2,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.97,
+    "legenda": "Cara a cara no jogo: a 1ª o goleiro pegou."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 9.53,
+    "legenda": "A 2ª no cantinho, onde o gol de 1989 entrou: +44!"
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 16.8,
+    "legenda": "Carimbou de novo: +88 pro Fogão!"
+   },
+   {
+    "id": "d",
+    "corte": 5,
+    "em": 17.0,
+    "legenda": "Cada lance tem 3 chances. Bora?"
+   }
+  ]
+ },
+ "c9": {
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "titulo": "CASA DO TIMÃO",
+  "cortes": [
+   {
+    "raw": "c9",
+    "ini": 8.2,
+    "fim": 10.6,
+    "segura": 0.6
+   },
+   {
+    "raw": "c9",
+    "ini": 0.0,
+    "fim": 2.8,
+    "segura": 0.3
+   },
+   {
+    "raw": "c9",
+    "ini": 2.8,
+    "fim": 4.2,
+    "segura": 1.6
+   },
+   {
+    "raw": "c9",
+    "ini": 9.6,
+    "fim": 13.6,
+    "segura": 1.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 8.4,
+    "legenda": "Casa do Timão: o manto alvinegro."
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 0.1,
+    "legenda": "Arena Corinthians: quase 49 mil lugares."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 3.9,
+    "legenda": "49 taças na sala de troféus."
+   },
+   {
+    "id": "d",
+    "corte": 3,
+    "em": 9.8,
+    "legenda": "Nasceu de camisa creme, em 1910."
+   },
+   {
+    "id": "e",
+    "corte": 3,
+    "em": 12.9,
+    "legenda": "Toda torcida tem a sua Casa no jogo."
+   }
+  ]
+ },
+ "c10": {
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "titulo": "MANDA PRO GRUPO",
+  "sons_extra": {
+   "c10": [
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     13.45
+    ]
+   ]
+  },
+  "cortes": [
+   {
+    "raw": "c10",
+    "ini": 13.15,
+    "fim": 15.1,
+    "segura": 1.0
+   },
+   {
+    "raw": "c10",
+    "ini": 15.1,
+    "fim": 17.7
+   },
+   {
+    "raw": "c10",
+    "ini": 17.7,
+    "fim": 21.9,
+    "segura": 0.4
+   },
+   {
+    "raw": "c10p",
+    "ini": 0.0,
+    "fim": 4.5
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 13.6,
+    "legenda": "Adivinhe o time: achou em 4 chutes! +55 pro Furacão!"
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 15.8,
+    "legenda": "Fez? Agora manda."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 17.9,
+    "legenda": "O card leva a grade, sem entregar o time."
+   },
+   {
+    "id": "d",
+    "corte": 3,
+    "em": 0.3,
+    "legenda": "Cada ponto vai pro placar da torcida de quem joga."
+   }
+  ]
+ },
+ "c11": {
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "titulo": "CARA A CARA",
+  "cortes": [
+   {
+    "raw": "c11",
+    "ini": 2.3,
+    "fim": 4.09,
+    "segura": 2.0
+   },
+   {
+    "raw": "c11",
+    "ini": 4.09,
+    "fim": 4.46,
+    "segura": 0.2
+   },
+   {
+    "raw": "c11",
+    "ini": 9.53,
+    "fim": 11.36,
+    "segura": 2.0
+   },
+   {
+    "raw": "c11",
+    "ini": 11.36,
+    "fim": 11.7,
+    "segura": 0.2
+   },
+   {
+    "raw": "c11",
+    "ini": 15.1,
+    "fim": 16.93,
+    "segura": 2.6
+   },
+   {
+    "raw": "c11",
+    "ini": 16.93,
+    "fim": 17.2,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.93,
+    "legenda": "Cara a cara no cantinho do gol de verdade: carimbou, +44 pro Tricolor!"
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 11.2,
+    "legenda": "Bati igual: o goleiro já esperava."
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 16.77,
+    "legenda": "Pegou de novo. Esse goleiro aprende!"
+   },
+   {
+    "id": "d",
+    "corte": 5,
+    "em": 17.0,
+    "legenda": "Cada lance tem 3 chances. Bora?"
+   }
+  ]
+ }
+}

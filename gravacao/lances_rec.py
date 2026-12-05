@@ -31,7 +31,8 @@ def rodar(lance_titulo, alvos, saida, semente, prefs, extra=90, espera_mira=14, 
                 espera += 1
                 if espera < espera_mira: continue
                 bx, by = g.js("() => { const c = document.querySelector('canvas').getBoundingClientRect(); const b = window.__lances.bola(); return [c.left + b.x, c.top + b.y]; }")
-                tx, ty, cv = fila.pop(0); espera = 0
+                a = fila.pop(0); tx, ty, cv = a[:3]; espera = 0
+                if len(a) > 3: tx, ty = bx + tx, by + ty  # alvo relativo à bola (cavadinha: toque curto)
                 pts = [(bx + (tx - bx) * k / 10 + cv * (k / 10) ** 3, by + (ty - by) * k / 10) for k in range(11)]
                 arraste = [('pointerdown',) + pts[0]] + [('pointermove',) + p for p in pts[1:-1]] + [('pointerup',) + pts[-1]]
             else:

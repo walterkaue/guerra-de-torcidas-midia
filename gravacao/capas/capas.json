@@ -505,5 +505,77 @@
   "t1": "FECHA À",
   "t2": "MEIA-NOITE",
   "saida": "gravacao/capas/s1-b16-semana-fecha.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c1.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 700,
+  "fy_alvo": 0.55,
+  "pilar": "JOGO DE FALTA",
+  "t1": "A FALTA QUE",
+  "t2": "VIROU REPLAY",
+  "saida": "gravacao/capas/c1-falta-verdao.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c2.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 650,
+  "fy_alvo": 0.55,
+  "pilar": "CARA A CARA",
+  "t1": "PEGOU UMA,",
+  "t2": "NÃO PEGA DUAS",
+  "saida": "gravacao/capas/c2-cara-a-cara-flu.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c3.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 900,
+  "fy_alvo": 0.6,
+  "pilar": "PROVA DE BOLEIRO",
+  "t1": "QUANTAS SEGUIDAS",
+  "t2": "O COXA VENCEU?",
+  "saida": "gravacao/capas/c3-prova-coxa.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c4.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 650,
+  "fy_alvo": 0.55,
+  "pilar": "JOGO DE FALTA",
+  "t1": "DE 35 METROS",
+  "t2": "NO ÂNGULO",
+  "saida": "gravacao/capas/c4-falta-vasco.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c5.png",
+  "zoom": 1.35,
+  "fx": 447,
+  "fy": 420,
+  "fy_alvo": 0.6,
+  "pilar": "CASA DO TIME",
+  "t1": "A CASA DO",
+  "t2": "IMORTAL",
+  "saida": "gravacao/capas/c5-casa-imortal.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/c6.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 700,
+  "fy_alvo": 0.55,
+  "pilar": "CARA A CARA",
+  "t1": "3 CAVADINHAS",
+  "t2": "NO CARA A CARA",
+  "saida": "gravacao/capas/c6-cavadinha-leao.png"
  }
 ]

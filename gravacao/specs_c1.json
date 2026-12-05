@@ -1,0 +1,458 @@
+{
+ "c1": {
+  "titulo": "JOGO DE FALTA",
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "c1",
+    "ini": 1.6,
+    "fim": 3.43,
+    "segura": 2.0
+   },
+   {
+    "raw": "c1",
+    "ini": 3.43,
+    "fim": 3.8,
+    "segura": 0.2
+   },
+   {
+    "raw": "c1",
+    "ini": 6.0,
+    "fim": 7.99,
+    "segura": 2.0
+   },
+   {
+    "raw": "c1",
+    "ini": 7.99,
+    "fim": 8.35,
+    "segura": 0.2
+   },
+   {
+    "raw": "c1",
+    "ini": 10.4,
+    "fim": 12.93,
+    "segura": 2.8
+   },
+   {
+    "raw": "c1",
+    "ini": 12.93,
+    "fim": 13.25,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.27,
+    "legenda": "Jogo de falta: a 1ª o goleiro pegou."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 7.83,
+    "legenda": "A 2ª parou na barreira."
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 12.77,
+    "legenda": "A 3ª no ângulo, onde o gol de verdade entrou: +50 pro Verdão!"
+   },
+   {
+    "id": "d",
+    "corte": 5,
+    "em": 13.0,
+    "legenda": "Cada lance tem 3 chances. Bora?"
+   }
+  ]
+ },
+ "c2": {
+  "titulo": "CARA A CARA",
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "c2",
+    "ini": 2.3,
+    "fim": 4.13,
+    "segura": 2.0
+   },
+   {
+    "raw": "c2",
+    "ini": 4.13,
+    "fim": 4.5,
+    "segura": 0.2
+   },
+   {
+    "raw": "c2",
+    "ini": 7.8,
+    "fim": 9.66,
+    "segura": 2.0
+   },
+   {
+    "raw": "c2",
+    "ini": 9.66,
+    "fim": 10.0,
+    "segura": 0.2
+   },
+   {
+    "raw": "c2",
+    "ini": 14.8,
+    "fim": 16.63,
+    "segura": 2.6
+   },
+   {
+    "raw": "c2",
+    "ini": 16.63,
+    "fim": 16.95,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.97,
+    "legenda": "Cara a cara no jogo: a 1ª o goleiro pegou."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 9.5,
+    "legenda": "A 2ª entrou: +36!"
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 16.47,
+    "legenda": "A 3ª no ângulo: +72 pro Flu!"
+   },
+   {
+    "id": "d",
+    "corte": 5,
+    "em": 16.7,
+    "legenda": "Cada lance tem 3 chances. Bora?"
+   }
+  ]
+ },
+ "c3": {
+  "titulo": "PROVA DE BOLEIRO",
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "recorte_topo": 447,
+  "sons_extra": {
+   "c3": [
+    [
+     "somApito",
+     [
+      false
+     ],
+     2.15
+    ],
+    [
+     "somTorcida",
+     [
+      "festa"
+     ],
+     3.8
+    ]
+   ]
+  },
+  "cortes": [
+   {
+    "raw": "c3",
+    "ini": 2.1,
+    "fim": 3.95,
+    "segura": 2.4
+   },
+   {
+    "raw": "c3",
+    "ini": 3.95,
+    "fim": 5.3,
+    "segura": 1.2
+   },
+   {
+    "raw": "c3",
+    "ini": 0.2,
+    "fim": 3.3,
+    "segura": 0.8
+   },
+   {
+    "raw": "c3",
+    "ini": 3.75,
+    "fim": 4.5,
+    "segura": 2.0
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 2.1,
+    "dur": 1.7,
+    "legenda": "Quantas vitórias seguidas o Coxa emendou em 2011?"
+   },
+   {
+    "id": "b",
+    "corte": 0,
+    "em": 3.8,
+    "legenda": "24! Já foi recorde mundial. +8 pro Coxa!"
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 0.3,
+    "legenda": "Na Prova, são 8 perguntas e 20 s pra cada."
+   },
+   {
+    "id": "d",
+    "corte": 3,
+    "em": 3.85,
+    "legenda": "Cada acerto vai pro placar da sua torcida. Bora?"
+   }
+  ]
+ },
+ "c4": {
+  "titulo": "FALTA DE 35 METROS",
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "c4",
+    "ini": 2.0,
+    "fim": 3.99,
+    "segura": 2.2
+   },
+   {
+    "raw": "c4",
+    "ini": 3.99,
+    "fim": 5.5,
+    "segura": 0.2
+   },
+   {
+    "raw": "c4",
+    "ini": 5.8,
+    "fim": 9.46,
+    "segura": 3.0
+   },
+   {
+    "raw": "c4",
+    "ini": 9.46,
+    "fim": 9.8,
+    "segura": 0.8
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.83,
+    "legenda": "Falta de 35 metros: a 1ª o goleiro pegou."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 9.3,
+    "legenda": "A 2ª por cima da barreira, no ângulo do gol de verdade: +50 pro Vasco!"
+   },
+   {
+    "id": "c",
+    "corte": 3,
+    "em": 9.6,
+    "legenda": "Cada lance tem 3 chances. Bora?"
+   }
+  ]
+ },
+ "c5": {
+  "titulo": "CASA DO IMORTAL",
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "c5",
+    "ini": 7.0,
+    "fim": 9.6,
+    "segura": 0.6
+   },
+   {
+    "raw": "c5",
+    "ini": 0.0,
+    "fim": 2.8,
+    "segura": 0.3
+   },
+   {
+    "raw": "c5",
+    "ini": 2.8,
+    "fim": 4.2,
+    "segura": 1.6
+   },
+   {
+    "raw": "c5",
+    "ini": 9.6,
+    "fim": 13.6,
+    "segura": 1.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 7.2,
+    "legenda": "Casa do Imortal: o manto azul, preto e branco."
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 0.1,
+    "legenda": "Arena do Grêmio: 60 mil lugares."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 3.9,
+    "legenda": "59 taças na sala de troféus."
+   },
+   {
+    "id": "d",
+    "corte": 3,
+    "em": 9.8,
+    "legenda": "Nasceu de azul e havana, em 1903."
+   },
+   {
+    "id": "e",
+    "corte": 3,
+    "em": 12.9,
+    "legenda": "Toda torcida tem a sua Casa no jogo."
+   }
+  ]
+ },
+ "c6": {
+  "titulo": "TRÊS CAVADINHAS",
+  "cama": "real",
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "c6",
+    "ini": 2.6,
+    "fim": 4.3,
+    "segura": 2.0
+   },
+   {
+    "raw": "c6",
+    "ini": 4.3,
+    "fim": 4.65,
+    "segura": 0.2
+   },
+   {
+    "raw": "c6",
+    "ini": 8.4,
+    "fim": 10.3,
+    "segura": 2.0
+   },
+   {
+    "raw": "c6",
+    "ini": 10.3,
+    "fim": 10.65,
+    "segura": 0.2
+   },
+   {
+    "raw": "c6",
+    "ini": 16.8,
+    "fim": 18.74,
+    "segura": 2.6
+   },
+   {
+    "raw": "c6",
+    "ini": 18.74,
+    "fim": 18.95,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.13,
+    "legenda": "Cavadinha no cara a cara? A 1ª no colo do goleiro."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 10.13,
+    "legenda": "A 2ª entrou: +36!"
+   },
+   {
+    "id": "c",
+    "corte": 4,
+    "em": 18.57,
+    "legenda": "Cavou de novo: +72 pro Leão!"
+   },
+   {
+    "id": "d",
+    "corte": 5,
+    "em": 18.8,
+    "legenda": "Cada lance tem 3 chances. Bora?"
+   }
+  ]
+ },
+ "sv6n": {
+  "titulo": "VESTIÁRIO DO COXA",
+  "cama": "real",
+  "cortes": [
+   {
+    "raw": "sv6",
+    "ini": 0.9,
+    "fim": 3.3,
+    "segura": 1.0
+   },
+   {
+    "raw": "sv6",
+    "ini": 3.7,
+    "fim": 7.9,
+    "segura": 0.5
+   },
+   {
+    "raw": "sv6",
+    "ini": 8.7,
+    "fim": 11.9,
+    "segura": 1.8
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 1.35,
+    "legenda": "Vestiário do Coxa: uniforme 2…"
+   },
+   {
+    "id": "b",
+    "corte": 1,
+    "em": 6.2,
+    "legenda": "…e a 11 nas costas."
+   },
+   {
+    "id": "c",
+    "corte": 2,
+    "em": 9.15,
+    "legenda": "Salvou: é ele que bate pela sua torcida."
+   },
+   {
+    "id": "d",
+    "corte": 2,
+    "em": 11.88,
+    "legenda": "Monta o seu boneco no jogo."
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ }
+}

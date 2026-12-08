@@ -1,7 +1,7 @@
 {
  "d1": {
   "titulo": "JOGO DE PÊNALTI",
-  "cama": false,
+  "cama": "real",
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0,
   "cortes": [
@@ -75,7 +75,7 @@
  },
  "d2": {
   "titulo": "O GOL RELÂMPAGO",
-  "cama": false,
+  "cama": "real",
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0,
   "cortes": [
@@ -149,7 +149,7 @@
  },
  "d3": {
   "titulo": "TRAVE E GOL",
-  "cama": false,
+  "cama": "real",
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0,
   "cortes": [
@@ -235,7 +235,7 @@
  },
  "d4": {
   "titulo": "ARRANCADA E CAVADINHA",
-  "cama": false,
+  "cama": "real",
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0,
   "cortes": [
@@ -309,7 +309,7 @@
  },
  "d5": {
   "titulo": "VOCÊ NO GOL",
-  "cama": false,
+  "cama": "real",
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0,
   "cortes": [
@@ -383,7 +383,7 @@
  },
  "d6": {
   "titulo": "VIRADA NA FONTE NOVA",
-  "cama": false,
+  "cama": "real",
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0,
   "cortes": [

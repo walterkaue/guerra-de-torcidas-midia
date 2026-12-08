@@ -1,6 +1,6 @@
 # Folha do lote D, parte 1 (08/12/2026): 6 narrados de lance
 
-**Resposta do Kauê (08/12, 12h58): "aprovado".** Aplicado no `calendario.md` na mesma hora. Falta só a T3 para a remontagem (`c-lote-d-t3`).
+**Resposta do Kauê (08/12, 12h58): "aprovado".** Aplicado no `calendario.md` na mesma hora. A T3 chegou às 16h37 e os 6 foram remontados com o fundo (−13,9 a −14,2 LUFS, pico −1,4 a −2,1 dBFS, 48 kHz, BT.709) às 16h45.
 
 Conversa `c-redes-0812-cont` (parte 2 do item 3.3). Só o que não depende da conversa de 13/12: 6 narrados de lance (pênalti e cara a cara; nenhum dos 3 times tem falta no catálogo), Inter, Mirassol e Bahia em rodízio, mais o c8 e o c10 no YouTube. Nenhuma Casa e nenhuma Prova.
 

@@ -1,0 +1,10 @@
+{
+ "q1": {"pergunta": "Antes da amarelinha, de que cor era a camisa da Seleção?", "alts": ["Branca", "Azul", "Verde", "Vermelha"], "certa": 0, "resposta": "Branca! A amarela só veio depois.", "narr": null},
+ "q2": {"pergunta": "Em que ano a amarelinha estreou?", "alts": ["1950", "1954", "1958", "1962"], "certa": 1, "resposta": "1954! E nunca mais saiu.", "narr": null},
+ "q3": {"pergunta": "Na final do 1º título mundial, a Seleção jogou de que cor?", "alts": ["Amarela", "Azul", "Branca", "Verde"], "certa": 1, "resposta": "Azul! A dona da casa também era amarela.", "narr": null},
+ "q4": {"pergunta": "E o placar dessa final, contra a dona da casa?", "alts": ["3 a 1", "4 a 2", "5 a 2", "2 a 0"], "certa": 2, "resposta": "5 a 2! Atropelo.", "narr": null},
+ "q5": {"pergunta": "Qual foi o placar da final do tri?", "alts": ["4 a 1", "3 a 0", "2 a 1", "4 a 2"], "certa": 0, "resposta": "4 a 1! Baile.", "narr": null},
+ "q6": {"pergunta": "Que seleção o Brasil venceu em duas finais de título mundial?", "alts": ["Itália", "Alemanha", "Suécia", "França"], "certa": 0, "resposta": "Itália! No tri e no tetra.", "narr": null},
+ "q7": {"pergunta": "Em que ano a Seleção ganhou um título mundial nos pênaltis?", "alts": ["1970", "1994", "2002", "1958"], "certa": 1, "resposta": "1994! 3 a 2 nas cobranças.", "narr": null},
+ "q8": {"pergunta": "Em que cidade a Seleção conquistou o penta?", "alts": ["Tóquio", "Seul", "Yokohama", "Osaka"], "certa": 2, "resposta": "Yokohama, no Japão!", "narr": null}
+}

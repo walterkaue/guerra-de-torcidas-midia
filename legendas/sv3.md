@@ -8,12 +8,11 @@ Cavadinha no jogo de pênalti: +13 pro Bahia. Depois, defesa (+7) e na trave pra
 Cada ponto vai pro placar da sua torcida. Grátis, sem aposta, abre no navegador. Link no perfil.
 #penalti #cavadinha #jogodefutebol #ecbahia
 
-## TikTok
+## TikTok · repost do Reel do Instagram (08/12; decisão 6 de 07/12: só pelo Buffer, no dia seguinte ao Instagram; sem "aposta", sem endereço)
 
-Jogo de pênalti: cavadinha vale 13. Defesa, 7. No ângulo, 12. Tudo pro Bahia.
-Grátis, sem aposta, abre no navegador: torcida.kauewalter.com.br
+Cavadinha no jogo de pênalti: +13 pro Bahia. Depois, defesa e no ângulo.
+Torcida do Bahia: você cava ou bate no canto?
 #penalti #cavadinha #jogodefutebol #ecbahia
-Palavras-chave (TikTok): jogo de pênalti; cavadinha
 
 ## YouTube (Short, categoria 20, não é para crianças, avisar inscritos desligado; só se houver vaga)
 

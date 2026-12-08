@@ -11,12 +11,12 @@ Onde você tava nesse dia? Conta aqui 👇
 Grátis, sem aposta, abre no navegador. Link no perfil.
 #flamengo #futebol #jogodefutebol #futebolraiz
 
-## TikTok (semana seguinte, como o LD1)
+## TikTok · repost do Reel do Instagram (08/12; decisão 6 de 07/12: só pelo Buffer, no dia seguinte ao Instagram; sem "aposta", sem endereço)
 
-23/11/2019, Lima, nos acréscimos: de canhota, do meio da área, a virada. 2 a 1 no River Plate. Onde você tava nesse dia?
-Bate no mesmo lugar no meu jogo de futebol e carimba: +8 pro Mengão. Grátis, sem aposta: torcida.kauewalter.com.br
+23 de novembro de 2019, Lima, nos acréscimos: de canhota, do meio da área, a virada. 2 a 1 no River Plate.
+Esse lance tá no meu jogo de futebol: bate no mesmo lugar e carimba, +8 pro Mengão.
+Onde você tava nesse dia?
 #flamengo #futebol #jogodefutebol #futebolraiz
-Palavras-chave (TikTok): jogo de futebol; jogo de futebol grátis
 
 ## YouTube (Short, categoria 20, não é para crianças, avisar inscritos desligado)
 

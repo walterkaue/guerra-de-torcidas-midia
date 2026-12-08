@@ -11,12 +11,12 @@ Quem te contou essa história? Conta aqui 👇
 Grátis, sem aposta, abre no navegador. Link no perfil.
 #internacional #futebol #jogodefutebol #futebolraiz
 
-## TikTok (semana seguinte, como o LD1)
+## TikTok · repost do Reel do Instagram (08/12; decisão 6 de 07/12: só pelo Buffer, no dia seguinte ao Instagram; sem "aposta", sem endereço)
 
-14/12/1975, Beira-Rio: falta pela direita e a cabeçada no único pedaço de sol do campo. 1 a 0 no Cruzeiro, o primeiro título nacional. Quem te contou essa?
-Bate no mesmo lugar no meu jogo de futebol e carimba: +8 pro Colorado. Grátis, sem aposta: torcida.kauewalter.com.br
+14 de dezembro de 1975, Beira-Rio: falta pela direita e a cabeçada no único pedaço de sol do campo. O primeiro título nacional do Colorado.
+Esse lance tá no meu jogo de futebol: bate no mesmo lugar e carimba, +8 pro Colorado.
+Quem te contou essa história?
 #internacional #futebol #jogodefutebol #futebolraiz
-Palavras-chave (TikTok): jogo de futebol; jogo de futebol grátis
 
 ## YouTube (Short, categoria 20, não é para crianças, avisar inscritos desligado)
 

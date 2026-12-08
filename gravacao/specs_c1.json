@@ -365,14 +365,14 @@
    },
    {
     "raw": "c6",
-    "ini": 16.8,
-    "fim": 18.74,
+    "ini": 16.76,
+    "fim": 18.7,
     "segura": 2.6
    },
    {
     "raw": "c6",
-    "ini": 18.74,
-    "fim": 18.95,
+    "ini": 18.7,
+    "fim": 18.82,
     "segura": 0.6
    }
   ],
@@ -380,28 +380,29 @@
    {
     "id": "a",
     "corte": 0,
-    "em": 4.13,
+    "em": 4.15,
     "legenda": "Cavadinha no cara a cara? A 1ª no colo do goleiro."
    },
    {
     "id": "b",
     "corte": 2,
-    "em": 10.13,
+    "em": 10.14,
     "legenda": "A 2ª entrou: +36!"
    },
    {
     "id": "c",
     "corte": 4,
-    "em": 18.57,
+    "em": 18.55,
     "legenda": "Cavou de novo: +72 pro Leão!"
    },
    {
     "id": "d",
     "corte": 5,
-    "em": 18.8,
+    "em": 18.76,
     "legenda": "Cada lance tem 3 chances. Bora?"
    }
-  ]
+  ],
+  "nota": "regravado em 08/12 com a dica lan_recriar_oito vista (sem a área amarela; LEIA item 31), semente 9, alvos [0,-60,0,1] x3"
  },
  "sv6n": {
   "titulo": "VESTIÁRIO DO COXA",

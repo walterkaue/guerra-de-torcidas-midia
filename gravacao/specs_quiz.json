@@ -21,7 +21,10 @@
   ],
   "certa": 1,
   "resposta": "1954! E nunca mais saiu.",
-  "narr": null,
+  "narr": [
+   "/root/grav/nar/r_q2a.wav",
+   "/root/grav/nar/r_q2b.wav"
+  ],
   "fala": [
    "Quiz da Seleção! Em que ano a amarelinha estreou?",
    "Mil novecentos e cinquenta e quatro! E nunca mais deixou de ser a camisa um."
@@ -37,7 +40,10 @@
   ],
   "certa": 1,
   "resposta": "Azul! A dona da casa também era amarela.",
-  "narr": null,
+  "narr": [
+   "/root/grav/nar/r_q3a.wav",
+   "/root/grav/nar/r_q3b.wav"
+  ],
   "fala": [
    "Quiz da Seleção! Na final do primeiro título mundial, a Seleção jogou de que cor?",
    "Azul! A dona da casa também era de amarelo. E aí, acertou?"
@@ -77,7 +83,10 @@
   ],
   "certa": 0,
   "resposta": "Itália! No tri e no tetra.",
-  "narr": null,
+  "narr": [
+   "/root/grav/nar/r_q6a.wav",
+   "/root/grav/nar/r_q6b.wav"
+  ],
   "fala": [
    "Quiz da Seleção! Que seleção o Brasil venceu em duas finais de título mundial?",
    "Itália! No tri e no tetra. Quem acertou, comenta aí!"
@@ -93,7 +102,10 @@
   ],
   "certa": 1,
   "resposta": "1994! 3 a 2 nas cobranças.",
-  "narr": null,
+  "narr": [
+   "/root/grav/nar/r_q7a.wav",
+   "/root/grav/nar/r_q7b.wav"
+  ],
   "fala": [
    "Quiz da Seleção! Em que ano a Seleção ganhou um título mundial nos pênaltis?",
    "Mil novecentos e noventa e quatro! Três a dois nas cobranças. E você, bate no canto ou cava?"
@@ -109,7 +121,10 @@
   ],
   "certa": 2,
   "resposta": "Yokohama, no Japão!",
-  "narr": null,
+  "narr": [
+   "/root/grav/nar/r_q8a.wav",
+   "/root/grav/nar/r_q8b.wav"
+  ],
   "fala": [
    "Quiz da Seleção! Em que cidade a Seleção conquistou o penta?",
    "Yokohama, no Japão! Dois a zero na final. Acertou de primeira?"

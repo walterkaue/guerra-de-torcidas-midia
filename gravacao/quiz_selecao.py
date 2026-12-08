@@ -123,9 +123,9 @@ def montar_quiz(s, saida, tmp):
                     '[1:v]scale=1080:1920:out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,fps=30[c];[0:v]setsar=1,fps=30[v];'
                     '[v][0:a][c][2:a]concat=n=2:v=1:a=1[vo][ao]', '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'veryfast',
                     '-crf', '16', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', junto], check=True)
-    # volume: voz e som do jogo a -14 LUFS (como os narrados), limitador; depois o fundo T3 a -28 LUFS M
+    # volume: voz e som do jogo a -15,2 LUFS, que com o fundo T3 dá ~-14 LUFS no final (como os narrados), limitador; depois o fundo T3 a -28 LUFS M
     norm = f'{tmp}/norm.mp4'
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', junto, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84,aresample=48000',
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', junto, '-af', 'loudnorm=I=-15.2:TP=-1.5:LRA=11,alimiter=limit=0.84,aresample=48000',
                     '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', norm], check=True)
     subprocess.run([sys.executable, os.path.join(AQUI, 'torcida.py'), norm, f'{tmp}/t3.mp4'], check=True)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{tmp}/t3.mp4', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',

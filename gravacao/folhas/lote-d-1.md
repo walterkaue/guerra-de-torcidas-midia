@@ -1,5 +1,7 @@
 # Folha do lote D, parte 1 (08/12/2026): 6 narrados de lance
 
+**Resposta do Kauê (08/12, 12h58): "aprovado".** Aplicado no `calendario.md` na mesma hora. Falta só a T3 para a remontagem (`c-lote-d-t3`).
+
 Conversa `c-redes-0812-cont` (parte 2 do item 3.3). Só o que não depende da conversa de 13/12: 6 narrados de lance (pênalti e cara a cara; nenhum dos 3 times tem falta no catálogo), Inter, Mirassol e Bahia em rodízio, mais o c8 e o c10 no YouTube. Nenhuma Casa e nenhuma Prova.
 
 **Situação:** os vídeos estão prontos **sem o fundo de torcida** (a T3 não chegou nesta conversa). Quando o arquivo vier, remonto os 6 com a T3 (~4 min); o ok vale para essa versão, que só muda o fundo. Capas **provisórias** (rota B; o `-n` sem capa fica ao lado). ElevenLabs: 1.644 créditos (~6.070 livres).

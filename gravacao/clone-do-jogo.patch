@@ -22,6 +22,18 @@ index 8d7bba5..db315ea 100644
      proximoEm: amanha.toISOString(),
    };
  }
+diff --git a/src/dev/lancesFalsos.ts b/src/dev/lancesFalsos.ts
+index 231e993..d999365 100644
+--- a/src/dev/lancesFalsos.ts
++++ b/src/dev/lancesFalsos.ts
+@@ -128,6 +128,7 @@ export async function novaPartidaLances(p: PedidoLances): Promise<RespostaNovaLa
+   feitas++;
+   const sementes = cenas.map(() => sementeNova());
+   estado = { cenas, gestos: { lances: cenas.map((l) => l.id), sementes, cobrancas: [] }, chamadas: 0, desafio: !!desafio };
++  (window as unknown as Record<string, unknown>).__estadoFalso = estado;
+   return {
+     partidaId: 'falsa',
+     expiraEm: new Date(Date.now() + 15 * 60_000).toISOString(),
 diff --git a/src/dev/penaltiFalso.ts b/src/dev/penaltiFalso.ts
 index 9cf5366..c7b7ac3 100644
 --- a/src/dev/penaltiFalso.ts
@@ -158,3 +170,16 @@ index 45c9f7b..0c11ad8 100644
    if (!LARGADA_LIGADA) return;
    const a = audio();
    if (a) tocarLargadaEm(a);
+diff --git a/src/telas/lances.ts b/src/telas/lances.ts
+index c5bd9db..7e04e2f 100644
+--- a/src/telas/lances.ts
++++ b/src/telas/lances.ts
+@@ -1450,7 +1450,7 @@ export function telaLances(root: HTMLElement, rota: Rota): () => void {
+       window.removeEventListener('resize', aoRedimensionar);
+     };
+     if (import.meta.env.DEV) {
+-      (window as unknown as Record<string, unknown>).__lances = { fase: () => fase.tipo, resultados, bola: () => cena.projetar({ x: atual().bola.x, y: 0, z: atual().bola.z }), valendo: () => fase.tipo === 'mirar' && arrasteVale(relogio(), fase.valendoEm) };
++      (window as unknown as Record<string, unknown>).__lances = { fase: () => fase.tipo, resultados, bola: () => cena.projetar({ x: atual().bola.x, y: 0, z: atual().bola.z }), valendo: () => fase.tipo === 'mirar' && arrasteVale(relogio(), fase.valendoEm), semente: () => semente, indice: () => indice, lances: () => lances, tabela: () => tabela, ler: (pts: { x: number; y: number }[]) => cena.lerArraste(pts) };
+     }
+   }
+ 

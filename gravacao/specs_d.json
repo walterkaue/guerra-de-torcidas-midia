@@ -1,0 +1,458 @@
+{
+ "d1": {
+  "titulo": "JOGO DE PÊNALTI",
+  "cama": false,
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "d1",
+    "ini": 1.6,
+    "fim": 3.2,
+    "segura": 1.5
+   },
+   {
+    "raw": "d1",
+    "ini": 3.2,
+    "fim": 3.6,
+    "segura": 0.2
+   },
+   {
+    "raw": "d1",
+    "ini": 8.7,
+    "fim": 10.35,
+    "segura": 1.5
+   },
+   {
+    "raw": "d1",
+    "ini": 10.35,
+    "fim": 10.8,
+    "segura": 0
+   },
+   {
+    "raw": "d1",
+    "ini": 13.2,
+    "fim": 15.43,
+    "segura": 1.5
+   },
+   {
+    "raw": "d1",
+    "ini": 15.43,
+    "fim": 15.46,
+    "segura": 0.4
+   }
+  ],
+  "falas": [
+   {
+    "id": "d1a",
+    "corte": 0,
+    "em": 3.04,
+    "legenda": "Jogo de pênalti: no ângulo! +12 pro Inter!",
+    "audio": "nar/d1a.wav"
+   },
+   {
+    "id": "d1b",
+    "corte": 2,
+    "em": 10.19,
+    "legenda": "E no gol, você pega: defesa, +7!",
+    "audio": "nar/d1b.wav"
+   },
+   {
+    "id": "d1c",
+    "corte": 4,
+    "em": 15.33,
+    "legenda": "Agora de cavadinha, na cara do goleiro: +13!",
+    "audio": "nar/d1c.wav"
+   },
+   {
+    "id": "d1d",
+    "corte": 5,
+    "em": 15.44,
+    "legenda": "32 pontos em 3 cobranças. Quem é Inter faz mais?",
+    "audio": "nar/d1d.wav"
+   }
+  ]
+ },
+ "d2": {
+  "titulo": "O GOL RELÂMPAGO",
+  "cama": false,
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "d2",
+    "ini": 2.9,
+    "fim": 4.14,
+    "segura": 1.5
+   },
+   {
+    "raw": "d2",
+    "ini": 4.14,
+    "fim": 4.28,
+    "segura": 0.2
+   },
+   {
+    "raw": "d2",
+    "ini": 10.2,
+    "fim": 11.42,
+    "segura": 1.5
+   },
+   {
+    "raw": "d2",
+    "ini": 11.42,
+    "fim": 11.85,
+    "segura": 0
+   },
+   {
+    "raw": "d2",
+    "ini": 15.75,
+    "fim": 17.03,
+    "segura": 1.5
+   },
+   {
+    "raw": "d2",
+    "ini": 17.03,
+    "fim": 17.16,
+    "segura": 0.4
+   }
+  ],
+  "falas": [
+   {
+    "id": "d2a",
+    "corte": 0,
+    "em": 3.98,
+    "legenda": "Cara a cara no jogo de futebol: carimbou! +44 pro Mirassol!",
+    "audio": "nar/d2a.wav"
+   },
+   {
+    "id": "d2b",
+    "corte": 2,
+    "em": 11.25,
+    "legenda": "Essa o goleiro segurou.",
+    "audio": "nar/d2b.wav"
+   },
+   {
+    "id": "d2c",
+    "corte": 4,
+    "em": 16.86,
+    "legenda": "Gol de novo, fora da marca: +36.",
+    "audio": "nar/d2c.wav"
+   },
+   {
+    "id": "d2d",
+    "corte": 5,
+    "em": 17.1,
+    "legenda": "80 pontos! A torcida do Mirassol faz quanto?",
+    "audio": "nar/d2d.wav"
+   }
+  ]
+ },
+ "d3": {
+  "titulo": "TRAVE E GOL",
+  "cama": false,
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "d3",
+    "ini": 2.0,
+    "fim": 3.99,
+    "segura": 1.5
+   },
+   {
+    "raw": "d3",
+    "ini": 3.99,
+    "fim": 4.4,
+    "segura": 0.2
+   },
+   {
+    "raw": "d3",
+    "ini": 10.3,
+    "fim": 11.93,
+    "segura": 1.5
+   },
+   {
+    "raw": "d3",
+    "ini": 11.93,
+    "fim": 12.35,
+    "segura": 0
+   },
+   {
+    "raw": "d3",
+    "ini": 14.9,
+    "fim": 16.28,
+    "segura": 1.5
+   },
+   {
+    "raw": "d3",
+    "ini": 16.28,
+    "fim": 16.6,
+    "segura": 0
+   },
+   {
+    "raw": "d3",
+    "ini": 24.1,
+    "fim": 25.46,
+    "segura": 1.5
+   },
+   {
+    "raw": "d3",
+    "ini": 25.46,
+    "fim": 25.5,
+    "segura": 0.4
+   }
+  ],
+  "falas": [
+   {
+    "id": "d3a",
+    "corte": 0,
+    "em": 3.83,
+    "legenda": "Jogo de pênalti: de cavadinha! +13 pro Bahia!",
+    "audio": "nar/d3a.wav"
+   },
+   {
+    "id": "d3b",
+    "corte": 2,
+    "em": 11.78,
+    "legenda": "No gol, pegou: +7!",
+    "audio": "nar/d3b.wav"
+   },
+   {
+    "id": "d3c",
+    "corte": 4,
+    "em": 16.12,
+    "legenda": "Na trave! Essa não vale nada.",
+    "audio": "nar/d3c.wav"
+   },
+   {
+    "id": "d3d",
+    "corte": 6,
+    "em": 25.31,
+    "legenda": "Agora no ângulo: trave e gol! +12!",
+    "audio": "nar/d3d.wav"
+   }
+  ]
+ },
+ "d4": {
+  "titulo": "ARRANCADA E CAVADINHA",
+  "cama": false,
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "d4",
+    "ini": 2.9,
+    "fim": 4.12,
+    "segura": 1.5
+   },
+   {
+    "raw": "d4",
+    "ini": 4.12,
+    "fim": 4.26,
+    "segura": 0.2
+   },
+   {
+    "raw": "d4",
+    "ini": 10.15,
+    "fim": 11.38,
+    "segura": 1.5
+   },
+   {
+    "raw": "d4",
+    "ini": 11.38,
+    "fim": 11.8,
+    "segura": 0
+   },
+   {
+    "raw": "d4",
+    "ini": 15.75,
+    "fim": 17.22,
+    "segura": 1.5
+   },
+   {
+    "raw": "d4",
+    "ini": 17.22,
+    "fim": 17.35,
+    "segura": 0.4
+   }
+  ],
+  "falas": [
+   {
+    "id": "d4a",
+    "corte": 0,
+    "em": 3.96,
+    "legenda": "Cara a cara: igualzinho ao gol de verdade! +44 pro Inter!",
+    "audio": "nar/d4a.wav"
+   },
+   {
+    "id": "d4b",
+    "corte": 2,
+    "em": 11.21,
+    "legenda": "Essa ele pegou lá em cima.",
+    "audio": "nar/d4b.wav"
+   },
+   {
+    "id": "d4c",
+    "corte": 4,
+    "em": 17.05,
+    "legenda": "E de cavadinha, na saída do goleiro! +36!",
+    "audio": "nar/d4c.wav"
+   },
+   {
+    "id": "d4d",
+    "corte": 5,
+    "em": 17.3,
+    "legenda": "80 pro Colorado. Você batia como?",
+    "audio": "nar/d4d.wav"
+   }
+  ]
+ },
+ "d5": {
+  "titulo": "VOCÊ NO GOL",
+  "cama": false,
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "d5",
+    "ini": 6.2,
+    "fim": 8.05,
+    "segura": 1.5
+   },
+   {
+    "raw": "d5",
+    "ini": 8.05,
+    "fim": 8.2,
+    "segura": 0.2
+   },
+   {
+    "raw": "d5",
+    "ini": 15.6,
+    "fim": 17.23,
+    "segura": 1.2
+   },
+   {
+    "raw": "d5",
+    "ini": 17.23,
+    "fim": 17.6,
+    "segura": 0
+   },
+   {
+    "raw": "d5",
+    "ini": 27.0,
+    "fim": 28.73,
+    "segura": 1.5
+   },
+   {
+    "raw": "d5",
+    "ini": 28.73,
+    "fim": 28.8,
+    "segura": 0.4
+   }
+  ],
+  "falas": [
+   {
+    "id": "d5a",
+    "corte": 0,
+    "em": 7.89,
+    "legenda": "No jogo de pênalti você também vai pro gol: pegou! +7 pro Mirassol!",
+    "audio": "nar/d5a.wav"
+   },
+   {
+    "id": "d5b",
+    "corte": 2,
+    "em": 17.07,
+    "legenda": "Essa entrou no canto. Agora é devolver.",
+    "audio": "nar/d5b.wav"
+   },
+   {
+    "id": "d5c",
+    "corte": 4,
+    "em": 28.56,
+    "legenda": "Espalmou! +7!",
+    "audio": "nar/d5c.wav"
+   },
+   {
+    "id": "d5d",
+    "corte": 5,
+    "em": 28.9,
+    "legenda": "Cada defesa vale 7 pro placar da torcida. Você pegava qual?",
+    "audio": "nar/d5d.wav"
+   }
+  ]
+ },
+ "d6": {
+  "titulo": "VIRADA NA FONTE NOVA",
+  "cama": false,
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "cortes": [
+   {
+    "raw": "d6",
+    "ini": 2.9,
+    "fim": 4.1,
+    "segura": 1.5
+   },
+   {
+    "raw": "d6",
+    "ini": 4.1,
+    "fim": 4.24,
+    "segura": 0.2
+   },
+   {
+    "raw": "d6",
+    "ini": 10.15,
+    "fim": 11.39,
+    "segura": 1.5
+   },
+   {
+    "raw": "d6",
+    "ini": 11.39,
+    "fim": 11.8,
+    "segura": 0
+   },
+   {
+    "raw": "d6",
+    "ini": 15.7,
+    "fim": 16.93,
+    "segura": 1.5
+   },
+   {
+    "raw": "d6",
+    "ini": 16.93,
+    "fim": 17.06,
+    "segura": 0.4
+   }
+  ],
+  "falas": [
+   {
+    "id": "d6a",
+    "corte": 0,
+    "em": 3.94,
+    "legenda": "Cara a cara no jogo de futebol: carimbou a virada! +44 pro Bahia!",
+    "audio": "nar/d6a.wav"
+   },
+   {
+    "id": "d6b",
+    "corte": 2,
+    "em": 11.22,
+    "legenda": "Essa o goleiro encaixou.",
+    "audio": "nar/d6b.wav"
+   },
+   {
+    "id": "d6c",
+    "corte": 4,
+    "em": 16.76,
+    "legenda": "Bateu de novo no mesmo lugar: carimbou outra vez!",
+    "audio": "nar/d6c.wav"
+   },
+   {
+    "id": "d6d",
+    "corte": 5,
+    "em": 17.0,
+    "legenda": "88 pro Bahia. Quem é Bahia carimba as duas?",
+    "audio": "nar/d6d.wav"
+   }
+  ]
+ }
+}

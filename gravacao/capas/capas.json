@@ -637,5 +637,77 @@
   "t1": "CARIMBOU,",
   "t2": "ELE APRENDEU",
   "saida": "gravacao/capas/c11-cara-a-cara-tricolor.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/d1.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 600,
+  "fy_alvo": 0.58,
+  "pilar": "PÊNALTI",
+  "t1": "ÂNGULO E",
+  "t2": "CAVADINHA",
+  "saida": "gravacao/capas/d1-penalti-inter.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/d2.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 480,
+  "fy_alvo": 0.58,
+  "pilar": "CARA A CARA",
+  "t1": "CARIMBOU O",
+  "t2": "RELÂMPAGO",
+  "saida": "gravacao/capas/d2-relampago-mirassol.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/d3.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 600,
+  "fy_alvo": 0.58,
+  "pilar": "PÊNALTI",
+  "t1": "TRAVE",
+  "t2": "E GOL",
+  "saida": "gravacao/capas/d3-trave-e-gol-bahia.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/d4.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 480,
+  "fy_alvo": 0.58,
+  "pilar": "CARA A CARA",
+  "t1": "CAVADINHA NA",
+  "t2": "SAÍDA DELE",
+  "saida": "gravacao/capas/d4-cavadinha-inter.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/d5.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 600,
+  "fy_alvo": 0.58,
+  "pilar": "VOCÊ NO GOL",
+  "t1": "PEGA",
+  "t2": "ESSA?",
+  "saida": "gravacao/capas/d5-voce-no-gol-mirassol.png"
+ },
+ {
+  "rota": "b",
+  "fundo": "gravacao/capas/fundos/d6.png",
+  "zoom": 1.1,
+  "fx": 447,
+  "fy": 480,
+  "fy_alvo": 0.58,
+  "pilar": "CARA A CARA",
+  "t1": "CARIMBOU",
+  "t2": "DUAS VEZES",
+  "saida": "gravacao/capas/d6-virada-bahia.png"
  }
 ]

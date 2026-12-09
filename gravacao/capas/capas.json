@@ -1,713 +1,999 @@
-[
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-00-apresentacao.png",
-  "zoom": 1.0,
-  "fx": 447,
-  "fy": 620,
-  "fy_alvo": 0.45,
-  "pilar": "JOGO DE FUTEBOL GRÁTIS",
-  "t1": "CADA GOL SEU",
-  "t2": "PRA SUA TORCIDA",
-  "saida": "gravacao/capas/s1-00-apresentacao.png"
+{
+ "_leia": "Capas das redes. 'cores': as 2 cores de cada time (iguais a src/dados/times.ts do jogo; os 20 de 2026 e os 4 de 2027), usadas pela rota 2 (Torcida); post sem time usa o verde do jogo. 'pedidos': uma capa por entrada (gravacao/capas/capa.py). Desde 09/12/2026 as capas novas são rota 2.",
+ "cores": {
+  "athletico-pr": [
+   "#c8102e",
+   "#111111"
+  ],
+  "atletico-mg": [
+   "#111111",
+   "#ffffff"
+  ],
+  "bahia": [
+   "#0050a0",
+   "#d4002a"
+  ],
+  "botafogo": [
+   "#111111",
+   "#ffffff"
+  ],
+  "bragantino": [
+   "#ffffff",
+   "#d4002a"
+  ],
+  "chapecoense": [
+   "#00843d",
+   "#ffffff"
+  ],
+  "corinthians": [
+   "#111111",
+   "#ffffff"
+  ],
+  "coritiba": [
+   "#00544f",
+   "#ffffff"
+  ],
+  "cruzeiro": [
+   "#003da5",
+   "#ffffff"
+  ],
+  "flamengo": [
+   "#c8102e",
+   "#111111"
+  ],
+  "fluminense": [
+   "#7a1c2e",
+   "#006341"
+  ],
+  "fortaleza": [
+   "#c8102e",
+   "#0b3d91"
+  ],
+  "gremio": [
+   "#0d80bf",
+   "#111111"
+  ],
+  "internacional": [
+   "#e30613",
+   "#ffffff"
+  ],
+  "juventude": [
+   "#007a3d",
+   "#ffffff"
+  ],
+  "mirassol": [
+   "#ffd200",
+   "#00843d"
+  ],
+  "novorizontino": [
+   "#ffd200",
+   "#111111"
+  ],
+  "palmeiras": [
+   "#006437",
+   "#ffffff"
+  ],
+  "remo": [
+   "#0b2a5b",
+   "#ffffff"
+  ],
+  "santos": [
+   "#ffffff",
+   "#111111"
+  ],
+  "sao-paulo": [
+   "#ffffff",
+   "#e30613"
+  ],
+  "vasco": [
+   "#111111",
+   "#ffffff"
+  ],
+  "vila-nova": [
+   "#c8102e",
+   "#ffffff"
+  ],
+  "vitoria": [
+   "#e30613",
+   "#111111"
+  ]
  },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-03-goleiro-aprende.png",
-  "zoom": 1.4,
-  "fx": 447,
-  "fy": 560,
-  "fy_alvo": 0.42,
-  "pilar": "PÊNALTI",
-  "t1": "O GOLEIRO",
-  "t2": "APRENDE",
-  "saida": "gravacao/capas/s1-03-goleiro-aprende.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-04-ultimo-penalti.png",
-  "zoom": 1.35,
-  "fx": 447,
-  "fy": 540,
-  "fy_alvo": 0.42,
-  "pilar": "PÊNALTI",
-  "t1": "ÚLTIMO PÊNALTI",
-  "t2": "VOCÊ PEGA?",
-  "saida": "gravacao/capas/s1-04-ultimo-penalti.png",
-  "selo": "4 x 3",
-  "sx": 480,
-  "sy": 1300
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-05-falta.png",
-  "zoom": 1.3,
-  "fx": 447,
-  "fy": 380,
-  "fy_alvo": 0.42,
-  "pilar": "FALTA",
-  "t1": "NA BARREIRA",
-  "t2": "OU NO ÂNGULO?",
-  "saida": "gravacao/capas/s1-05-falta.png",
-  "sx": 600,
-  "sy": 1300
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-07-como-jogar.png",
-  "zoom": 1.35,
-  "fx": 447,
-  "fy": 560,
-  "fy_alvo": 0.42,
-  "pilar": "COMO JOGAR",
-  "t1": "DO LINK",
-  "t2": "AO 1º GOL",
-  "saida": "gravacao/capas/s1-07-como-jogar.png",
-  "selo": "SEM BAIXAR",
-  "sx": 480,
-  "sy": 1300
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b1-cara-a-cara.png",
-  "zoom": 1.3,
-  "fx": 447,
-  "fy": 380,
-  "fy_alvo": 0.42,
-  "pilar": "CARA A CARA",
-  "t1": "O GOLEIRO SAIU.",
-  "t2": "E AGORA?",
-  "saida": "gravacao/capas/s1-b1-cara-a-cara.png",
-  "sx": 600,
-  "sy": 1300
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b2-como-pontua.png",
-  "zoom": 1.4,
-  "fx": 447,
-  "fy": 520,
-  "fy_alvo": 0.42,
-  "pilar": "PÊNALTI",
-  "t1": "COMO SUA",
-  "t2": "TORCIDA PONTUA",
-  "saida": "gravacao/capas/s1-b2-como-pontua.png",
-  "selo": "+8",
-  "sx": 600,
-  "sy": 1300
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b3-pergunta-regra.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 880,
-  "fy_alvo": 0.45,
-  "pilar": "PROVA DE BOLEIRO",
-  "t1": "QUAL A LARGURA",
-  "t2": "DO GOL?",
-  "saida": "gravacao/capas/s1-b3-pergunta-regra.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b4-carimbou.png",
-  "zoom": 1.3,
-  "fx": 447,
-  "fy": 380,
-  "fy_alvo": 0.42,
-  "pilar": "CARA A CARA",
-  "t1": "CARIMBOU",
-  "t2": "O LANCE",
-  "saida": "gravacao/capas/s1-b4-carimbou.png",
-  "sx": 600,
-  "sy": 1300
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b5-casa-santos.png",
-  "zoom": 1.0,
-  "fx": 447,
-  "fy": 520,
-  "fy_alvo": 0.45,
-  "pilar": "CASA DO CLUBE",
-  "t1": "A CASA",
-  "t2": "DO SANTOS",
-  "saida": "gravacao/capas/s1-b5-casa-santos.png",
-  "selo": "38 TAÇAS",
-  "sx": 480,
-  "sy": 1300
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b6-para-ou-segue.png",
-  "zoom": 1.15,
-  "fx": 447,
-  "fy": 560,
-  "fy_alvo": 0.42,
-  "pilar": "PROVA DE BOLEIRO",
-  "t1": "PARA",
-  "t2": "OU SEGUE?",
-  "saida": "gravacao/capas/s1-b6-para-ou-segue.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b7-no-angulo.png",
-  "zoom": 1.4,
-  "fx": 447,
-  "fy": 520,
-  "fy_alvo": 0.42,
-  "pilar": "PÊNALTI",
-  "t1": "GOL NO ÂNGULO",
-  "t2": "VALE +12",
-  "saida": "gravacao/capas/s1-b7-no-angulo.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b8-seu-boneco.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 470,
-  "fy_alvo": 0.45,
-  "pilar": "SEU BONECO",
-  "t1": "SEU BONECO,",
-  "t2": "SEU NÚMERO",
-  "saida": "gravacao/capas/s1-b8-seu-boneco.png"
- },
- {
-  "zoom": 1.6,
-  "fx": 470,
-  "fy": 520,
-  "fy_alvo": 0.45,
-  "pilar": "PÊNALTI",
-  "t1": "CAVADINHA",
-  "t2": "2 VEZES?",
-  "selo": "+13",
-  "sx": 700,
-  "sy": 1230,
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-01-cavadinha.png",
-  "saida": "gravacao/capas/s1-01-cavadinha.png"
- },
- {
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 1330,
-  "fy_alvo": 0.42,
-  "pilar": "PROVA DE BOLEIRO",
-  "t1": "QUANTOS METROS",
-  "t2": "ATÉ O GOL?",
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-02-pergunta.png",
-  "saida": "gravacao/capas/s1-02-pergunta.png"
- },
- {
-  "zoom": 1.15,
-  "fx": 447,
-  "fy": 260,
-  "fy_alvo": 0.42,
-  "pilar": "TIME DO DIA",
-  "t1": "ADIVINHA",
-  "t2": "O TIME",
-  "selo": "6 CHUTES",
-  "sx": 560,
-  "sy": 1380,
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-06-time-do-dia.png",
-  "saida": "gravacao/capas/s1-06-time-do-dia.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b10.png",
-  "zoom": 1.4,
-  "fx": 447,
-  "fy": 560,
-  "fy_alvo": 0.45,
-  "pilar": "PÊNALTI",
-  "t1": "VOCÊ NO GOL",
-  "t2": "DÁ CONTA?",
-  "saida": "gravacao/capas/s1-b10-voce-no-gol.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b11.png",
-  "zoom": 1.25,
-  "fx": 447,
-  "fy": 470,
-  "fy_alvo": 0.45,
-  "pilar": "MANDA PRO GRUPO",
-  "t1": "FIZ 36",
-  "t2": "QUEM PASSA?",
-  "saida": "gravacao/capas/s1-b11-manda-pro-grupo.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b12.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 380,
-  "fy_alvo": 0.42,
-  "pilar": "PROVA DE BOLEIRO",
-  "t1": "O APELIDO",
-  "t2": "DO VITÓRIA?",
-  "saida": "gravacao/capas/s1-b12-prova-vitoria.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b13.png",
-  "zoom": 1.4,
-  "fx": 447,
-  "fy": 540,
-  "fy_alvo": 0.45,
-  "pilar": "PÊNALTI",
-  "t1": "TRÊS JEITOS",
-  "t2": "DE BATER",
-  "saida": "gravacao/capas/s1-b13-tres-jeitos.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/s1-b14.png",
-  "zoom": 1.25,
-  "fx": 447,
-  "fy": 470,
-  "fy_alvo": 0.45,
-  "pilar": "MANDA PRO GRUPO",
-  "t1": "ACHOU EM 4",
-  "t2": "QUEM PASSA?",
-  "saida": "gravacao/capas/s1-b14-manda-pro-grupo.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/r1-antes-do-apito.png",
-  "zoom": 1.3,
-  "fx": 360,
-  "fy": 560,
-  "fy_alvo": 0.5,
-  "pilar": "PÊNALTI",
-  "t1": "BATE ANTES",
-  "t2": "DO APITO",
-  "selo": "21H30",
-  "sx": 610,
-  "sy": 1480,
-  "saida": "gravacao/capas/r1-antes-do-apito.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/ld2.png",
-  "zoom": 1.0,
-  "fx": 447,
-  "fy": 1000,
-  "fy_alvo": 0.6,
-  "pilar": "LEMBRA DESSE?",
-  "t1": "A VIRADA",
-  "t2": "EM LIMA",
-  "saida": "gravacao/capas/ld2-virada-em-lima.png",
-  "selo": "2019",
-  "sx": 640,
-  "sy": 1480
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/ld3.png",
-  "zoom": 1.0,
-  "fx": 447,
-  "fy": 880,
-  "fy_alvo": 0.6,
-  "pilar": "LEMBRA DESSE?",
-  "t1": "O GOL",
-  "t2": "ILUMINADO",
-  "saida": "gravacao/capas/ld3-gol-iluminado.png",
-  "selo": "1975",
-  "sx": 640,
-  "sy": 1480
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/ld4.png",
-  "zoom": 1.0,
-  "fx": 447,
-  "fy": 880,
-  "fy_alvo": 0.6,
-  "pilar": "LEMBRA DESSE?",
-  "t1": "A VIRADA",
-  "t2": "DO SÉCULO",
-  "saida": "gravacao/capas/ld4-virada-do-seculo.png",
-  "selo": "2000",
-  "sx": 640,
-  "sy": 1480
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv1.png",
-  "zoom": 1.25,
-  "fx": 447,
-  "fy": 520,
-  "fy_alvo": 0.5,
-  "pilar": "FALTA",
-  "t1": "A 1ª PAROU",
-  "t2": "A 2ª ENTROU?",
-  "saida": "gravacao/capas/sv1-falta-timao.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv2.png",
-  "zoom": 1.0,
-  "fx": 447,
-  "fy": 900,
-  "fy_alvo": 0.6,
-  "pilar": "CARA A CARA",
-  "t1": "DEFESA, TRAVE",
-  "t2": "E A 3ª?",
-  "saida": "gravacao/capas/sv2-cara-a-cara-peixe.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv3.png",
-  "zoom": 1.35,
-  "fx": 447,
-  "fy": 560,
-  "fy_alvo": 0.5,
-  "pilar": "PÊNALTI",
-  "t1": "CAVADINHA",
-  "t2": "VALE QUANTO?",
-  "saida": "gravacao/capas/sv3-cavadinha-bahia.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv4.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 820,
-  "fy_alvo": 0.6,
-  "pilar": "PROVA DE BOLEIRO",
-  "t1": "O APELIDO",
-  "t2": "DO REMO?",
-  "saida": "gravacao/capas/sv4-prova-remo.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv5.png",
-  "zoom": 1.35,
-  "fx": 447,
-  "fy": 420,
-  "fy_alvo": 0.62,
-  "pilar": "CASA DO TIME",
-  "t1": "BEM-VINDO À CASA",
-  "t2": "DO FURACÃO",
-  "saida": "gravacao/capas/sv5-casa-furacao.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv6.png",
-  "zoom": 1.5,
-  "fx": 447,
-  "fy": 430,
-  "fy_alvo": 0.55,
-  "pilar": "VESTIÁRIO",
-  "t1": "MONTA O BONECO",
-  "t2": "DO COXA",
-  "saida": "gravacao/capas/sv6-vestiario-coxa.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv7.png",
-  "zoom": 1.35,
-  "fx": 447,
-  "fy": 420,
-  "fy_alvo": 0.62,
-  "pilar": "CASA DO TIME",
-  "t1": "QUANTAS TAÇAS",
-  "t2": "TEM O GALO?",
-  "saida": "gravacao/capas/sv7-casa-galo.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv8.png",
-  "zoom": 1.15,
-  "fx": 447,
-  "fy": 820,
-  "fy_alvo": 0.6,
-  "pilar": "COMO JOGAR",
-  "t1": "SEM BAIXAR NADA",
-  "t2": "E JÁ É GOL",
-  "saida": "gravacao/capas/sv8-do-link-ao-gol-chape.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv9.png",
-  "zoom": 1.35,
-  "fx": 447,
-  "fy": 420,
-  "fy_alvo": 0.62,
-  "pilar": "CASA DO TIME",
-  "t1": "A CASA DO VERDÃO",
-  "t2": "TÁ NO JOGO",
-  "saida": "gravacao/capas/sv9-casa-verdao.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv10.png",
-  "zoom": 1.5,
-  "fx": 447,
-  "fy": 430,
-  "fy_alvo": 0.55,
-  "pilar": "VESTIÁRIO",
-  "t1": "MONTA O BONECO",
-  "t2": "DO IMORTAL",
-  "saida": "gravacao/capas/sv10-vestiario-imortal.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/sv11.png",
-  "zoom": 1.15,
-  "fx": 447,
-  "fy": 820,
-  "fy_alvo": 0.6,
-  "pilar": "COMO JOGAR",
-  "t1": "SEM CADASTRO",
-  "t2": "E JÁ É GOL",
-  "saida": "gravacao/capas/sv11-do-link-ao-gol-braga.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/ld1.png",
-  "zoom": 1.0,
-  "fx": 447,
-  "fy": 650,
-  "fy_alvo": 0.55,
-  "pilar": "LEMBRA DESSE?",
-  "t1": "GOL 100",
-  "t2": "DO GOLEIRO",
-  "saida": "gravacao/capas/s1-ld1-gol-100.png",
-  "selo": "2011",
-  "sx": 700,
-  "sy": 1420
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/b9.png",
-  "zoom": 1.15,
-  "fx": 447,
-  "fy": 330,
-  "fy_alvo": 0.55,
-  "pilar": "TIME DO DIA",
-  "t1": "QUAL ERA O",
-  "t2": "TIME DE ONTEM?",
-  "saida": "gravacao/capas/s1-b9-time-de-ontem.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/b16.png",
-  "zoom": 1.0,
-  "fx": 447,
-  "fy": 980,
-  "fy_alvo": 0.66,
-  "pilar": "TABELA DA SEMANA",
-  "t1": "FECHA À",
-  "t2": "MEIA-NOITE",
-  "saida": "gravacao/capas/s1-b16-semana-fecha.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c1.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 700,
-  "fy_alvo": 0.55,
-  "pilar": "JOGO DE FALTA",
-  "t1": "A FALTA QUE",
-  "t2": "VIROU REPLAY",
-  "saida": "gravacao/capas/c1-falta-verdao.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c2.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 650,
-  "fy_alvo": 0.55,
-  "pilar": "CARA A CARA",
-  "t1": "PEGOU UMA,",
-  "t2": "NÃO PEGA DUAS",
-  "saida": "gravacao/capas/c2-cara-a-cara-flu.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c3.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 900,
-  "fy_alvo": 0.6,
-  "pilar": "PROVA DE BOLEIRO",
-  "t1": "QUANTAS SEGUIDAS",
-  "t2": "O COXA VENCEU?",
-  "saida": "gravacao/capas/c3-prova-coxa.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c4.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 650,
-  "fy_alvo": 0.55,
-  "pilar": "JOGO DE FALTA",
-  "t1": "DE 35 METROS",
-  "t2": "NO ÂNGULO",
-  "saida": "gravacao/capas/c4-falta-vasco.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c5.png",
-  "zoom": 1.35,
-  "fx": 447,
-  "fy": 420,
-  "fy_alvo": 0.6,
-  "pilar": "CASA DO TIME",
-  "t1": "A CASA DO",
-  "t2": "IMORTAL",
-  "saida": "gravacao/capas/c5-casa-imortal.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c6.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 700,
-  "fy_alvo": 0.55,
-  "pilar": "CARA A CARA",
-  "t1": "3 CAVADINHAS",
-  "t2": "NO CARA A CARA",
-  "saida": "gravacao/capas/c6-cavadinha-leao.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c7.png",
-  "zoom": 1.15,
-  "fx": 447,
-  "fy": 420,
-  "fy_alvo": 0.6,
-  "pilar": "MANDA PRO GRUPO",
-  "t1": "FIZ 100",
-  "t2": "QUEM PASSA?",
-  "saida": "gravacao/capas/c7-manda-pro-grupo-fla.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c8.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 650,
-  "fy_alvo": 0.55,
-  "pilar": "CARA A CARA",
-  "t1": "O GOL DE 1989",
-  "t2": "NO MESMO CANTO",
-  "saida": "gravacao/capas/c8-cara-a-cara-fogao.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c9.png",
-  "zoom": 1.35,
-  "fx": 447,
-  "fy": 420,
-  "fy_alvo": 0.6,
-  "pilar": "CASA DO TIME",
-  "t1": "A CASA DO",
-  "t2": "TIMÃO",
-  "saida": "gravacao/capas/c9-casa-timao.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c10.png",
-  "zoom": 1.15,
-  "fx": 447,
-  "fy": 420,
-  "fy_alvo": 0.6,
-  "pilar": "MANDA PRO GRUPO",
-  "t1": "ACHEI EM 4",
-  "t2": "QUEM PASSA?",
-  "saida": "gravacao/capas/c10-manda-pro-grupo-furacao.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/c11.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 650,
-  "fy_alvo": 0.55,
-  "pilar": "CARA A CARA",
-  "t1": "CARIMBOU,",
-  "t2": "ELE APRENDEU",
-  "saida": "gravacao/capas/c11-cara-a-cara-tricolor.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/d1.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 600,
-  "fy_alvo": 0.58,
-  "pilar": "PÊNALTI",
-  "t1": "ÂNGULO E",
-  "t2": "CAVADINHA",
-  "saida": "gravacao/capas/d1-penalti-inter.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/d2.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 480,
-  "fy_alvo": 0.58,
-  "pilar": "CARA A CARA",
-  "t1": "CARIMBOU O",
-  "t2": "RELÂMPAGO",
-  "saida": "gravacao/capas/d2-relampago-mirassol.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/d3.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 600,
-  "fy_alvo": 0.58,
-  "pilar": "PÊNALTI",
-  "t1": "TRAVE",
-  "t2": "E GOL",
-  "saida": "gravacao/capas/d3-trave-e-gol-bahia.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/d4.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 480,
-  "fy_alvo": 0.58,
-  "pilar": "CARA A CARA",
-  "t1": "CAVADINHA NA",
-  "t2": "SAÍDA DELE",
-  "saida": "gravacao/capas/d4-cavadinha-inter.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/d5.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 600,
-  "fy_alvo": 0.58,
-  "pilar": "VOCÊ NO GOL",
-  "t1": "PEGA",
-  "t2": "ESSA?",
-  "saida": "gravacao/capas/d5-voce-no-gol-mirassol.png"
- },
- {
-  "rota": "b",
-  "fundo": "gravacao/capas/fundos/d6.png",
-  "zoom": 1.1,
-  "fx": 447,
-  "fy": 480,
-  "fy_alvo": 0.58,
-  "pilar": "CARA A CARA",
-  "t1": "CARIMBOU",
-  "t2": "DUAS VEZES",
-  "saida": "gravacao/capas/d6-virada-bahia.png"
- }
-]
+ "pedidos": [
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-00-apresentacao.png",
+   "zoom": 1.0,
+   "fx": 447,
+   "fy": 620,
+   "fy_alvo": 0.45,
+   "pilar": "JOGO DE FUTEBOL GRÁTIS",
+   "t1": "CADA GOL SEU",
+   "t2": "PRA SUA TORCIDA",
+   "saida": "gravacao/capas/s1-00-apresentacao.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-03-goleiro-aprende.png",
+   "zoom": 1.4,
+   "fx": 447,
+   "fy": 560,
+   "fy_alvo": 0.42,
+   "pilar": "PÊNALTI",
+   "t1": "O GOLEIRO",
+   "t2": "APRENDE",
+   "saida": "gravacao/capas/s1-03-goleiro-aprende.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-04-ultimo-penalti.png",
+   "zoom": 1.35,
+   "fx": 447,
+   "fy": 540,
+   "fy_alvo": 0.42,
+   "pilar": "PÊNALTI",
+   "t1": "ÚLTIMO PÊNALTI",
+   "t2": "VOCÊ PEGA?",
+   "saida": "gravacao/capas/s1-04-ultimo-penalti.png",
+   "selo": "4 x 3",
+   "sx": 480,
+   "sy": 1300
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-05-falta.png",
+   "zoom": 1.3,
+   "fx": 447,
+   "fy": 380,
+   "fy_alvo": 0.42,
+   "pilar": "FALTA",
+   "t1": "NA BARREIRA",
+   "t2": "OU NO ÂNGULO?",
+   "saida": "gravacao/capas/s1-05-falta.png",
+   "sx": 600,
+   "sy": 1300
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-07-como-jogar.png",
+   "zoom": 1.35,
+   "fx": 447,
+   "fy": 560,
+   "fy_alvo": 0.42,
+   "pilar": "COMO JOGAR",
+   "t1": "DO LINK",
+   "t2": "AO 1º GOL",
+   "saida": "gravacao/capas/s1-07-como-jogar.png",
+   "selo": "SEM BAIXAR",
+   "sx": 480,
+   "sy": 1300
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b1-cara-a-cara.png",
+   "zoom": 1.3,
+   "fx": 447,
+   "fy": 380,
+   "fy_alvo": 0.42,
+   "pilar": "CARA A CARA",
+   "t1": "O GOLEIRO SAIU.",
+   "t2": "E AGORA?",
+   "saida": "gravacao/capas/s1-b1-cara-a-cara.png",
+   "sx": 600,
+   "sy": 1300
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b2-como-pontua.png",
+   "zoom": 1.4,
+   "fx": 447,
+   "fy": 520,
+   "fy_alvo": 0.42,
+   "pilar": "PÊNALTI",
+   "t1": "COMO SUA",
+   "t2": "TORCIDA PONTUA",
+   "saida": "gravacao/capas/s1-b2-como-pontua.png",
+   "selo": "+8",
+   "sx": 600,
+   "sy": 1300
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b3-pergunta-regra.png",
+   "zoom": 1.1,
+   "fx": 447,
+   "fy": 880,
+   "fy_alvo": 0.45,
+   "pilar": "PROVA DE BOLEIRO",
+   "t1": "QUAL A LARGURA",
+   "t2": "DO GOL?",
+   "saida": "gravacao/capas/s1-b3-pergunta-regra.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b4-carimbou.png",
+   "zoom": 1.3,
+   "fx": 447,
+   "fy": 380,
+   "fy_alvo": 0.42,
+   "pilar": "CARA A CARA",
+   "t1": "CARIMBOU",
+   "t2": "O LANCE",
+   "saida": "gravacao/capas/s1-b4-carimbou.png",
+   "sx": 600,
+   "sy": 1300
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b5-casa-santos.png",
+   "zoom": 1.0,
+   "fx": 447,
+   "fy": 520,
+   "fy_alvo": 0.45,
+   "pilar": "CASA DO CLUBE",
+   "t1": "A CASA",
+   "t2": "DO SANTOS",
+   "saida": "gravacao/capas/s1-b5-casa-santos.png",
+   "selo": "38 TAÇAS",
+   "sx": 480,
+   "sy": 1300
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b6-para-ou-segue.png",
+   "zoom": 1.15,
+   "fx": 447,
+   "fy": 560,
+   "fy_alvo": 0.42,
+   "pilar": "PROVA DE BOLEIRO",
+   "t1": "PARA",
+   "t2": "OU SEGUE?",
+   "saida": "gravacao/capas/s1-b6-para-ou-segue.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b7-no-angulo.png",
+   "zoom": 1.4,
+   "fx": 447,
+   "fy": 520,
+   "fy_alvo": 0.42,
+   "pilar": "PÊNALTI",
+   "t1": "GOL NO ÂNGULO",
+   "t2": "VALE +12",
+   "saida": "gravacao/capas/s1-b7-no-angulo.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b8-seu-boneco.png",
+   "zoom": 1.1,
+   "fx": 447,
+   "fy": 470,
+   "fy_alvo": 0.45,
+   "pilar": "SEU BONECO",
+   "t1": "SEU BONECO,",
+   "t2": "SEU NÚMERO",
+   "saida": "gravacao/capas/s1-b8-seu-boneco.png"
+  },
+  {
+   "zoom": 1.6,
+   "fx": 470,
+   "fy": 520,
+   "fy_alvo": 0.45,
+   "pilar": "PÊNALTI",
+   "t1": "CAVADINHA",
+   "t2": "2 VEZES?",
+   "selo": "+13",
+   "sx": 700,
+   "sy": 1230,
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-01-cavadinha.png",
+   "saida": "gravacao/capas/s1-01-cavadinha.png"
+  },
+  {
+   "zoom": 1.1,
+   "fx": 447,
+   "fy": 1330,
+   "fy_alvo": 0.42,
+   "pilar": "PROVA DE BOLEIRO",
+   "t1": "QUANTOS METROS",
+   "t2": "ATÉ O GOL?",
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-02-pergunta.png",
+   "saida": "gravacao/capas/s1-02-pergunta.png"
+  },
+  {
+   "zoom": 1.15,
+   "fx": 447,
+   "fy": 260,
+   "fy_alvo": 0.42,
+   "pilar": "TIME DO DIA",
+   "t1": "ADIVINHA",
+   "t2": "O TIME",
+   "selo": "6 CHUTES",
+   "sx": 560,
+   "sy": 1380,
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-06-time-do-dia.png",
+   "saida": "gravacao/capas/s1-06-time-do-dia.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b10.png",
+   "zoom": 1.4,
+   "fx": 447,
+   "fy": 560,
+   "fy_alvo": 0.45,
+   "pilar": "PÊNALTI",
+   "t1": "VOCÊ NO GOL",
+   "t2": "DÁ CONTA?",
+   "saida": "gravacao/capas/s1-b10-voce-no-gol.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b11.png",
+   "zoom": 1.25,
+   "fx": 447,
+   "fy": 470,
+   "fy_alvo": 0.45,
+   "pilar": "MANDA PRO GRUPO",
+   "t1": "FIZ 36",
+   "t2": "QUEM PASSA?",
+   "saida": "gravacao/capas/s1-b11-manda-pro-grupo.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b12.png",
+   "zoom": 1.1,
+   "fx": 447,
+   "fy": 380,
+   "fy_alvo": 0.42,
+   "pilar": "PROVA DE BOLEIRO",
+   "t1": "O APELIDO",
+   "t2": "DO VITÓRIA?",
+   "saida": "gravacao/capas/s1-b12-prova-vitoria.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/s1-b14.png",
+   "zoom": 1.25,
+   "fx": 447,
+   "fy": 470,
+   "fy_alvo": 0.45,
+   "pilar": "MANDA PRO GRUPO",
+   "t1": "ACHOU EM 4",
+   "t2": "QUEM PASSA?",
+   "saida": "gravacao/capas/s1-b14-manda-pro-grupo.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/r1-antes-do-apito.png",
+   "zoom": 1.3,
+   "fx": 360,
+   "fy": 560,
+   "fy_alvo": 0.5,
+   "pilar": "PÊNALTI",
+   "t1": "BATE ANTES",
+   "t2": "DO APITO",
+   "selo": "21H30",
+   "sx": 610,
+   "sy": 1480,
+   "saida": "gravacao/capas/r1-antes-do-apito.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/sv1.png",
+   "zoom": 1.25,
+   "fx": 447,
+   "fy": 520,
+   "fy_alvo": 0.5,
+   "pilar": "FALTA",
+   "t1": "A 1ª PAROU",
+   "t2": "A 2ª ENTROU?",
+   "saida": "gravacao/capas/sv1-falta-timao.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/sv2.png",
+   "zoom": 1.0,
+   "fx": 447,
+   "fy": 900,
+   "fy_alvo": 0.6,
+   "pilar": "CARA A CARA",
+   "t1": "DEFESA, TRAVE",
+   "t2": "E A 3ª?",
+   "saida": "gravacao/capas/sv2-cara-a-cara-peixe.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/sv5.png",
+   "zoom": 1.35,
+   "fx": 447,
+   "fy": 420,
+   "fy_alvo": 0.62,
+   "pilar": "CASA DO TIME",
+   "t1": "BEM-VINDO À CASA",
+   "t2": "DO FURACÃO",
+   "saida": "gravacao/capas/sv5-casa-furacao.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/sv7.png",
+   "zoom": 1.35,
+   "fx": 447,
+   "fy": 420,
+   "fy_alvo": 0.62,
+   "pilar": "CASA DO TIME",
+   "t1": "QUANTAS TAÇAS",
+   "t2": "TEM O GALO?",
+   "saida": "gravacao/capas/sv7-casa-galo.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/sv8.png",
+   "zoom": 1.15,
+   "fx": 447,
+   "fy": 820,
+   "fy_alvo": 0.6,
+   "pilar": "COMO JOGAR",
+   "t1": "SEM BAIXAR NADA",
+   "t2": "E JÁ É GOL",
+   "saida": "gravacao/capas/sv8-do-link-ao-gol-chape.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/sv9.png",
+   "zoom": 1.35,
+   "fx": 447,
+   "fy": 420,
+   "fy_alvo": 0.62,
+   "pilar": "CASA DO TIME",
+   "t1": "A CASA DO VERDÃO",
+   "t2": "TÁ NO JOGO",
+   "saida": "gravacao/capas/sv9-casa-verdao.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/sv11.png",
+   "zoom": 1.15,
+   "fx": 447,
+   "fy": 820,
+   "fy_alvo": 0.6,
+   "pilar": "COMO JOGAR",
+   "t1": "SEM CADASTRO",
+   "t2": "E JÁ É GOL",
+   "saida": "gravacao/capas/sv11-do-link-ao-gol-braga.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/ld1.png",
+   "zoom": 1.0,
+   "fx": 447,
+   "fy": 650,
+   "fy_alvo": 0.55,
+   "pilar": "LEMBRA DESSE?",
+   "t1": "GOL 100",
+   "t2": "DO GOLEIRO",
+   "saida": "gravacao/capas/s1-ld1-gol-100.png",
+   "selo": "2011",
+   "sx": 700,
+   "sy": 1420
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/b9.png",
+   "zoom": 1.15,
+   "fx": 447,
+   "fy": 330,
+   "fy_alvo": 0.55,
+   "pilar": "TIME DO DIA",
+   "t1": "QUAL ERA O",
+   "t2": "TIME DE ONTEM?",
+   "saida": "gravacao/capas/s1-b9-time-de-ontem.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/b16.png",
+   "zoom": 1.0,
+   "fx": 447,
+   "fy": 980,
+   "fy_alvo": 0.66,
+   "pilar": "TABELA DA SEMANA",
+   "t1": "FECHA À",
+   "t2": "MEIA-NOITE",
+   "saida": "gravacao/capas/s1-b16-semana-fecha.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/c1.png",
+   "zoom": 1.1,
+   "fx": 447,
+   "fy": 700,
+   "fy_alvo": 0.55,
+   "pilar": "JOGO DE FALTA",
+   "t1": "A FALTA QUE",
+   "t2": "VIROU REPLAY",
+   "saida": "gravacao/capas/c1-falta-verdao.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/c2.png",
+   "zoom": 1.1,
+   "fx": 447,
+   "fy": 650,
+   "fy_alvo": 0.55,
+   "pilar": "CARA A CARA",
+   "t1": "PEGOU UMA,",
+   "t2": "NÃO PEGA DUAS",
+   "saida": "gravacao/capas/c2-cara-a-cara-flu.png"
+  },
+  {
+   "rota": "b",
+   "fundo": "gravacao/capas/fundos/c3.png",
+   "zoom": 1.1,
+   "fx": 447,
+   "fy": 900,
+   "fy_alvo": 0.6,
+   "pilar": "PROVA DE BOLEIRO",
+   "t1": "QUANTAS SEGUIDAS",
+   "t2": "O COXA VENCEU?",
+   "saida": "gravacao/capas/c3-prova-coxa.png"
+  },
+  {
+   "id": "c4",
+   "rota": "2",
+   "familia": "lance",
+   "time": "vasco",
+   "t1": "DE 35",
+   "fundo": {
+    "video": "gravacao/brutos/c4raw.mp4",
+    "t": 9.2
+   },
+   "zoom": 1.3,
+   "fx": 420,
+   "fy": 470,
+   "saida": "gravacao/capas/c4-falta-vasco.png",
+   "t2": "METROS",
+   "num": "+50"
+  },
+  {
+   "id": "c5",
+   "rota": "2",
+   "familia": "casa",
+   "time": "gremio",
+   "t1": "CASA DO",
+   "fundo": {
+    "video": "gravacao/brutos/c5raw.mp4",
+    "t": 9.0
+   },
+   "zoom": 1.8,
+   "fx": 414,
+   "fy": 370,
+   "saida": "gravacao/capas/c5-casa-imortal.png",
+   "t2": "IMORTAL",
+   "num": "59 TAÇAS",
+   "num_tam": 130,
+   "tam": 240
+  },
+  {
+   "id": "c6",
+   "rota": "2",
+   "familia": "lance",
+   "time": "vitoria",
+   "t1": "CAVADINHA!",
+   "fundo": {
+    "video": "gravacao/brutos/c6raw.mp4",
+    "t": 10.0
+   },
+   "zoom": 1.9,
+   "fx": 420,
+   "fy": 580,
+   "saida": "gravacao/capas/c6-cavadinha-leao.png",
+   "num": "+36",
+   "num_tam": 180
+  },
+  {
+   "id": "c7",
+   "rota": "2",
+   "familia": "numero",
+   "time": "flamengo",
+   "k": "FIZ",
+   "n": "100",
+   "t1": "QUEM PASSA?",
+   "fundo": {
+    "video": "gravacao/brutos/c7raw.mp4",
+    "t": 8.5
+   },
+   "zoom": 1.4,
+   "fx": 447,
+   "fy": 500,
+   "saida": "gravacao/capas/c7-manda-pro-grupo-fla.png"
+  },
+  {
+   "id": "c8",
+   "rota": "2",
+   "familia": "lance",
+   "time": "botafogo",
+   "t1": "CARIMBOU!",
+   "fundo": {
+    "video": "gravacao/brutos/c8raw.mp4",
+    "t": 16.7
+   },
+   "zoom": 1.7,
+   "fx": 500,
+   "fy": 470,
+   "saida": "gravacao/capas/c8-cara-a-cara-fogao.png",
+   "num": "+44",
+   "num_lado": "esq",
+   "num_tam": 180
+  },
+  {
+   "id": "c9",
+   "rota": "2",
+   "familia": "casa",
+   "time": "corinthians",
+   "t1": "CASA DO",
+   "fundo": {
+    "video": "gravacao/brutos/c9raw.mp4",
+    "t": 9.5
+   },
+   "zoom": 1.8,
+   "fx": 364,
+   "fy": 360,
+   "saida": "gravacao/capas/c9-casa-timao.png",
+   "t2": "TIMÃO",
+   "num": "49 TAÇAS",
+   "num_tam": 130,
+   "tam": 240
+  },
+  {
+   "id": "c10",
+   "rota": "2",
+   "familia": "numero",
+   "time": "athletico-pr",
+   "k": "ACHEI EM",
+   "n": "4",
+   "t1": "QUEM PASSA?",
+   "fundo": {
+    "video": "gravacao/brutos/c10raw.mp4",
+    "t": 15.0
+   },
+   "zoom": 1.2,
+   "fx": 447,
+   "fy": 500,
+   "saida": "gravacao/capas/c10-manda-pro-grupo-furacao.png"
+  },
+  {
+   "id": "c11",
+   "rota": "2",
+   "familia": "lance",
+   "time": "sao-paulo",
+   "t1": "ELE",
+   "fundo": {
+    "video": "gravacao/brutos/c11raw.mp4",
+    "t": 11.1
+   },
+   "zoom": 1.6,
+   "fx": 300,
+   "fy": 480,
+   "saida": "gravacao/capas/c11-cara-a-cara-tricolor.png",
+   "t2": "APRENDEU",
+   "tam": 240
+  },
+  {
+   "id": "qs1",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "COR DA",
+   "t2": "FINAL?",
+   "opcoes": [
+    "AMARELA",
+    "AZUL"
+   ],
+   "saida": "gravacao/capas/qs1-camisa-azul.png"
+  },
+  {
+   "id": "qs2",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "ANO DOS",
+   "t2": "PÊNALTIS?",
+   "opcoes": [
+    "2002",
+    "1994"
+   ],
+   "saida": "gravacao/capas/qs2-penaltis-94.png"
+  },
+  {
+   "id": "qs3",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "ESTREIA DA",
+   "t2": "AMARELINHA?",
+   "opcoes": [
+    "1950",
+    "1954"
+   ],
+   "saida": "gravacao/capas/qs3-amarelinha.png"
+  },
+  {
+   "id": "qs4",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "CIDADE",
+   "t2": "DO PENTA?",
+   "opcoes": [
+    "YOKOHAMA",
+    "SEUL"
+   ],
+   "saida": "gravacao/capas/qs4-penta-yokohama.png"
+  },
+  {
+   "id": "qs5",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "CAIU DUAS",
+   "t2": "VEZES?",
+   "opcoes": [
+    "ALEMANHA",
+    "ITÁLIA"
+   ],
+   "saida": "gravacao/capas/qs5-italia-duas-vezes.png"
+  },
+  {
+   "id": "sv3",
+   "rota": "2",
+   "familia": "lance",
+   "time": "bahia",
+   "t1": "CAVADINHA",
+   "fundo": {
+    "video": "gravacao/brutos/sv3raw.mp4",
+    "t": 3.7
+   },
+   "zoom": 1.7,
+   "fx": 447,
+   "fy": 520,
+   "saida": "gravacao/capas/sv3-cavadinha-bahia.png",
+   "t2": "VALE QUANTO?",
+   "tam": 220
+  },
+  {
+   "id": "sv4n",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": "remo",
+   "t1": "APELIDO",
+   "t2": "DO REMO?",
+   "opcoes": [
+    "LEÃO DA BARRA",
+    "LEÃO AZUL"
+   ],
+   "saida": "gravacao/capas/sv4-prova-remo.png",
+   "tam": 200
+  },
+  {
+   "id": "sv6n",
+   "rota": "2",
+   "familia": "lance",
+   "time": "coritiba",
+   "t1": "BONECO",
+   "fundo": {
+    "video": "gravacao/brutos/sv6raw.mp4",
+    "t": 8.5
+   },
+   "zoom": 1.35,
+   "fx": 400,
+   "fy": 425,
+   "saida": "gravacao/capas/sv6-vestiario-coxa.png",
+   "t2": "DO COXA",
+   "tam": 240
+  },
+  {
+   "id": "sv10",
+   "rota": "2",
+   "familia": "lance",
+   "time": "gremio",
+   "t1": "BONECO",
+   "fundo": {
+    "video": "gravacao/brutos/sv10raw.mp4",
+    "t": 8.5
+   },
+   "zoom": 1.35,
+   "fx": 400,
+   "fy": 425,
+   "saida": "gravacao/capas/sv10-vestiario-imortal.png",
+   "t2": "DO IMORTAL",
+   "tam": 240
+  },
+  {
+   "id": "b13n",
+   "rota": "2",
+   "familia": "lance",
+   "time": "chapecoense",
+   "t1": "TRÊS JEITOS",
+   "fundo": {
+    "video": "gravacao/brutos/b13raw.mp4",
+    "t": 14.4
+   },
+   "zoom": 1.6,
+   "fx": 520,
+   "fy": 520,
+   "saida": "gravacao/capas/s1-b13-tres-jeitos.png",
+   "num": "+12",
+   "num_lado": "esq",
+   "num_tam": 180
+  },
+  {
+   "id": "ld2",
+   "rota": "2",
+   "familia": "serie",
+   "time": "flamengo",
+   "t1": "VIRADA",
+   "fundo": {
+    "video": "gravacao/brutos/ld2raw.mp4",
+    "t": 3.8
+   },
+   "zoom": 1.6,
+   "fx": 400,
+   "fy": 470,
+   "saida": "gravacao/capas/ld2-virada-em-lima.png",
+   "t2": "EM LIMA",
+   "num": "2019",
+   "serie": "LEMBRA DESSE?",
+   "tam": 240,
+   "num_lado": "esq",
+   "num_tam": 170
+  },
+  {
+   "id": "ld3",
+   "rota": "2",
+   "familia": "serie",
+   "time": "internacional",
+   "t1": "GOL",
+   "fundo": {
+    "video": "gravacao/brutos/ld3raw.mp4",
+    "t": 11.1
+   },
+   "zoom": 1.7,
+   "fx": 500,
+   "fy": 520,
+   "saida": "gravacao/capas/ld3-gol-iluminado.png",
+   "t2": "ILUMINADO",
+   "num": "1975",
+   "serie": "LEMBRA DESSE?",
+   "tam": 240,
+   "num_lado": "esq",
+   "num_tam": 180
+  },
+  {
+   "id": "ld4",
+   "rota": "2",
+   "familia": "serie",
+   "time": "vasco",
+   "t1": "VIRADA",
+   "fundo": {
+    "video": "gravacao/brutos/ld4raw.mp4",
+    "t": 3.8
+   },
+   "zoom": 1.6,
+   "fx": 380,
+   "fy": 500,
+   "saida": "gravacao/capas/ld4-virada-do-seculo.png",
+   "t2": "DO SÉCULO",
+   "num": "2000",
+   "serie": "LEMBRA DESSE?",
+   "tam": 240,
+   "num_lado": "esq",
+   "num_tam": 170
+  },
+  {
+   "id": "d1",
+   "rota": "2",
+   "familia": "lance",
+   "time": "internacional",
+   "t1": "QUE DEBOCHE!",
+   "fundo": {
+    "video": "gravacao/brutos/d1raw.mp4",
+    "t": 15.2
+   },
+   "zoom": 1.5,
+   "fx": 500,
+   "fy": 620,
+   "saida": "gravacao/capas/d1-penalti-inter.png",
+   "num": "+13",
+   "num_tam": 180
+  },
+  {
+   "id": "d2",
+   "rota": "2",
+   "familia": "lance",
+   "time": "mirassol",
+   "t1": "CARIMBOU!",
+   "fundo": {
+    "video": "gravacao/brutos/d2raw.mp4",
+    "t": 3.8
+   },
+   "zoom": 1.6,
+   "fx": 520,
+   "fy": 600,
+   "saida": "gravacao/capas/d2-relampago-mirassol.png",
+   "num": "+44",
+   "num_tam": 180
+  },
+  {
+   "id": "d3",
+   "rota": "2",
+   "familia": "lance",
+   "time": "bahia",
+   "t1": "TRAVE",
+   "fundo": {
+    "video": "gravacao/brutos/d3raw.mp4",
+    "t": 25.2
+   },
+   "zoom": 1.5,
+   "fx": 640,
+   "fy": 600,
+   "saida": "gravacao/capas/d3-trave-e-gol-bahia.png",
+   "t2": "E GOL!",
+   "num": "+12",
+   "tam": 240,
+   "num_lado": "esq",
+   "num_tam": 170
+  },
+  {
+   "id": "d4",
+   "rota": "2",
+   "familia": "lance",
+   "time": "internacional",
+   "t1": "POR CIMA!",
+   "fundo": {
+    "video": "gravacao/brutos/d4raw.mp4",
+    "t": 16.8
+   },
+   "zoom": 1.5,
+   "fx": 480,
+   "fy": 520,
+   "saida": "gravacao/capas/d4-cavadinha-inter.png",
+   "num": "+36",
+   "num_tam": 180
+  },
+  {
+   "id": "d5",
+   "rota": "2",
+   "familia": "lance",
+   "time": "mirassol",
+   "t1": "PEGOU!",
+   "fundo": {
+    "video": "gravacao/brutos/d5raw.mp4",
+    "t": 7.7
+   },
+   "zoom": 1.6,
+   "fx": 600,
+   "fy": 640,
+   "saida": "gravacao/capas/d5-voce-no-gol-mirassol.png",
+   "num": "+7",
+   "num_lado": "esq",
+   "num_tam": 190
+  },
+  {
+   "id": "d6",
+   "rota": "2",
+   "familia": "lance",
+   "time": "bahia",
+   "t1": "DE NOVO!",
+   "fundo": {
+    "video": "gravacao/brutos/d6raw.mp4",
+    "t": 16.6
+   },
+   "zoom": 1.6,
+   "fx": 520,
+   "fy": 620,
+   "saida": "gravacao/capas/d6-virada-bahia.png",
+   "num": "+44",
+   "num_tam": 180
+  }
+ ]
+}

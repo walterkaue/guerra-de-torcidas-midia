@@ -8,7 +8,10 @@ Uma entrada do JSON = um cartão (uma imagem). Campos comuns:
           ou {"png": "gravacao/capas/fundos/s1-05-falta.png"}; os dois em 894x1590.
   zoom, fx, fy, fy_alvo  enquadramento (como no capa.py: foco fx, fy em px do quadro; fy_alvo é a altura do foco na área)
 Por tipo:
-  capa     etiqueta, t1 (branco), t2 (amarelo), selo (opcional), arrasta (true: "ARRASTA ›" no canto)
+  capa2    **o 1º cartão desde 09/12/2026: rota 2 (Torcida)**, o mesmo molde da capa dos vídeos (gravacao/capas/rota2.py e
+           claude/padrao-capas.md, na base do Chat): time (id do jogo ou null = verde do jogo), familia (lance, casa, serie,
+           pergunta, numero), t1 e t2 (até 3 palavras), num, serie, opcoes [2], fundo/zoom/fx/fy, arrasta
+  capa     (rota B, até 08/12) etiqueta, t1 (branco), t2 (amarelo), selo (opcional), arrasta (true: "ARRASTA ›" no canto)
   passo    n (número do passo ou texto curto), etiqueta, titulo (1 ou 2 linhas, "\\n" quebra), texto, selo
   pergunta etiqueta, pergunta, alternativas [4], rodape (ex.: "Resposta no último cartão ›")
   resposta etiqueta, pergunta (curta), letra, certa, nota, fonte
@@ -27,6 +30,11 @@ faixa amarela inclinada, quadro do jogo embaixo, marca do jogo, fontes Anton, Ba
 """
 import base64, html, json, os, subprocess, sys
 from playwright.sync_api import sync_playwright
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'capas'))
+import rota2
+
+CORES_TIMES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'capas', 'capas.json')))['cores']
 
 J = os.environ.get('JOGO', '/home/claude/jogo') + '/public'
 CACHE = '/tmp/cartoes-quadros'
@@ -215,7 +223,14 @@ def final(p, H):
     <div style="position:absolute;left:0;right:0;top:{(H - 350 if H == 1920 else H - 130) - 30}px;height:16px;background:#e9c75a;transform:skewY(-3.2deg)"></div>"""
 
 
-TIPOS = {'capa': capa, 'passo': passo, 'pergunta': pergunta, 'resposta': resposta, 'tdd': tdd, 'final': final}
+def capa2(p, H):
+    q = dict(p)
+    if isinstance(q.get('fundo'), dict) and 'png' in q['fundo']:
+        q['fundo'] = q['fundo']['png']
+    return f'<style>{rota2.CSS}</style>' + rota2.html_rota2(q, CORES_TIMES, H)
+
+
+TIPOS = {'capa2': capa2, 'capa': capa, 'passo': passo, 'pergunta': pergunta, 'resposta': resposta, 'tdd': tdd, 'final': final}
 
 AJUSTA = '''() => { for (const e of document.querySelectorAll('.anton')) { const max = e.parentElement.clientWidth;
   let s = parseFloat(getComputedStyle(e).fontSize); while (e.scrollWidth > max && s > 40) { s -= 2; e.style.fontSize = s + 'px'; } } }'''
@@ -232,6 +247,7 @@ def gerar(cartoes, saida='c'):
             pg.set_content(f"<html><head><style>{FONTES} html,body{{height:{Hh}px}}</style></head><body>{TIPOS[p['tipo']](p, Hh)}</body></html>")
             pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(250)
             pg.evaluate(AJUSTA)
+            pg.evaluate(rota2.AJUSTA)
             # JPG: o Instagram só publica imagem em JPEG pela API (o Buffer repassa o arquivo)
             caminho = f"{saida}/{p['id']}.jpg"
             pg.screenshot(path=caminho, type='jpeg', quality=92)

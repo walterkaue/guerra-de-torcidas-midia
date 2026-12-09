@@ -1,12 +1,22 @@
-"""Capas 1080x1920 das redes (3 rotas). Uso: python3 capa.py pedidos.json
-Cada pedido: {rota, fundo, zoom, fx, fy, k (chamada pequena), t1, t2, selo, pilar, saida}
-fundo = quadro do bruto (894x1590); zoom e foco (fx, fy em px do bruto) definem o enquadramento.
-Zona segura: tudo que importa entre y 300 e 1640 (recorte 3:4 da grade do Instagram e do TikTok) e x 80 a 1000.
+"""Capas 1080x1920 das redes. Uso, da raiz do repositório de mídia: python3 gravacao/capas/capa.py gravacao/capas/capas.json [id ...]
+(com o clone do jogo em /home/claude/jogo ou JOGO=..., para as fontes e a marca).
+
+**Padrão desde 09/12/2026: rota "2" (Torcida)**, escolhida pelo Kauê em 05/12 (claude/padrao-capas.md, na base do Chat;
+molde e campos no cabeçalho do rota2.py). O capas.json tem {"cores": {id do time: [c1, c2]}, "pedidos": [...]}: as 2 cores
+dos 24 times (as mesmas de src/dados/times.ts do jogo); post sem time usa o verde do jogo. Um pedido da rota 2:
+  {"id": "c6", "rota": "2", "familia": "lance", "time": "vitoria", "t1": "CAVADINHA!", "fundo": {"video": "gravacao/brutos/c6raw.mp4", "t": 9.4},
+   "zoom": 1.8, "fx": 540, "fy": 760, "num": "+36", "saida": "gravacao/capas/c6-cavadinha-leao.png"}
+Os ids na linha de comando filtram os pedidos (pelo id ou pelo nome do arquivo de saída).
+As rotas "a", "b" (a de 30/11 a 08/12) e "c" ficam para remontar capas antigas.
+Zona segura: tudo que importa entre y 240 e 1680 (recorte 3:4 da grade do Instagram e do TikTok) e x 80 a 1000.
 """
-import json, sys, base64
+import json, os, sys, base64
 from playwright.sync_api import sync_playwright
 
-J = '/home/claude/jogo/public'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import rota2
+
+J = os.environ.get('JOGO', '/home/claude/jogo') + '/public'
 def _f(n): return 'data:font/woff2;base64,' + base64.b64encode(open(f'{J}/fontes/{n}.woff2', 'rb').read()).decode()
 FONTES = f"""
 @font-face {{ font-family: Anton; src: url({_f('anton')}); }}
@@ -82,17 +92,35 @@ def rota_c(p):
 
 ROTAS = {'a': rota_a, 'b': rota_b, 'c': rota_c}
 
-if __name__ == '__main__':
-    pedidos = json.load(open(sys.argv[1]))
+
+def carregar(caminho):
+    d = json.load(open(caminho))
+    return (d, []) if isinstance(d, list) else (d['pedidos'], d.get('cores', {}))
+
+
+def gerar(pedidos, cores):
     with sync_playwright() as pw:
         b = pw.chromium.launch(executable_path='/usr/bin/google-chrome')
         pg = b.new_page(viewport={'width': 1080, 'height': 1920})
         for p in pedidos:
-            pg.set_content(f"<html><head><style>{FONTES}</style></head><body>{ROTAS[p['rota']](p)}</body></html>")
-            pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(300)
-            pg.evaluate('''() => { for (const e of document.querySelectorAll('div')) { if (getComputedStyle(e).whiteSpace !== 'nowrap') continue;
-                const max = e.parentElement.clientWidth; let s = parseFloat(getComputedStyle(e).fontSize);
-                while (e.scrollWidth > max && s > 40) { s -= 2; e.style.fontSize = s + 'px'; } } }''')
+            if p['rota'] == '2':
+                pg.set_content(f"<html><head><style>{FONTES}{rota2.CSS}</style></head><body>{rota2.html_rota2(p, cores)}</body></html>")
+                pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(300)
+                pg.evaluate(rota2.AJUSTA)
+            else:
+                pg.set_content(f"<html><head><style>{FONTES}</style></head><body>{ROTAS[p['rota']](p)}</body></html>")
+                pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(300)
+                pg.evaluate('''() => { for (const e of document.querySelectorAll('div')) { if (getComputedStyle(e).whiteSpace !== 'nowrap') continue;
+                    const max = e.parentElement.clientWidth; let s = parseFloat(getComputedStyle(e).fontSize);
+                    while (e.scrollWidth > max && s > 40) { s -= 2; e.style.fontSize = s + 'px'; } } }''')
             pg.screenshot(path=p['saida'])
             print(p['saida'])
         b.close()
+
+
+if __name__ == '__main__':
+    pedidos, cores = carregar(sys.argv[1])
+    ids = set(sys.argv[2:])
+    if ids:
+        pedidos = [p for p in pedidos if p.get('id') in ids or os.path.basename(p['saida']).rsplit('.', 1)[0] in ids]
+    gerar(pedidos, cores)

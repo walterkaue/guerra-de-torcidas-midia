@@ -1022,17 +1022,17 @@
  },
  {
   "id": "ct12-1",
-  "tipo": "capa",
-  "etiqueta": "COMO JOGAR",
-  "t1": "DO LINK",
-  "t2": "AO GOL",
+  "tipo": "capa2",
+  "familia": "lance",
+  "time": null,
+  "t1": "COMO JOGAR",
   "fundo": {
    "video": "gravacao/brutos/sv11raw.mp4",
-   "t": 9.0
+   "t": 7.5
   },
   "zoom": 1.0,
-  "fy": 800,
-  "fy_alvo": 0.45,
+  "fx": 447,
+  "fy": 880,
   "arrasta": true
  },
  {

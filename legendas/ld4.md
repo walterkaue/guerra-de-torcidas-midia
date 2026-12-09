@@ -8,13 +8,13 @@ Vídeo: `v/ld4-virada-do-seculo-c.mp4` (sem voz: som do jogo, fundo de torcida e
 4 a 3 no Palmeiras, na final. A Virada do Século.
 Esse lance tá no meu jogo de futebol. Bate no mesmo lugar e carimba: vale +8 pro placar do Vascão.
 Você viu ao vivo? Conta aqui 👇
-Grátis, sem aposta, abre no navegador. Link no perfil.
+Grátis, abre no navegador. Link no perfil.
 #vasco #futebol #jogodefutebol #futebolraiz
 
 ## TikTok (semana seguinte, como o LD1)
 
 20/12/2000, Palestra Itália, aos 48: perdendo por 3 a 0 e com um a menos, 4 a 3 no Palmeiras. A Virada do Século. Você viu ao vivo?
-Empurra no mesmo lugar no meu jogo de futebol e carimba: +8 pro Vascão. Grátis, sem aposta: torcida.kauewalter.com.br
+Empurra no mesmo lugar no meu jogo de futebol e carimba: +8 pro Vascão. Link no perfil.
 #vasco #futebol #jogodefutebol #futebolraiz
 Palavras-chave (TikTok): jogo de futebol; jogo de futebol grátis
 
@@ -24,7 +24,7 @@ Título (42): Lembra desse? A Virada do Século pro Vasco
 
 Descrição:
 
-20 de dezembro de 2000, a final no Palestra Itália: depois de sair perdendo por 3 a 0 e com um a menos, aos 48 do 2º tempo um chute prensado sobra na área e vira o 4 a 3 no Palmeiras. No Guerra de Torcidas, jogo de futebol grátis no navegador, esse lance está no jogo: bata no mesmo lugar e carimbe (+8 pro placar do Vasco). Sem aposta. Você viu ao vivo?
+20 de dezembro de 2000, a final no Palestra Itália: depois de sair perdendo por 3 a 0 e com um a menos, aos 48 do 2º tempo um chute prensado sobra na área e vira o 4 a 3 no Palmeiras. No Guerra de Torcidas, jogo de futebol grátis no navegador, esse lance está no jogo: bata no mesmo lugar e carimbe (+8 pro placar do Vasco). Você viu ao vivo?
 Jogar: torcida.kauewalter.com.br
 #jogodefutebol #vasco #futebolraiz
 

@@ -8,7 +8,7 @@ Vídeo: `v/ld3-gol-iluminado-c.mp4` (sem voz: som do jogo, fundo de torcida e a 
 1 a 0 no Cruzeiro e o primeiro título nacional do Colorado.
 Esse lance tá no meu jogo de futebol. Bate no mesmo lugar e carimba: vale +8 pro placar do Colorado.
 Quem te contou essa história? Conta aqui 👇
-Grátis, sem aposta, abre no navegador. Link no perfil.
+Grátis, abre no navegador. Link no perfil.
 #internacional #futebol #jogodefutebol #futebolraiz
 
 ## TikTok · repost do Reel do Instagram (08/12; decisão 6 de 07/12: só pelo Buffer, no dia seguinte ao Instagram; sem "aposta", sem endereço)
@@ -24,7 +24,7 @@ Título (47): Lembra desse? O Gol Iluminado pro Internacional
 
 Descrição:
 
-14 de dezembro de 1975, a final no Beira-Rio: aos 11 do 2º tempo, a falta pela direita e a cabeçada no único pedaço de sol do campo, 1 a 0 no Cruzeiro e o primeiro título nacional do Internacional. No Guerra de Torcidas, jogo de futebol grátis no navegador, esse lance está no jogo: bata no mesmo lugar e carimbe (+8 pro placar do Internacional). Sem aposta. Quem te contou essa história?
+14 de dezembro de 1975, a final no Beira-Rio: aos 11 do 2º tempo, a falta pela direita e a cabeçada no único pedaço de sol do campo, 1 a 0 no Cruzeiro e o primeiro título nacional do Internacional. No Guerra de Torcidas, jogo de futebol grátis no navegador, esse lance está no jogo: bata no mesmo lugar e carimbe (+8 pro placar do Internacional). Quem te contou essa história?
 Jogar: torcida.kauewalter.com.br
 #jogodefutebol #internacional #futebolraiz
 

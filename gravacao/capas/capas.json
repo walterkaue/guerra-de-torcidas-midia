@@ -994,6 +994,341 @@
    "saida": "gravacao/capas/d6-virada-bahia.png",
    "num": "+44",
    "num_tam": 180
+  },
+  {
+   "id": "pub-a0",
+   "rota": "2",
+   "familia": "lance",
+   "time": null,
+   "t1": "CADA GOL",
+   "fundo": {
+    "video": "gravacao/brutos/b7raw.mp4",
+    "t": 2.9
+   },
+   "zoom": 1.5,
+   "fx": 400,
+   "fy": 560,
+   "saida": "gravacao/capas/publicados/a0.png",
+   "t2": "PRA TORCIDA",
+   "tam": 230
+  },
+  {
+   "id": "pub-a1",
+   "rota": "2",
+   "familia": "numero",
+   "time": null,
+   "k": "ADIVINHA O TIME EM",
+   "n": "6",
+   "t1": "CHUTES",
+   "fundo": {
+    "video": "gravacao/brutos/v6raw.mp4",
+    "t": 4.0
+   },
+   "zoom": 1.3,
+   "fx": 447,
+   "fy": 600,
+   "saida": "gravacao/capas/publicados/a1.png"
+  },
+  {
+   "id": "pub-a2",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "QUANTOS",
+   "t2": "METROS?",
+   "opcoes": [
+    "9",
+    "11"
+   ],
+   "saida": "gravacao/capas/publicados/a2.png"
+  },
+  {
+   "id": "pub-a3",
+   "rota": "2",
+   "familia": "lance",
+   "time": "sao-paulo",
+   "t1": "CAVADINHA!",
+   "fundo": {
+    "video": "gravacao/brutos/v1raw.mp4",
+    "t": 3.6
+   },
+   "zoom": 1.5,
+   "fx": 447,
+   "fy": 560,
+   "saida": "gravacao/capas/publicados/a3.png",
+   "num": "+13",
+   "num_tam": 180
+  },
+  {
+   "id": "pub-a5",
+   "rota": "2",
+   "familia": "lance",
+   "time": "coritiba",
+   "t1": "PASSOU",
+   "fundo": {
+    "video": "gravacao/brutos/v5raw.mp4",
+    "t": 7.8
+   },
+   "zoom": 1.3,
+   "fx": 447,
+   "fy": 360,
+   "saida": "gravacao/capas/publicados/a5.png",
+   "t2": "A BARREIRA",
+   "num": "+42",
+   "tam": 240,
+   "num_tam": 170
+  },
+  {
+   "id": "pub-a6",
+   "rota": "2",
+   "familia": "lance",
+   "time": "flamengo",
+   "t1": "ÚLTIMO",
+   "fundo": {
+    "video": "gravacao/brutos/v4raw.mp4",
+    "t": 30.4
+   },
+   "zoom": 1.6,
+   "fx": 447,
+   "fy": 560,
+   "saida": "gravacao/capas/publicados/a6.png",
+   "t2": "PÊNALTI",
+   "num": "4 x 3",
+   "tam": 240,
+   "num_tam": 150,
+   "num_lado": "esq"
+  },
+  {
+   "id": "pub-a7",
+   "rota": "2",
+   "familia": "lance",
+   "time": "internacional",
+   "t1": "COMO JOGAR",
+   "fundo": {
+    "video": "gravacao/brutos/v7raw.mp4",
+    "t": 8.1
+   },
+   "zoom": 1.5,
+   "fx": 447,
+   "fy": 570,
+   "saida": "gravacao/capas/publicados/a7.png"
+  },
+  {
+   "id": "pub-b6",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": "fluminense",
+   "t1": "QUAL PALAVRA",
+   "t2": "NO NOME?",
+   "opcoes": [
+    "REGATAS",
+    "FOOTBALL"
+   ],
+   "saida": "gravacao/capas/publicados/b6.png"
+  },
+  {
+   "id": "pub-b7",
+   "rota": "2",
+   "familia": "lance",
+   "time": "athletico-pr",
+   "t1": "NO ÂNGULO!",
+   "fundo": {
+    "video": "gravacao/brutos/b7raw.mp4",
+    "t": 2.9
+   },
+   "zoom": 1.5,
+   "fx": 400,
+   "fy": 560,
+   "saida": "gravacao/capas/publicados/b7.png",
+   "num": "+12",
+   "num_tam": 180
+  },
+  {
+   "id": "pub-b8",
+   "rota": "2",
+   "familia": "lance",
+   "time": "remo",
+   "t1": "BONECO",
+   "fundo": {
+    "video": "gravacao/brutos/b8vraw.mp4",
+    "t": 9.5
+   },
+   "zoom": 1.35,
+   "fx": 400,
+   "fy": 425,
+   "saida": "gravacao/capas/publicados/b8.png",
+   "t2": "DO REMO",
+   "tam": 240
+  },
+  {
+   "id": "pub-b9",
+   "rota": "2",
+   "familia": "numero",
+   "time": null,
+   "k": "QUAL ERA O",
+   "n": "?",
+   "t1": "TIME DE ONTEM?",
+   "fundo": {
+    "video": "gravacao/brutos/b9raw.mp4",
+    "t": 2.0
+   },
+   "zoom": 1.3,
+   "fx": 447,
+   "fy": 600,
+   "saida": "gravacao/capas/publicados/b9.png"
+  },
+  {
+   "id": "pub-b10",
+   "rota": "2",
+   "familia": "lance",
+   "time": "cruzeiro",
+   "t1": "PEGOU!",
+   "fundo": {
+    "video": "gravacao/brutos/b10raw.mp4",
+    "t": 7.8
+   },
+   "zoom": 1.7,
+   "fx": 447,
+   "fy": 520,
+   "saida": "gravacao/capas/publicados/b10.png",
+   "num": "+7",
+   "num_tam": 190,
+   "num_lado": "esq"
+  },
+  {
+   "id": "pub-b11",
+   "rota": "2",
+   "familia": "numero",
+   "time": "mirassol",
+   "k": "FIZ",
+   "n": "36",
+   "t1": "QUEM PASSA?",
+   "fundo": {
+    "video": "gravacao/brutos/b11raw.mp4",
+    "t": 15.3
+   },
+   "zoom": 1.3,
+   "fx": 447,
+   "fy": 600,
+   "saida": "gravacao/capas/publicados/b11.png"
+  },
+  {
+   "id": "pub-b12",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": "vitoria",
+   "t1": "APELIDO",
+   "t2": "DO VITÓRIA?",
+   "opcoes": [
+    "LEÃO DA ILHA",
+    "LEÃO DA BARRA"
+   ],
+   "saida": "gravacao/capas/publicados/b12.png",
+   "tam": 200
+  },
+  {
+   "id": "pub-c3",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": "coritiba",
+   "t1": "QUANTAS",
+   "t2": "SEGUIDAS?",
+   "opcoes": [
+    "24",
+    "18"
+   ],
+   "saida": "gravacao/capas/publicados/c3.png"
+  },
+  {
+   "id": "pub-c1",
+   "rota": "2",
+   "familia": "lance",
+   "time": "palmeiras",
+   "t1": "VIROU",
+   "fundo": {
+    "video": "gravacao/brutos/c1raw.mp4",
+    "t": 12.7
+   },
+   "zoom": 1.4,
+   "fx": 447,
+   "fy": 330,
+   "saida": "gravacao/capas/publicados/c1.png",
+   "t2": "REPLAY",
+   "num": "+50",
+   "tam": 240,
+   "num_tam": 170
+  },
+  {
+   "id": "pub-c2",
+   "rota": "2",
+   "familia": "lance",
+   "time": "fluminense",
+   "t1": "NA GAVETA!",
+   "fundo": {
+    "video": "gravacao/brutos/c2raw.mp4",
+    "t": 16.4
+   },
+   "zoom": 1.6,
+   "fx": 520,
+   "fy": 450,
+   "saida": "gravacao/capas/publicados/c2.png",
+   "num": "+36",
+   "num_lado": "esq",
+   "num_tam": 180
+  },
+  {
+   "id": "pub-ld1",
+   "rota": "2",
+   "familia": "serie",
+   "time": "sao-paulo",
+   "t1": "GOL 100",
+   "fundo": {
+    "video": "gravacao/brutos/ld1raw.mp4",
+    "t": 7.7
+   },
+   "zoom": 1.6,
+   "fx": 320,
+   "fy": 430,
+   "saida": "gravacao/capas/publicados/ld1.png",
+   "num": "2011",
+   "serie": "LEMBRA DESSE?",
+   "num_tam": 170
+  },
+  {
+   "id": "pub-sv1",
+   "rota": "2",
+   "familia": "lance",
+   "time": "corinthians",
+   "t1": "NO ÂNGULO!",
+   "fundo": {
+    "video": "gravacao/brutos/sv1raw.mp4",
+    "t": 7.8
+   },
+   "zoom": 1.4,
+   "fx": 447,
+   "fy": 400,
+   "saida": "gravacao/capas/publicados/sv1.png",
+   "num": "+42",
+   "num_tam": 180
+  },
+  {
+   "id": "pub-sv5",
+   "rota": "2",
+   "familia": "casa",
+   "time": "athletico-pr",
+   "t1": "CASA DO",
+   "fundo": {
+    "video": "gravacao/brutos/sv5raw.mp4",
+    "t": 10.5
+   },
+   "zoom": 1.2,
+   "fx": 520,
+   "fy": 485,
+   "saida": "gravacao/capas/publicados/sv5.png",
+   "t2": "FURACÃO",
+   "num": "33 TAÇAS",
+   "tam": 240,
+   "num_tam": 130
   }
  ]
 }

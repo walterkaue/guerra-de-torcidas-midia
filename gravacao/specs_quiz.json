@@ -129,5 +129,81 @@
    "Quiz da Seleção! Em que cidade a Seleção conquistou o penta?",
    "Yokohama, no Japão! Dois a zero na final. Acertou de primeira?"
   ]
+ },
+ "qs6": {
+  "pergunta": "Em que país a Seleção ganhou o primeiro título mundial?",
+  "alts": [
+   "Chile",
+   "Suécia",
+   "Inglaterra",
+   "Suíça"
+  ],
+  "certa": 1,
+  "resposta": "Suécia! 5 a 2 na dona da casa.",
+  "narr": [
+   "/root/grav/nar/r_q6a.wav",
+   "/root/grav/nar/r_q6b.wav"
+  ],
+  "fala": [
+   "Quiz da Seleção! Em que país a Seleção ganhou o primeiro título mundial?",
+   "Suécia! Cinco a dois na dona da casa. E aí, acertou?"
+  ]
+ },
+ "qs7": {
+  "pergunta": "Contra quem foi a final do penta?",
+  "alts": [
+   "Turquia",
+   "Itália",
+   "Alemanha",
+   "França"
+  ],
+  "certa": 2,
+  "resposta": "Alemanha! 2 a 0 e o penta.",
+  "narr": [
+   "/root/grav/nar/r_q7a.wav",
+   "/root/grav/nar/r_q7b.wav"
+  ],
+  "fala": [
+   "Quiz da Seleção! Contra quem foi a final do penta?",
+   "Alemanha! Dois a zero, e o penta veio pra casa. Você lembra onde tava?"
+  ]
+ },
+ "qs8": {
+  "pergunta": "Em que ano a Seleção fez o primeiro jogo da história?",
+  "alts": [
+   "1914",
+   "1904",
+   "1922",
+   "1930"
+  ],
+  "certa": 0,
+  "resposta": "1914! 2 a 0 num time inglês.",
+  "narr": [
+   "/root/grav/nar/r_q8a.wav",
+   "/root/grav/nar/r_q8b.wav"
+  ],
+  "fala": [
+   "Quiz da Seleção! Em que ano a Seleção fez o primeiro jogo da história?",
+   "Mil novecentos e quatorze! Dois a zero num time inglês. Acertou de primeira?"
+  ]
+ },
+ "qs9": {
+  "pergunta": "Em que país a Seleção conquistou o tri?",
+  "alts": [
+   "Argentina",
+   "Alemanha",
+   "Chile",
+   "México"
+  ],
+  "certa": 3,
+  "resposta": "México! 4 a 1 na final.",
+  "narr": [
+   "/root/grav/nar/r_q9a.wav",
+   "/root/grav/nar/r_q9b.wav"
+  ],
+  "fala": [
+   "Quiz da Seleção! Em que país a Seleção conquistou o tri?",
+   "México! Quatro a um na final, com mais de cem mil no estádio. Quantas você acertou na semana?"
+  ]
  }
 }

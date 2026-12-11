@@ -1329,6 +1329,58 @@
    "num": "33 TAÇAS",
    "tam": 240,
    "num_tam": 130
+  },
+  {
+   "id": "qs6",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "PRIMEIRO TÍTULO",
+   "t2": "ONDE?",
+   "opcoes": [
+    "SUÉCIA",
+    "CHILE"
+   ],
+   "saida": "gravacao/capas/qs6-primeiro-titulo-suecia.png"
+  },
+  {
+   "id": "qs7",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "FINAL",
+   "t2": "DO PENTA?",
+   "opcoes": [
+    "ITÁLIA",
+    "ALEMANHA"
+   ],
+   "saida": "gravacao/capas/qs7-final-do-penta.png"
+  },
+  {
+   "id": "qs8",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "PRIMEIRO JOGO",
+   "t2": "QUE ANO?",
+   "opcoes": [
+    "1914",
+    "1922"
+   ],
+   "saida": "gravacao/capas/qs8-primeiro-jogo-1914.png"
+  },
+  {
+   "id": "qs9",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "ONDE VEIO",
+   "t2": "O TRI?",
+   "opcoes": [
+    "ARGENTINA",
+    "MÉXICO"
+   ],
+   "saida": "gravacao/capas/qs9-tri-mexico.png"
   }
  ]
 }

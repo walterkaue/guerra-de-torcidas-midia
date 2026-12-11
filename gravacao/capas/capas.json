@@ -1402,6 +1402,48 @@
    "tam": 240,
    "num_lado": "esq",
    "num_tam": 170
+  },
+  {
+   "id": "ld6",
+   "rota": "2",
+   "familia": "serie",
+   "time": "atletico-mg",
+   "t1": "A CABEÇADA",
+   "t2": "DOS PÊNALTIS",
+   "fundo": {
+    "video": "gravacao/brutos/ld6raw.mp4",
+    "t": 3.8
+   },
+   "zoom": 1.6,
+   "fx": 330,
+   "fy": 600,
+   "saida": "gravacao/capas/ld6-a-cabecada.png",
+   "num": "2013",
+   "serie": "LEMBRA DESSE?",
+   "tam": 220,
+   "num_lado": "dir",
+   "num_tam": 170
+  },
+  {
+   "id": "ld7",
+   "rota": "2",
+   "familia": "serie",
+   "time": "botafogo",
+   "t1": "O GOL DA",
+   "t2": "LIBERTAÇÃO",
+   "fundo": {
+    "video": "gravacao/brutos/ld7raw.mp4",
+    "t": 3.8
+   },
+   "zoom": 1.6,
+   "fx": 800,
+   "fy": 680,
+   "saida": "gravacao/capas/ld7-gol-da-libertacao.png",
+   "num": "1989",
+   "serie": "LEMBRA DESSE?",
+   "tam": 220,
+   "num_lado": "esq",
+   "num_tam": 170
   }
  ]
 }

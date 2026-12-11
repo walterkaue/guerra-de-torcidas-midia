@@ -1,6 +1,6 @@
 # LD5 · Corinthians · Lembra desse? O gol que acabou com o jejum (`corinthians-1977-fim-do-jejum`)
 
-Vídeo: `v/ld5-fim-do-jejum-c.mp4` (sem voz: som do jogo e a legenda da fala na tela; **sem fundo de torcida até a T3**, remontar com `"cama": "real"` quando o arquivo chegar, só muda o fundo; sem a linha "Voz: ElevenLabs"; selo de IA ligado). Placa de época nos 2 primeiros segundos; a ficha (com os nomes) não aparece. Só fatos da ficha do catálogo, sem nome de pessoa nem de competição. Gravado em 10/12 (rodada do gestor) com o `lances_auto.py` (semente 9, desfechos carimbo e defesa); specs em `gravacao/specs_sv.json` → `ld5`; bruto `gravacao/brutos/ld5raw.mp4`, log `gravacao/sons/ld5raw.mp4.json`.
+Vídeo: `v/ld5-fim-do-jejum-c.mp4` (sem voz: som do jogo e a legenda da fala na tela; fundo de torcida T3 (remontado em 10/12, 23h20); sem a linha "Voz: ElevenLabs"; selo de IA ligado). Placa de época nos 2 primeiros segundos; a ficha (com os nomes) não aparece. Só fatos da ficha do catálogo, sem nome de pessoa nem de competição. Gravado em 10/12 (rodada do gestor) com o `lances_auto.py` (semente 9, desfechos carimbo e defesa); specs em `gravacao/specs_sv.json` → `ld5`; bruto `gravacao/brutos/ld5raw.mp4`, log `gravacao/sons/ld5raw.mp4.json`.
 
 ## Instagram (Reel)
 

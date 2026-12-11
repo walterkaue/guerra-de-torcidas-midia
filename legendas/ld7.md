@@ -1,6 +1,6 @@
 # LD7 · Botafogo · Lembra desse? O gol da libertação (`botafogo-1989-gol-da-libertacao`)
 
-Vídeo: `v/ld7-gol-da-libertacao-c.mp4` (sem voz: som do jogo e a legenda da fala na tela; **sem fundo de torcida até a T3**, remontar com `"cama": "real"` quando o arquivo chegar; sem a linha "Voz: ElevenLabs"; selo de IA ligado). Placa de época nos 2 primeiros segundos; a ficha (com os nomes) não aparece. Só fatos da ficha, sem nome de pessoa nem de competição. Gravado em 10/12 (rodada do gestor) com o `lances_auto.py` (semente 9, carimbo e defesa); `specs_sv.json` → `ld7`; bruto `gravacao/brutos/ld7raw.mp4`, log `gravacao/sons/ld7raw.mp4.json`.
+Vídeo: `v/ld7-gol-da-libertacao-c.mp4` (sem voz: som do jogo e a legenda da fala na tela; fundo de torcida T3 (remontado em 10/12, 23h20); sem a linha "Voz: ElevenLabs"; selo de IA ligado). Placa de época nos 2 primeiros segundos; a ficha (com os nomes) não aparece. Só fatos da ficha, sem nome de pessoa nem de competição. Gravado em 10/12 (rodada do gestor) com o `lances_auto.py` (semente 9, carimbo e defesa); `specs_sv.json` → `ld7`; bruto `gravacao/brutos/ld7raw.mp4`, log `gravacao/sons/ld7raw.mp4.json`.
 
 ## Instagram (Reel)
 

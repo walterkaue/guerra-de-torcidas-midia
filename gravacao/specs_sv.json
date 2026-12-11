@@ -993,7 +993,7 @@
  },
  "ld5": {
   "titulo": "O FIM DO JEJUM",
-  "cama": false,
+  "cama": "real",
   "placa": {
    "l1": "13/10/1977",
    "l2": "MORUMBI · 36' DO 2º TEMPO",
@@ -1051,7 +1051,7 @@
  },
  "ld6": {
   "titulo": "A CABEÇADA",
-  "cama": false,
+  "cama": "real",
   "placa": {
    "l1": "24/07/2013",
    "l2": "MINEIRÃO · FIM DO 2º TEMPO",
@@ -1109,7 +1109,7 @@
  },
  "ld7": {
   "titulo": "O GOL DA LIBERTAÇÃO",
-  "cama": false,
+  "cama": "real",
   "placa": {
    "l1": "21/06/1989",
    "l2": "MARACANÃ · 12' DO 2º TEMPO",

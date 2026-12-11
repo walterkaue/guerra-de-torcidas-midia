@@ -1381,6 +1381,27 @@
     "MÉXICO"
    ],
    "saida": "gravacao/capas/qs9-tri-mexico.png"
+  },
+  {
+   "id": "ld5",
+   "rota": "2",
+   "familia": "serie",
+   "time": "corinthians",
+   "t1": "FIM DO",
+   "t2": "JEJUM",
+   "fundo": {
+    "video": "gravacao/brutos/ld5raw.mp4",
+    "t": 3.8
+   },
+   "zoom": 1.6,
+   "fx": 780,
+   "fy": 680,
+   "saida": "gravacao/capas/ld5-fim-do-jejum.png",
+   "num": "1977",
+   "serie": "LEMBRA DESSE?",
+   "tam": 240,
+   "num_lado": "esq",
+   "num_tam": 170
   }
  ]
 }

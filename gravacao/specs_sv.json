@@ -990,5 +990,63 @@
     "legenda": "Pronto: já tá jogando pelo Massa Bruta!"
    }
   ]
+ },
+ "ld5": {
+  "titulo": "O FIM DO JEJUM",
+  "cama": false,
+  "placa": {
+   "l1": "13/10/1977",
+   "l2": "MORUMBI · 36' DO 2º TEMPO",
+   "a": 0,
+   "b": 2.0
+  },
+  "cortes": [
+   {
+    "raw": "ld5",
+    "ini": 2.1,
+    "fim": 4.2,
+    "segura": 3.0
+   },
+   {
+    "raw": "ld5",
+    "ini": 4.2,
+    "fim": 4.5,
+    "segura": 0.2
+   },
+   {
+    "raw": "ld5",
+    "ini": 9.4,
+    "fim": 11.45,
+    "segura": 2.0
+   },
+   {
+    "raw": "ld5",
+    "ini": 11.45,
+    "fim": 11.9,
+    "segura": 0.3
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.05,
+    "legenda": "Carimbou! No rebote, embaixo no canto, como aos 36: +44."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 11.3,
+    "legenda": "Na 2ª tentativa, o goleiro já sabia."
+   },
+   {
+    "id": "c",
+    "corte": 3,
+    "em": 11.75,
+    "legenda": "Esse lance tá no jogo. Carimba você!"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  }
 }

@@ -1,6 +1,6 @@
 # qs9 · Quiz da Seleção · narrado (10/12)
 
-Vídeo: `v/qs9-tri-mexico-c.mp4` (narrado: voz "Narrador Guerra de Torcidas" no ElevenLabs, cartão de 1 s, capa na rota 2; fundo de torcida T3 (remontado em 10/12, 23h20); sem capa: `v/qs9-tri-mexico-n.mp4`). Pergunta de `claude/quiz-selecao.md` (base do Chat), com 2 fontes: CBF, "Brasil nas Copas: 1970" (30/05/2026); Trivela (4 a 1 no Estádio Azteca, 21/06/1970). Sem nome de pessoa nem de competição. Gerador: `gravacao/quiz_selecao.py` com `gravacao/specs_quiz.json` (chave `qs9`). Instagram sex 18/12, 13h30 (decisão D2 do Chat, `claude/decisoes-estrategista-2026-12-10.md`). TikTok: repost sáb 19/12, 18h. YouTube: não.
+Vídeo: `v/qs9-tri-mexico-c.mp4` (narrado: voz "Narrador Guerra de Torcidas" no ElevenLabs, cartão de 1 s, capa na rota 2; fundo de torcida T3 (remontado em 10/12, 23h20); sem capa: `v/qs9-tri-mexico-n.mp4`). Pergunta de `claude/quiz-selecao.md` (base do Chat), com 2 fontes: CBF, "Brasil nas Copas: 1970" (30/05/2026); Trivela (4 a 1 no Estádio Azteca, 21/06/1970). Sem nome de pessoa nem de competição. Gerador: `gravacao/quiz_selecao.py` com `gravacao/specs_quiz.json` (chave `qs9`). Instagram sex 18/12, 13h30 (decisão D2 do Chat, `claude/decisoes-estrategista-2026-12-10.md`). TikTok: repost sáb 19/12, 18h. YouTube: não. **13/12:** a linha do link da legenda do Instagram virou a ponte para a Prova de Boleiro (folha da revisão de 13/12, item 3, ok do Kauê às 13h43).
 
 Falas: "Quiz da Seleção! Em que país a Seleção conquistou o tri?" / "México! Quatro a um na final, com mais de cem mil no estádio. Quantas você acertou na semana?"
 
@@ -9,7 +9,7 @@ Falas: "Quiz da Seleção! Em que país a Seleção conquistou o tri?" / "Méxic
 Quiz de futebol da Seleção: em que país veio o tri?
 Quantas da semana você acertou? 👇
 Manda pro grupo e vê quem acerta mais.
-Link no perfil.
+Tem mais pergunta assim na Prova de Boleiro, o quiz do jogo: grátis e sem baixar. Link no perfil.
 #quizdefutebol #selecaobrasileira #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)
 

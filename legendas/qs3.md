@@ -1,6 +1,6 @@
 # qs3 · Quiz da Seleção · narrado (08/12)
 
-Vídeo: `v/qs3-amarelinha-c.mp4` (narrado: voz "Narrador Guerra de Torcidas" no ElevenLabs, fundo T3, cartão de 1 s, capa **provisória (capas novas)**; sem capa: `v/qs3-amarelinha-n.mp4`). Pergunta `q2` de `claude/quiz-selecao.md` (base do Chat), com 2 fontes; sem nome de pessoa nem de competição. Gerador: `gravacao/quiz_selecao.py` com `gravacao/specs_quiz.json`. Instagram seg 14/12, 13h30 (sexta não tem vaga: o ct12 fica como controle), a confirmar em 13/12. TikTok: repost no dia seguinte ao Instagram. YouTube: não (a decisão 4 de 07/12 não pede quiz no YouTube).
+Vídeo: `v/qs3-amarelinha-c.mp4` (narrado: voz "Narrador Guerra de Torcidas" no ElevenLabs, fundo T3, cartão de 1 s, capa **provisória (capas novas)**; sem capa: `v/qs3-amarelinha-n.mp4`). Pergunta `q2` de `claude/quiz-selecao.md` (base do Chat), com 2 fontes; sem nome de pessoa nem de competição. Gerador: `gravacao/quiz_selecao.py` com `gravacao/specs_quiz.json`. Instagram seg 14/12, 13h30 (sexta não tem vaga: o ct12 fica como controle), a confirmar em 13/12. TikTok: repost no dia seguinte ao Instagram. YouTube: não (a decisão 4 de 07/12 não pede quiz no YouTube). **13/12:** a linha do link da legenda do Instagram virou a ponte para a Prova de Boleiro (folha da revisão de 13/12, item 3, ok do Kauê às 13h43).
 
 Falas: "Quiz da Seleção! Em que ano a amarelinha estreou?" / "Mil novecentos e cinquenta e quatro! E nunca mais deixou de ser a camisa um."
 
@@ -8,7 +8,7 @@ Falas: "Quiz da Seleção! Em que ano a amarelinha estreou?" / "Mil novecentos e
 
 Quiz de futebol da Seleção: em que ano a amarelinha estreou? Vale pra toda torcida.
 Qual foi a sua 1ª camisa da Seleção? 👇
-Link no perfil.
+Tem mais pergunta assim na Prova de Boleiro, o quiz do jogo: grátis e sem baixar. Link no perfil.
 #quizdefutebol #selecaobrasileira #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)
 

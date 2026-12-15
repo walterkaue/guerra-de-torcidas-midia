@@ -1444,6 +1444,95 @@
    "tam": 220,
    "num_lado": "esq",
    "num_tam": 170
+  },
+  {
+   "id": "ld8",
+   "rota": "2",
+   "familia": "serie",
+   "time": "internacional",
+   "t1": "VALEU",
+   "t2": "O MUNDO",
+   "fundo": {
+    "video": "gravacao/brutos/ld8raw.mp4",
+    "t": 3.85
+   },
+   "zoom": 1.6,
+   "fx": 300,
+   "fy": 700,
+   "saida": "gravacao/capas/ld8-valeu-o-mundo.png",
+   "num": "20 ANOS",
+   "serie": "LEMBRA DESSE?",
+   "tam": 220,
+   "num_lado": "dir",
+   "num_tam": 150
+  },
+  {
+   "id": "ld9",
+   "rota": "2",
+   "familia": "serie",
+   "time": "sao-paulo",
+   "t1": "GOL DO",
+   "t2": "TRI MUNDIAL",
+   "fundo": {
+    "video": "gravacao/brutos/ld9raw.mp4",
+    "t": 3.8
+   },
+   "zoom": 1.6,
+   "fx": 300,
+   "fy": 680,
+   "saida": "gravacao/capas/ld9-gol-do-tri.png",
+   "num": "21 ANOS",
+   "serie": "LEMBRA DESSE?",
+   "tam": 220,
+   "num_lado": "dir",
+   "num_tam": 150
+  },
+  {
+   "id": "ld10",
+   "rota": "2",
+   "familia": "serie",
+   "time": "atletico-mg",
+   "t1": "CABEÇADA",
+   "t2": "DO TÍTULO",
+   "fundo": {
+    "video": "gravacao/brutos/ld10raw.mp4",
+    "t": 3.8
+   },
+   "zoom": 1.6,
+   "fx": 820,
+   "fy": 640,
+   "saida": "gravacao/capas/ld10-cabecada-do-titulo.png",
+   "num": "55 ANOS",
+   "serie": "LEMBRA DESSE?",
+   "tam": 220,
+   "num_lado": "esq",
+   "num_tam": 150
+  },
+  {
+   "id": "qs10",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "PRIMEIRO TÍTULO",
+   "t2": "QUANTO FOI?",
+   "opcoes": [
+    "4 X 2",
+    "5 X 2"
+   ],
+   "saida": "gravacao/capas/qs10-placar-primeiro-titulo.png"
+  },
+  {
+   "id": "qs11",
+   "rota": "2",
+   "familia": "pergunta",
+   "time": null,
+   "t1": "FINAL DO TRI",
+   "t2": "QUANTO FOI?",
+   "opcoes": [
+    "4 X 1",
+    "3 X 0"
+   ],
+   "saida": "gravacao/capas/qs11-placar-do-tri.png"
   }
  ]
 }

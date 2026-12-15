@@ -1164,5 +1164,143 @@
   ],
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0
+ },
+ "ld8": {
+  "titulo": "O TOQUE QUE VALEU O MUNDO",
+  "cama": "real",
+  "placa": {
+   "l1": "HOJE FAZ 20 ANOS",
+   "l2": "17/12/2006 · YOKOHAMA",
+   "a": 0,
+   "b": 2.0
+  },
+  "cortes": [
+   {
+    "raw": "ld8",
+    "ini": 2.1,
+    "fim": 4.2,
+    "segura": 2.6
+   },
+   {
+    "raw": "ld8",
+    "ini": 4.2,
+    "fim": 4.5,
+    "segura": 0.0
+   },
+   {
+    "raw": "ld8",
+    "ini": 5.2,
+    "fim": 7.5,
+    "segura": 0.5
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.05,
+    "legenda": "Carimbou! Embaixo no canto, na saída do goleiro: +44."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.25,
+    "legenda": "Hoje faz 20 anos. Onde você tava?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "ld9": {
+  "titulo": "O GOL DO TRI MUNDIAL",
+  "cama": "real",
+  "placa": {
+   "l1": "HOJE FAZ 21 ANOS",
+   "l2": "18/12/2005 · YOKOHAMA",
+   "a": 0,
+   "b": 2.0
+  },
+  "cortes": [
+   {
+    "raw": "ld9",
+    "ini": 2.1,
+    "fim": 4.2,
+    "segura": 2.6
+   },
+   {
+    "raw": "ld9",
+    "ini": 4.2,
+    "fim": 4.5,
+    "segura": 0.0
+   },
+   {
+    "raw": "ld9",
+    "ini": 5.1,
+    "fim": 7.35,
+    "segura": 0.5
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.05,
+    "legenda": "Carimbou! Chegou de trás e tocou no canto: +44."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.1499999999999995,
+    "legenda": "Hoje faz 21 anos. Onde você tava?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "ld10": {
+  "titulo": "A CABEÇADA DO TÍTULO",
+  "cama": "real",
+  "placa": {
+   "l1": "HOJE FAZ 55 ANOS",
+   "l2": "19/12/1971 · MARACANÃ",
+   "a": 0,
+   "b": 2.0
+  },
+  "cortes": [
+   {
+    "raw": "ld10",
+    "ini": 2.1,
+    "fim": 4.2,
+    "segura": 2.6
+   },
+   {
+    "raw": "ld10",
+    "ini": 4.2,
+    "fim": 4.5,
+    "segura": 0.0
+   },
+   {
+    "raw": "ld10",
+    "ini": 5.1,
+    "fim": 7.35,
+    "segura": 0.5
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.05,
+    "legenda": "Carimbou! Embaixo no canto, como no Maracanã: +44."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.1499999999999995,
+    "legenda": "Hoje faz 55 anos. Quem te contou desse gol?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  }
 }

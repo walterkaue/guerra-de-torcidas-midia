@@ -205,5 +205,43 @@
    "Quiz da Seleção! Em que país a Seleção conquistou o tri?",
    "México! Quatro a um na final, com mais de cem mil no estádio. Quantas você acertou na semana?"
   ]
+ },
+ "qs10": {
+  "pergunta": "Qual foi o placar da final do primeiro título mundial?",
+  "alts": [
+   "3 a 1",
+   "5 a 2",
+   "4 a 2",
+   "2 a 0"
+  ],
+  "certa": 1,
+  "resposta": "5 a 2! E de virada.",
+  "narr": [
+   "/root/grav/nar/r_q10a.wav",
+   "/root/grav/nar/r_q10b.wav"
+  ],
+  "fala": [
+   "Quiz da Seleção! Qual foi o placar da final do primeiro título mundial?",
+   "Cinco a dois! E de virada: a dona da casa saiu na frente. Acertou de primeira?"
+  ]
+ },
+ "qs11": {
+  "pergunta": "Qual foi o placar da final do tri?",
+  "alts": [
+   "4 a 1",
+   "3 a 0",
+   "2 a 1",
+   "4 a 2"
+  ],
+  "certa": 0,
+  "resposta": "4 a 1! Tri com goleada.",
+  "narr": [
+   "/root/grav/nar/r_q11a.wav",
+   "/root/grav/nar/r_q11b.wav"
+  ],
+  "fala": [
+   "Quiz da Seleção! Qual foi o placar da final do tri?",
+   "Quatro a um! E três gols saíram no segundo tempo. Cravou ou chutou?"
+  ]
  }
 }

@@ -6,15 +6,15 @@ Falas: "Quiz da Seleção! Em que ano a Seleção fez o primeiro jogo da histór
 
 ## Instagram (Reel)
 
-Quiz de futebol da Seleção: em que ano foi o primeiro jogo da história?
-Acertou de primeira? Fala a verdade 👇
-Tem mais pergunta assim na Prova de Boleiro, o quiz do jogo: grátis e sem baixar. Link no perfil.
-#quizdefutebol #selecaobrasileira #futebol #jogodefutebol
+A Seleção ainda jogava de branco e não tinha nenhuma estrela no peito. Em que ano foi o primeiro jogo da história dela?
+A, B, C ou D? Sem Google 👇
+Tem mais dessas no jogo, grátis e sem baixar. Link no perfil.
+#selecaobrasileira #quizdefutebol #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)
 
 ## TikTok · repost do Reel do Instagram (sem a palavra proibida, sem endereço)
 
-Quiz de futebol da Seleção: em que ano foi o primeiro jogo da história?
-Acertou de primeira? Fala a verdade 👇
-#quizdefutebol #selecaobrasileira #futebol #jogodefutebol
+A Seleção ainda jogava de branco e não tinha nenhuma estrela no peito. Em que ano foi o primeiro jogo da história dela?
+A, B, C ou D? Sem Google 👇
+#selecaobrasileira #quizdefutebol #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)

@@ -6,17 +6,15 @@ Falas: "Quiz da Seleção! Em que país a Seleção conquistou o tri?" / "Méxic
 
 ## Instagram (Reel)
 
-Quiz de futebol da Seleção: em que país veio o tri?
-Quantas da semana você acertou? 👇
-Manda pro grupo e vê quem acerta mais.
-Tem mais pergunta assim na Prova de Boleiro, o quiz do jogo: grátis e sem baixar. Link no perfil.
-#quizdefutebol #selecaobrasileira #futebol #jogodefutebol
+1970: a Seleção faz 4 a 1 na Itália e traz o tri pra casa. Em que país foi essa final?
+A, B, C ou D? Sem Google 👇
+Tem mais dessas no jogo, grátis e sem baixar. Link no perfil.
+#selecaobrasileira #quizdefutebol #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)
 
 ## TikTok · repost do Reel do Instagram (sem a palavra proibida, sem endereço)
 
-Quiz de futebol da Seleção: em que país veio o tri?
-Quantas da semana você acertou? 👇
-Manda pro grupo e vê quem acerta mais.
-#quizdefutebol #selecaobrasileira #futebol #jogodefutebol
+1970: a Seleção faz 4 a 1 na Itália e traz o tri pra casa. Em que país foi essa final?
+A, B, C ou D? Sem Google 👇
+#selecaobrasileira #quizdefutebol #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)

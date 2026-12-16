@@ -1,6 +1,6 @@
 # LD8 · Internacional · Lembra desse? Aniversário: o toque que valeu o mundo (`internacional-2006-o-toque-do-mundo`)
 
-Vídeo: `v/ld8-valeu-o-mundo-c.mp4` (sem voz; 9,7 a 10 s; sem capa: `v/ld8-valeu-o-mundo-n.mp4`). **Sem fundo de torcida até a T3** (15/12; a remontagem só muda o fundo). Abre no lance com a placa do aniversário, o gol que carimba antes dos 2 s, o replay do jogo por trás da rede e o cartão de 1 s. Só fatos da ficha do catálogo, sem nome de pessoa nem de competição. Ideia 2 de `claude/ideias-engajamento-2026-12-14.md` (base do Chat). `lances_auto.py` (carimbo e defesa; só o carimbo entra); `specs_sv.json` → `ld8`. Selo de IA ligado; sem a linha "Voz: ElevenLabs". Instagram qui 17/12, 18h.
+Vídeo: `v/ld8-valeu-o-mundo-c.mp4` (sem voz; 9,7 a 10 s; sem capa: `v/ld8-valeu-o-mundo-n.mp4`). Com o fundo de torcida T3 desde 16/12. Abre no lance com a placa do aniversário, o gol que carimba antes dos 2 s, o replay do jogo por trás da rede e o cartão de 1 s. Só fatos da ficha do catálogo, sem nome de pessoa nem de competição. Ideia 2 de `claude/ideias-engajamento-2026-12-14.md` (base do Chat). `lances_auto.py` (carimbo e defesa; só o carimbo entra); `specs_sv.json` → `ld8`. Selo de IA ligado; sem a linha "Voz: ElevenLabs". Instagram qui 17/12, 18h.
 
 ## Instagram (Reel)
 

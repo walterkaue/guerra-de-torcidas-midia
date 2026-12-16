@@ -1,6 +1,6 @@
 # LD9 · São Paulo · Lembra desse? Aniversário: o gol do tri mundial (`sao-paulo-2005-gol-do-tri`)
 
-Vídeo: `v/ld9-gol-do-tri-c.mp4` (sem voz; 9,7 a 10 s; sem capa: `v/ld9-gol-do-tri-n.mp4`). **Sem fundo de torcida até a T3** (15/12; a remontagem só muda o fundo). Abre no lance com a placa do aniversário, o gol que carimba antes dos 2 s, o replay do jogo por trás da rede e o cartão de 1 s. Só fatos da ficha do catálogo, sem nome de pessoa nem de competição. Ideia 2 de `claude/ideias-engajamento-2026-12-14.md` (base do Chat). `lances_auto.py` (carimbo e defesa; só o carimbo entra); `specs_sv.json` → `ld9`. Selo de IA ligado; sem a linha "Voz: ElevenLabs". Instagram sex 18/12, 18h. Gravação nova: não é repost do c11 (13/12), que é o mesmo lance com 3 chances.
+Vídeo: `v/ld9-gol-do-tri-c.mp4` (sem voz; 9,7 a 10 s; sem capa: `v/ld9-gol-do-tri-n.mp4`). Com o fundo de torcida T3 desde 16/12. Abre no lance com a placa do aniversário, o gol que carimba antes dos 2 s, o replay do jogo por trás da rede e o cartão de 1 s. Só fatos da ficha do catálogo, sem nome de pessoa nem de competição. Ideia 2 de `claude/ideias-engajamento-2026-12-14.md` (base do Chat). `lances_auto.py` (carimbo e defesa; só o carimbo entra); `specs_sv.json` → `ld9`. Selo de IA ligado; sem a linha "Voz: ElevenLabs". Instagram sex 18/12, 18h. Gravação nova: não é repost do c11 (13/12), que é o mesmo lance com 3 chances.
 
 ## Instagram (Reel)
 

@@ -1533,6 +1533,25 @@
     "3 X 0"
    ],
    "saida": "gravacao/capas/qs11-placar-do-tri.png"
+  },
+  {
+   "id": "tg1",
+   "rota": "2",
+   "familia": "lance",
+   "time": "cruzeiro",
+   "t1": "DESLIGOU",
+   "t2": "AOS 40?",
+   "fundo": {
+    "video": "gravacao/brutos/tg1raw.mp4",
+    "t": 6.7
+   },
+   "zoom": 1.5,
+   "fx": 340,
+   "fy": 1500,
+   "saida": "gravacao/capas/tg1-desliga-aos-40.png",
+   "num": "GOL AOS 43",
+   "num_lado": "dir",
+   "num_tam": 130
   }
  ]
 }

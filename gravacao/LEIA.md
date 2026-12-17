@@ -251,3 +251,8 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Semente:** "O toque que valeu o mundo" não tem gesto de carimbo com a semente 9 (zonaHist sem área); com a 7, saiu de primeira. Os outros dois, com a 9.
     - **Capa de quiz de placar:** nas opções, "4 X 2", não "4 A 2" (com a letra da alternativa vira "A4A2").
     - **Quiz sem a T3:** uma pasta com atalhos para `gravacao/` e um `torcida.py` que só copia o arquivo; a remontagem é rodar o `montar_sv.py` e o `quiz_selecao.py` normais com a T3 preparada (as falas estão em `narracao/quiz/r_q10*.wav` e `r_q11*.wav`).
+
+35. **"O torcedor que todo grupo tem" (17/12): tg1** (`specs_sv.json` → `tg1`; teste TC).
+    - **Molde (~10 s):** título "TODO GRUPO TEM" e, na placa do "Lembra desse?", o tipo de torcedor ("QUEM DESLIGA AOS 40") com a pista embaixo (time, placar, ano); a placa sai em 1,4 s, antes de a bola entrar. No gol, o fato que desmente; no replay, a pergunta de uma palavra.
+    - **Falta pelo `lances_auto.py`:** a semente manda: "A falta da primeira Libertadores" não tem carimbo com a 9 e a 11; com a 17, a 7, a 5, a 21, a 13 e a 3, sai de primeira. Na falta, a rede vem 0,9 s depois do chute (3,37 s do bruto) e o replay vai de ~4,4 a ~7,7 s: use `extra` 215 para ele caber, e corte de 5,45 a 7,45.
+    - **Capa de falta:** o quadro do replay (a câmera atrás da rede, bola no ângulo) enche mais a janela que o do lance.

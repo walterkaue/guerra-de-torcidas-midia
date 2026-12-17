@@ -1302,5 +1302,51 @@
   ],
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0
+ },
+ "tg1": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM DESLIGA AOS 40",
+   "l2": "CRUZEIRO 2 A 2 RIVER PLATE · 1976",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "tg1",
+    "ini": 1.9,
+    "fim": 3.63,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg1",
+    "ini": 3.63,
+    "fim": 3.9,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg1",
+    "ini": 5.45,
+    "fim": 7.45,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.42,
+    "legenda": "Falta aos 43 do 2º tempo, no ângulo: 3 a 2. Quem desligou não viu."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.5,
+    "legenda": "E você: fica até o apito ou desliga antes?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  }
 }

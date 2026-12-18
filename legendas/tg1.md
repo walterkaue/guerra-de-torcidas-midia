@@ -1,6 +1,6 @@
 # tg1 · Cruzeiro · O torcedor que todo grupo tem: quem desliga aos 40 (`cruzeiro-1976-falta-de-santiago`)
 
-Vídeo: `v/tg1-desliga-aos-40-c.mp4` (sem voz; 9,6 s; sem capa: `v/tg1-desliga-aos-40-n.mp4`; fundo de torcida T3). Teste TC (`claude/testes-engajamento.md`, na base do Chat), peça 1 de 4. **Trabalho do post: ser mandado.** Abre na cobrança, com a placa, e a bola entra no ângulo com 1,8 s; depois o replay do jogo e o cartão de 1 s. Fatos da ficha do catálogo: 30/07/1976, Santiago, terceiro jogo da final, 2 a 2, falta aos 43 do 2º tempo, 3 a 2 no River Plate. Sem nome de pessoa nem de competição; "quem desliga" é um tipo de torcedor, não alguém. `lances_auto.py` (carimbo, semente 17); `specs_sv.json` → `tg1`. Selo de IA ligado; sem a linha "Voz: ElevenLabs". Instagram seg 21/12, 18h. YouTube qua 30/12, 21h05.
+Vídeo: `v/tg1-desliga-aos-40-c.mp4` (sem voz; 9,6 s; sem capa: `v/tg1-desliga-aos-40-n.mp4`; fundo de torcida T3). Teste TC (`claude/testes-engajamento.md`, na base do Chat), peça 1 de 4. **Trabalho do post: ser mandado.** Abre na cobrança, com a placa, e a bola entra no ângulo com 1,8 s; depois o replay do jogo e o cartão de 1 s. Fatos da ficha do catálogo: 30/07/1976, Santiago, terceiro jogo da final, 2 a 2, falta aos 43 do 2º tempo, 3 a 2 no River Plate. Sem nome de pessoa nem de competição; "quem desliga" é um tipo de torcedor, não alguém. `lances_auto.py` (carimbo, semente 17); `specs_sv.json` → `tg1`. Selo de IA ligado; sem a linha "Voz: ElevenLabs". Instagram seg 21/12, 18h. YouTube qua 30/12, 22h15.
 
 ## Instagram (Reel)
 

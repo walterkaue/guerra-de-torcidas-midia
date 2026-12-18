@@ -256,3 +256,8 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Molde (~10 s):** título "TODO GRUPO TEM" e, na placa do "Lembra desse?", o tipo de torcedor ("QUEM DESLIGA AOS 40") com a pista embaixo (time, placar, ano); a placa sai em 1,4 s, antes de a bola entrar. No gol, o fato que desmente; no replay, a pergunta de uma palavra.
     - **Falta pelo `lances_auto.py`:** a semente manda: "A falta da primeira Libertadores" não tem carimbo com a 9 e a 11; com a 17, a 7, a 5, a 21, a 13 e a 3, sai de primeira. Na falta, a rede vem 0,9 s depois do chute (3,37 s do bruto) e o replay vai de ~4,4 a ~7,7 s: use `extra` 215 para ele caber, e corte de 5,45 a 7,45.
     - **Capa de falta:** o quadro do replay (a câmera atrás da rede, bola no ângulo) enche mais a janela que o do lance.
+
+36. **tg2 (18/12, Grêmio, "quem grita chuta!")** (`specs_sv.json` → `tg2`; teste TC, peça 2).
+    - **Cobertura no cara a cara pelo `lances_auto.py`:** `"desfechos": ["cav:carimbo"]`; "A cobertura de Lanús" não tem gesto com a semente 9; com a 7, a 17 e a 5 sai de primeira (+44). A rede vem 0,9 s depois do chute (4,38 s do bruto) e o replay vai de ~5,4 a ~8,6 s: corte 1 de 2,8 a 4,64 (`segura` 2,7) para o +44 cair com 1,9 s contando a capa; replay de 5,55 a 7,7.
+    - **Capa:** o quadro de 3,9 s do lance (a bola por cima do goleiro voando, antes do balão) enche mais a janela que o do replay, que nesse lance mostra o goleiro pequeno.
+    - **Ambiente na nuvem:** o `~/grav` do `montar_sv.py` é `/home/claude/grav` (não o `$HOME`); a T3 sai do painel (`read` do asset) e o `torcida.py --preparar` aceita o `.mp4` direto.

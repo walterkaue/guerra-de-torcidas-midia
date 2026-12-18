@@ -1348,5 +1348,51 @@
   ],
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0
+ },
+ "tg2": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM GRITA \"CHUTA!\"",
+   "l2": "GRÊMIO X LANÚS · FINAL DE 2017",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "tg2",
+    "ini": 2.8,
+    "fim": 4.64,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg2",
+    "ini": 4.64,
+    "fim": 4.9,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg2",
+    "ini": 5.55,
+    "fim": 7.7,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.42,
+    "legenda": "Não teve chute: foi por cima do goleiro. 2 a 1 e o tri."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.6,
+    "legenda": "E você: grita \"chuta!\" ou espera a cobertura?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  }
 }

@@ -1552,6 +1552,24 @@
    "num": "GOL AOS 43",
    "num_lado": "dir",
    "num_tam": 130
+  },
+  {
+   "id": "tg2",
+   "rota": "2",
+   "familia": "lance",
+   "time": "gremio",
+   "t1": "POR CIMA!",
+   "fundo": {
+    "video": "gravacao/brutos/tg2raw.mp4",
+    "t": 3.9
+   },
+   "zoom": 1.6,
+   "fx": 560,
+   "fy": 530,
+   "saida": "gravacao/capas/tg2-grita-chuta.png",
+   "num": "+44",
+   "num_lado": "esq",
+   "num_tam": 150
   }
  ]
 }

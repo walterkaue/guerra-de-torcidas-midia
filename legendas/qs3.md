@@ -18,3 +18,18 @@ Quiz de futebol da Seleção: em que ano a amarelinha estreou? Vale pra toda tor
 Qual foi a sua 1ª camisa da Seleção? 👇
 #quizdefutebol #selecaobrasileira #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)
+
+## YouTube (Short · agendado para sáb 26/12, 21h15, Buffer `6b1f432f5f81751efe3e2ffa`; troca de 19/12)
+
+Título: Quiz de futebol da Seleção: em que ano a amarelinha estreou?
+
+Descrição:
+
+Antes dela, a camisa principal da Seleção era branca. Aí a amarelinha entrou em campo e nunca mais saiu. Em que ano ela estreou: 1950, 1954, 1958 ou 1962? Responde antes do relógio zerar.
+Qual foi a sua 1ª camisa da Seleção?
+Tem mais pergunta assim na Prova de Boleiro, o quiz do Guerra de Torcidas: grátis e sem baixar, no navegador do celular.
+Jogar: torcida.kauewalter.com.br
+Voz: ElevenLabs (elevenlabs.io)
+#quizdefutebol #selecaobrasileira #jogodefutebol
+
+Selo de IA ligado; aviso aos inscritos desligado; não é para crianças.

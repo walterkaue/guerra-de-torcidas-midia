@@ -18,3 +18,18 @@ Quiz de futebol da Seleção: em que cidade a Seleção conquistou o penta?
 Onde você tava naquela manhã? 👇
 #quizdefutebol #selecaobrasileira #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)
+
+## YouTube (Short · agendado para qui 24/12, 20h45, Buffer `6b19fd558a8bf77e52d1e98e`; troca de 19/12)
+
+Título: Quiz de futebol: em que cidade a Seleção ganhou o penta?
+
+Descrição:
+
+O penta veio de manhã cedo, com o Brasil acordando pra ver a final do outro lado do mundo: 2 a 0. Em que cidade foi: Tóquio, Seul, Yokohama ou Osaka? Responde antes do relógio zerar.
+Onde você tava naquela manhã?
+Tem mais pergunta assim na Prova de Boleiro, o quiz do Guerra de Torcidas: grátis e sem baixar, no navegador do celular.
+Jogar: torcida.kauewalter.com.br
+Voz: ElevenLabs (elevenlabs.io)
+#quizdefutebol #selecaobrasileira #jogodefutebol
+
+Selo de IA ligado; aviso aos inscritos desligado; não é para crianças.

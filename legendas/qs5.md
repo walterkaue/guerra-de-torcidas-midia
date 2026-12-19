@@ -18,3 +18,17 @@ Quiz de futebol da Seleção: que seleção o Brasil venceu em duas finais de t�
 Comenta a letra antes de ver a resposta 👇
 #quizdefutebol #selecaobrasileira #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)
+
+## YouTube (Short · agendado para seg 28/12, 21h45, Buffer `6b1df1cc4e5641fbcc938f99`; troca de 19/12)
+
+Título: Quiz de futebol: quem a Seleção venceu em duas finais?
+
+Descrição:
+
+Uma seleção perdeu duas finais de título mundial pra Seleção Brasileira: a do tri e a do tetra. Qual foi: Itália, Alemanha, Suécia ou França? Comenta a letra antes de ver a resposta.
+Tem mais pergunta assim na Prova de Boleiro, o quiz do Guerra de Torcidas: grátis e sem baixar, no navegador do celular.
+Jogar: torcida.kauewalter.com.br
+Voz: ElevenLabs (elevenlabs.io)
+#quizdefutebol #selecaobrasileira #jogodefutebol
+
+Selo de IA ligado; aviso aos inscritos desligado; não é para crianças.

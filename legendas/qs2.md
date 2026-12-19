@@ -18,3 +18,18 @@ Quiz de futebol da Seleção: em que ano a Seleção ganhou um título mundial n
 E você, na hora do pênalti: canto ou cavadinha? 👇
 #quizdefutebol #selecaobrasileira #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)
+
+## YouTube (Short · agendado para ter 22/12, 20h15, Buffer `6b2337beb6be098f59473603`; troca de 19/12)
+
+Título: Quiz de futebol: em que ano a Seleção ganhou nos pênaltis?
+
+Descrição:
+
+A Seleção já levantou um título mundial na marca do pênalti, com o Brasil inteiro sem respirar na frente da TV. Em que ano foi: 1970, 1994, 2002 ou 1958? Responde antes do relógio zerar.
+E na hora do pênalti, você bate no canto ou vai de cavadinha?
+Tem mais pergunta assim na Prova de Boleiro, o quiz do Guerra de Torcidas: grátis e sem baixar, no navegador do celular.
+Jogar: torcida.kauewalter.com.br
+Voz: ElevenLabs (elevenlabs.io)
+#quizdefutebol #selecaobrasileira #jogodefutebol
+
+Selo de IA ligado; aviso aos inscritos desligado; não é para crianças.

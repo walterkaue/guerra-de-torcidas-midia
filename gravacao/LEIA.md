@@ -261,3 +261,8 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Cobertura no cara a cara pelo `lances_auto.py`:** `"desfechos": ["cav:carimbo"]`; "A cobertura de Lanús" não tem gesto com a semente 9; com a 7, a 17 e a 5 sai de primeira (+44). A rede vem 0,9 s depois do chute (4,38 s do bruto) e o replay vai de ~5,4 a ~8,6 s: corte 1 de 2,8 a 4,64 (`segura` 2,7) para o +44 cair com 1,9 s contando a capa; replay de 5,55 a 7,7.
     - **Capa:** o quadro de 3,9 s do lance (a bola por cima do goleiro voando, antes do balão) enche mais a janela que o do replay, que nesse lance mostra o goleiro pequeno.
     - **Ambiente na nuvem:** o `~/grav` do `montar_sv.py` é `/home/claude/grav` (não o `$HOME`); a T3 sai do painel (`read` do asset) e o `torcida.py --preparar` aceita o `.mp4` direto.
+
+37. **tg3 (19/12, Bragantino, "quem odeia empate")** (`specs_sv.json` → `tg3`; teste TC, peça 3).
+    - **Finalização pelo `lances_auto.py`:** "O gol da Final Caipira" não tem carimbo com a semente 9 (zonaHist 0); com a 7 sai de primeira (+50 na tela). Chute 3,49 s, rede 4,11 s (0,6 s depois) e replay de ~5,2 a ~7,9 s: corte 1 de 2,55 a 4,37 (`segura` 2,7) dá o +50 com 1,9 s contando a capa; replay de 5,3 a 7,45.
+    - **Placa:** "QUEM DIZ: EMPATE NÃO SERVE" (26 letras) passou da largura da tela; até ~20 letras cabe ("QUEM ODEIA EMPATE").
+    - **Capa:** o quadro de 4,0 s (a bola passando pelo goleiro), `zoom` 1,9 com `fx` 420 e `fy` 650 no bruto 1080×1920; com 1,6 a arquibancada tomava metade da janela. O `capa.py` precisa de `JOGO=/home/claude/guerra-de-torcidas` na nuvem.

@@ -1394,5 +1394,51 @@
   ],
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0
+ },
+ "tg3": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM ODEIA EMPATE",
+   "l2": "BRAGANTINO 1 A 1 NOVORIZONTINO · 1990",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "tg3",
+    "ini": 2.55,
+    "fim": 4.37,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg3",
+    "ini": 4.37,
+    "fim": 4.63,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg3",
+    "ini": 5.3,
+    "fim": 7.45,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.15,
+    "legenda": "Aos 26 do 2º tempo, o empate: 1 a 1 e o primeiro título estadual."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.35,
+    "legenda": "E você: empate serve ou não serve?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  }
 }

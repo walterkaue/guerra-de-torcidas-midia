@@ -1570,6 +1570,24 @@
    "num": "+44",
    "num_lado": "esq",
    "num_tam": 150
+  },
+  {
+   "id": "tg3",
+   "rota": "2",
+   "familia": "lance",
+   "time": "bragantino",
+   "t1": "EMPATE SERVE!",
+   "fundo": {
+    "video": "gravacao/brutos/tg3raw.mp4",
+    "t": 4.0
+   },
+   "zoom": 1.9,
+   "fx": 420,
+   "fy": 650,
+   "saida": "gravacao/capas/tg3-odeia-empate.png",
+   "num": "+50",
+   "num_lado": "dir",
+   "num_tam": 150
   }
  ]
 }

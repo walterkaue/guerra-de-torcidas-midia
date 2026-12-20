@@ -266,3 +266,8 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Finalização pelo `lances_auto.py`:** "O gol da Final Caipira" não tem carimbo com a semente 9 (zonaHist 0); com a 7 sai de primeira (+50 na tela). Chute 3,49 s, rede 4,11 s (0,6 s depois) e replay de ~5,2 a ~7,9 s: corte 1 de 2,55 a 4,37 (`segura` 2,7) dá o +50 com 1,9 s contando a capa; replay de 5,3 a 7,45.
     - **Placa:** "QUEM DIZ: EMPATE NÃO SERVE" (26 letras) passou da largura da tela; até ~20 letras cabe ("QUEM ODEIA EMPATE").
     - **Capa:** o quadro de 4,0 s (a bola passando pelo goleiro), `zoom` 1,9 com `fx` 420 e `fy` 650 no bruto 1080×1920; com 1,6 a arquibancada tomava metade da janela. O `capa.py` precisa de `JOGO=/home/claude/guerra-de-torcidas` na nuvem.
+
+38. **tg4 (20/12, Palmeiras, "quem vai no banheiro")** (`specs_sv.json` → `tg4`; teste TC, peça 4).
+    - **Finalização pelo `lances_auto.py`:** "A cabeçada do bi da América" carimba de primeira com a semente 7 (+44 na tela). Chute 3,49 s, rede 3,94 s e replay de ~5,0 a ~7,4 s: corte 1 de 2,4 a 4,2 (`segura` 2,7) dá o +44 com 1,8 s contando a capa; replay de 5,1 a 7,25. No jogo o lance sai de pé (a cabeçada fica na legenda e na placa).
+    - **Capa:** o quadro de 3,8 s (a bola passando pelo goleiro, antes do "+44"), `zoom` 1,6 com `fx` 640 e `fy` 640 no bruto 1080×1920.
+    - **Ambiente na nuvem (confirmado):** `npm ci`, `git apply clone-do-jogo.patch` e os 2 arquivos da trilha no clone `/home/claude/guerra-de-torcidas`; a T3 sai do painel (`read` do asset) direto para o `torcida.py --preparar`.

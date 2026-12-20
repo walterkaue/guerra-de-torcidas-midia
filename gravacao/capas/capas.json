@@ -1588,6 +1588,24 @@
    "num": "+50",
    "num_lado": "dir",
    "num_tam": 150
+  },
+  {
+   "id": "tg4",
+   "rota": "2",
+   "familia": "lance",
+   "time": "palmeiras",
+   "t1": "SEGURA AÍ!",
+   "fundo": {
+    "video": "gravacao/brutos/tg4raw.mp4",
+    "t": 3.8
+   },
+   "zoom": 1.6,
+   "fx": 640,
+   "fy": 640,
+   "saida": "gravacao/capas/tg4-vai-no-banheiro.png",
+   "num": "+44",
+   "num_lado": "esq",
+   "num_tam": 150
   }
  ]
 }

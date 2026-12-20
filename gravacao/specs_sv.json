@@ -1440,5 +1440,51 @@
   ],
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0
+ },
+ "tg4": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM VAI NO BANHEIRO",
+   "l2": "PALMEIRAS 1 A 0 SANTOS · 2021",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "tg4",
+    "ini": 2.4,
+    "fim": 4.2,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg4",
+    "ini": 4.2,
+    "fim": 4.46,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg4",
+    "ini": 5.1,
+    "fim": 7.25,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.98,
+    "legenda": "Nos acréscimos, a cabeçada: 1 a 0 e o bi."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.15,
+    "legenda": "E você: segura até o apito ou vai?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  }
 }

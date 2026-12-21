@@ -1486,5 +1486,51 @@
   ],
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0
+ },
+ "tg5": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM CONTA NA CEIA",
+   "l2": "SANTOS 2 A 1 PEÑAROL · 2011",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "tg5",
+    "ini": 2.49,
+    "fim": 4.31,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg5",
+    "ini": 4.31,
+    "fim": 4.57,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg5",
+    "ini": 5.2,
+    "fim": 7.35,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.09,
+    "legenda": "No começo do 2º tempo, o chute seco abriu o 2 a 1 do tri."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.25,
+    "legenda": "E você: conta esse gol na ceia?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  }
 }

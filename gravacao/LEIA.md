@@ -271,3 +271,8 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Finalização pelo `lances_auto.py`:** "A cabeçada do bi da América" carimba de primeira com a semente 7 (+44 na tela). Chute 3,49 s, rede 3,94 s e replay de ~5,0 a ~7,4 s: corte 1 de 2,4 a 4,2 (`segura` 2,7) dá o +44 com 1,8 s contando a capa; replay de 5,1 a 7,25. No jogo o lance sai de pé (a cabeçada fica na legenda e na placa).
     - **Capa:** o quadro de 3,8 s (a bola passando pelo goleiro, antes do "+44"), `zoom` 1,6 com `fx` 640 e `fy` 640 no bruto 1080×1920.
     - **Ambiente na nuvem (confirmado):** `npm ci`, `git apply clone-do-jogo.patch` e os 2 arquivos da trilha no clone `/home/claude/guerra-de-torcidas`; a T3 sai do painel (`read` do asset) direto para o `torcida.py --preparar`.
+
+39. **tg5 (21/12, Santos, "quem conta na ceia", peça extra de Natal)** (`specs_sv.json` → `tg5`; teste TC).
+    - **Finalização pelo `lances_auto.py`:** "O chute que abriu o tri" (zonaHist 0) carimba de primeira com a semente 7 (+50 na tela). Chute 3,5 s, rede 4,05 s e replay de ~5,1 a ~7,7 s: corte 1 de 2,49 a 4,31 (`segura` 2,7) dá o +50 com 1,8 s contando a capa; replay de 5,2 a 7,35.
+    - **Fala que o placar desmente:** o gol do lance abriu o placar; "o chute seco: 2 a 1 e o tri" dava a entender que ele fez o 2 a 1. Ficou "o chute seco abriu o 2 a 1 do tri". O "Ñ" de "PEÑAROL" sai certo na placa.
+    - **Capa:** o quadro de 3,8 s (a bola chegando na mão do goleiro), `zoom` 1,9 com `fx` 380 e `fy` 650 no bruto 1080×1920.

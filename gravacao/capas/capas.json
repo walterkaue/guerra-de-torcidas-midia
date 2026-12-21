@@ -1606,6 +1606,24 @@
    "num": "+44",
    "num_lado": "esq",
    "num_tam": 150
+  },
+  {
+   "id": "tg5",
+   "rota": "2",
+   "familia": "lance",
+   "time": "santos",
+   "t1": "CONTA DE NOVO!",
+   "fundo": {
+    "video": "gravacao/brutos/tg5raw.mp4",
+    "t": 3.8
+   },
+   "zoom": 1.9,
+   "fx": 380,
+   "fy": 650,
+   "saida": "gravacao/capas/tg5-conta-na-ceia.png",
+   "num": "+50",
+   "num_lado": "dir",
+   "num_tam": 150
   }
  ]
 }

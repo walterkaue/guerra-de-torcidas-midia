@@ -18,3 +18,18 @@ A Seleção ainda jogava de branco e não tinha nenhuma estrela no peito. Em que
 A, B, C ou D? Sem Google 👇
 #selecaobrasileira #quizdefutebol #futebol #jogodefutebol
 Voz: ElevenLabs (elevenlabs.io)
+
+## YouTube (Short · agendado pelo YouTube Studio para dom 27/12, 12h, `uC6NllwrGhU`; enviado em 22/12, ~15h38; fora do Buffer)
+
+Escrito em 22/12 pela tarefa das 13h05, na voz da marca (lembrança e pista primeiro, resposta escondida, jogo por último), com fatos só da ficha (`claude/quiz-selecao.md`, perguntas 11, R e 1: o primeiro jogo nas Laranjeiras, contra um time inglês; a camisa principal branca antes da amarelinha; as 4 alternativas na ordem da tela). Categoria 20 (Jogos), não é para crianças, aviso aos inscritos desligado, uso de IA: sim.
+
+Título (53): Quiz de futebol: em que ano foi o 1º jogo da Seleção?
+
+Descrição:
+
+Primeiro jogo da história da Seleção, nas Laranjeiras: camisa branca, nenhuma estrela no peito e um time inglês do outro lado. Em que ano foi: 1914, 1904, 1922 ou 1930? Responde antes do relógio zerar.
+Você chutou perto ou passou longe?
+Tem mais pergunta assim na Prova de Boleiro, o quiz do Guerra de Torcidas: grátis e sem baixar, no navegador do celular.
+Jogar: torcida.kauewalter.com.br
+Voz: ElevenLabs (elevenlabs.io)
+#quizdefutebol #selecaobrasileira #jogodefutebol

@@ -1532,5 +1532,191 @@
   ],
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0
+ },
+ "tg6": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM ODEIA JOGADINHA",
+   "l2": "VITÓRIA X FORTALEZA · FINAL DE 2026",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "tg6",
+    "ini": 2.6,
+    "fim": 4.26,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg6",
+    "ini": 4.26,
+    "fim": 4.55,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg6",
+    "ini": 5.4,
+    "fim": 7.75,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.2,
+    "legenda": "Escanteio rasteiro, ensaiado, e o golaço do empate.",
+    "dur": 3.215
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.48,
+    "legenda": "E você: bola na área ou jogadinha?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "tg7": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM GRITA: TOCA!",
+   "l2": "REMO 3 A 1 GOIÁS · 2025",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "tg7",
+    "ini": 2.72,
+    "fim": 4.39,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg7",
+    "ini": 4.39,
+    "fim": 4.68,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg7",
+    "ini": 5.55,
+    "fim": 7.9,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.33,
+    "legenda": "Chutou de longe e empatou o jogo do acesso."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.6,
+    "legenda": "E você: chuta daí ou toca?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "ld11": {
+  "titulo": "O PRIMEIRO GOL DE TÓQUIO",
+  "cama": "real",
+  "placa": {
+   "l1": "13/12/1981",
+   "l2": "TÓQUIO · COMEÇO DO JOGO",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "ld11",
+    "ini": 2.47,
+    "fim": 4.13,
+    "segura": 2.7
+   },
+   {
+    "raw": "ld11",
+    "ini": 4.13,
+    "fim": 4.42,
+    "segura": 0.0
+   },
+   {
+    "raw": "ld11",
+    "ini": 5.25,
+    "fim": 7.4,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.08,
+    "legenda": "O primeiro do 3 a 0 no Liverpool. Carimbou: +44."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.3,
+    "legenda": "Viu ao vivo ou te contaram?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "mp1": {
+  "titulo": "MUSEU DO PÊNALTI PERDIDO",
+  "cama": "real",
+  "placa": {
+   "l1": "A BOLA NA LUA",
+   "l2": "PEÇA 1 · TÉCNICA: FORÇA DEMAIS",
+   "a": 0,
+   "b": 1.15
+  },
+  "cortes": [
+   {
+    "raw": "mp1",
+    "ini": 1.35,
+    "fim": 3.39,
+    "segura": 2.4
+   },
+   {
+    "raw": "mp1",
+    "ini": 3.39,
+    "fim": 3.6,
+    "segura": 0.0
+   },
+   {
+    "raw": "mp1",
+    "ini": 2.3,
+    "fim": 2.95,
+    "segura": 1.7
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.2,
+    "legenda": "O goleiro pulou. A bola pulou mais."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 2.6,
+    "legenda": "Esse museu tem peça tua?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "recorte_topo": 190
  }
 }

@@ -1624,6 +1624,78 @@
    "num": "+50",
    "num_lado": "dir",
    "num_tam": 150
+  },
+  {
+   "id": "mp1",
+   "rota": "2",
+   "familia": "lance",
+   "time": null,
+   "t1": "BOLA NA LUA!",
+   "fundo": {
+    "video": "gravacao/brutos/mp1raw.mp4",
+    "t": 2.9
+   },
+   "zoom": 1.9,
+   "fx": 640,
+   "fy": 600,
+   "saida": "gravacao/capas/mp1-bola-na-lua.png"
+  },
+  {
+   "id": "tg6",
+   "rota": "2",
+   "familia": "lance",
+   "time": "vitoria",
+   "t1": "JOGADINHA!",
+   "fundo": {
+    "video": "gravacao/brutos/tg6raw.mp4",
+    "t": 4.0
+   },
+   "zoom": 2.2,
+   "fx": 340,
+   "fy": 640,
+   "saida": "gravacao/capas/tg6-odeia-jogadinha.png",
+   "num": "+50",
+   "num_lado": "dir",
+   "num_tam": 150
+  },
+  {
+   "id": "tg7",
+   "rota": "2",
+   "familia": "lance",
+   "time": "remo",
+   "t1": "CHUTA DAÍ!",
+   "fundo": {
+    "video": "gravacao/brutos/tg7raw.mp4",
+    "t": 4.13
+   },
+   "zoom": 2.2,
+   "fx": 700,
+   "fy": 620,
+   "saida": "gravacao/capas/tg7-grita-toca.png",
+   "num": "+50",
+   "num_lado": "esq",
+   "num_tam": 150
+  },
+  {
+   "id": "ld11",
+   "rota": "2",
+   "familia": "serie",
+   "time": "flamengo",
+   "t1": "O GOL DE",
+   "fundo": {
+    "video": "gravacao/brutos/ld11raw.mp4",
+    "t": 3.83
+   },
+   "zoom": 1.8,
+   "fx": 380,
+   "fy": 640,
+   "saida": "gravacao/capas/ld11-gol-de-toquio.png",
+   "num": "1981",
+   "num_lado": "dir",
+   "num_tam": 150,
+   "serie": "LEMBRA DESSE?",
+   "t2": "TÓQUIO",
+   "tam": 220
   }
  ]
 }

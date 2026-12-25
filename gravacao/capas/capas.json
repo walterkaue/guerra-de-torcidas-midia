@@ -1696,6 +1696,78 @@
    "serie": "LEMBRA DESSE?",
    "t2": "TÓQUIO",
    "tam": 220
+  },
+  {
+   "id": "mp2",
+   "rota": "2",
+   "familia": "lance",
+   "time": null,
+   "t1": "ADIVINHOU!",
+   "fundo": {
+    "video": "gravacao/brutos/mp2raw.mp4",
+    "t": 2.93
+   },
+   "zoom": 1.9,
+   "fx": 680,
+   "fy": 620,
+   "saida": "gravacao/capas/mp2-goleiro-adivinhou.png"
+  },
+  {
+   "id": "tg8",
+   "rota": "2",
+   "familia": "lance",
+   "time": "cruzeiro",
+   "t1": "EU FAZIA!",
+   "fundo": {
+    "video": "gravacao/brutos/tg8raw.mp4",
+    "t": 4.07
+   },
+   "zoom": 2.2,
+   "fx": 680,
+   "fy": 660,
+   "saida": "gravacao/capas/tg8-eu-fazia.png",
+   "num": "+50",
+   "num_lado": "esq",
+   "num_tam": 150
+  },
+  {
+   "id": "tg9",
+   "rota": "2",
+   "familia": "lance",
+   "time": "palmeiras",
+   "t1": "CHUTÃO?",
+   "fundo": {
+    "video": "gravacao/brutos/tg9raw.mp4",
+    "t": 3.87
+   },
+   "zoom": 1.8,
+   "fx": 500,
+   "fy": 690,
+   "saida": "gravacao/capas/tg9-pede-chutao.png",
+   "num": "+44",
+   "num_lado": "dir",
+   "num_tam": 150
+  },
+  {
+   "id": "ld12",
+   "rota": "2",
+   "familia": "serie",
+   "time": "sao-paulo",
+   "t1": "A FALTA DE",
+   "fundo": {
+    "video": "gravacao/brutos/ld12raw.mp4",
+    "t": 3.2
+   },
+   "zoom": 2.2,
+   "fx": 400,
+   "fy": 470,
+   "saida": "gravacao/capas/ld12-falta-de-toquio.png",
+   "num": "1992",
+   "num_lado": "dir",
+   "num_tam": 150,
+   "serie": "LEMBRA DESSE?",
+   "t2": "TÓQUIO",
+   "tam": 200
   }
  ]
 }

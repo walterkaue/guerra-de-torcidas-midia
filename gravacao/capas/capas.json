@@ -1768,6 +1768,75 @@
    "serie": "LEMBRA DESSE?",
    "t2": "TÓQUIO",
    "tam": 200
+  },
+  {
+   "id": "tg10",
+   "rota": "2",
+   "familia": "lance",
+   "time": "bragantino",
+   "t1": "RESPIRA!",
+   "fundo": {
+    "video": "gravacao/brutos/tg10raw.mp4",
+    "t": 3.87
+   },
+   "zoom": 1.9,
+   "fx": 390,
+   "fy": 660,
+   "saida": "gravacao/capas/tg10-sofre-a-toa.png",
+   "num": "+44",
+   "num_lado": "dir",
+   "num_tam": 150
+  },
+  {
+   "id": "tg11",
+   "rota": "2",
+   "familia": "lance",
+   "time": "athletico-pr",
+   "t1": "JUROU, NÉ?",
+   "fundo": {
+    "video": "gravacao/brutos/tg11raw.mp4",
+    "t": 3.83
+   },
+   "zoom": 1.9,
+   "fx": 680,
+   "fy": 650,
+   "saida": "gravacao/capas/tg11-jurou-parar.png",
+   "num": "+44",
+   "num_lado": "esq",
+   "num_tam": 150
+  },
+  {
+   "id": "tg12",
+   "rota": "2",
+   "familia": "lance",
+   "time": "coritiba",
+   "t1": "CHUTA DE NOVO!",
+   "fundo": {
+    "video": "gravacao/brutos/tg12raw.mp4",
+    "t": 3.83
+   },
+   "zoom": 1.9,
+   "fx": 680,
+   "fy": 650,
+   "saida": "gravacao/capas/tg12-grita-de-novo.png",
+   "num": "+44",
+   "num_lado": "esq",
+   "num_tam": 150
+  },
+  {
+   "id": "mp3",
+   "rota": "2",
+   "familia": "lance",
+   "time": null,
+   "t1": "NA TRAVE!",
+   "fundo": {
+    "video": "gravacao/brutos/mp3raw.mp4",
+    "t": 2.93
+   },
+   "zoom": 1.35,
+   "fx": 430,
+   "fy": 640,
+   "saida": "gravacao/capas/mp3-na-trave.png"
   }
  ]
 }

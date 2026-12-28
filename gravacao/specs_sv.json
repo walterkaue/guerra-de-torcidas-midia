@@ -1904,5 +1904,190 @@
   ],
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0
+ },
+ "tg10": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM SOFRE À TOA",
+   "l2": "BRAGANTINO · SEMIFINAL DE 2021",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "tg10",
+    "ini": 2.4,
+    "fim": 4.06,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg10",
+    "ini": 4.06,
+    "fim": 4.34,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg10",
+    "ini": 5.13,
+    "fim": 7.2,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.01,
+    "legenda": "Tomou o empate, fez 2 a 1 logo depois e foi à final."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.2,
+    "legenda": "E você: sofre até ganhando?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "tg11": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM JUROU PARAR",
+   "l2": "ATHLETICO-PR · FINAL DE 2019",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "tg11",
+    "ini": 2.4,
+    "fim": 4.06,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg11",
+    "ini": 4.06,
+    "fim": 4.34,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg11",
+    "ini": 5.13,
+    "fim": 7.2,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.01,
+    "legenda": "Nos acréscimos veio o 2 a 1, e o título inédito."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.2,
+    "legenda": "E a tua promessa: dura até quando?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "tg12": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM GRITA: DE NOVO!",
+   "l2": "CORITIBA · FINAL DE 2013",
+   "a": 0,
+   "b": 1.4
+  },
+  "cortes": [
+   {
+    "raw": "tg12",
+    "ini": 2.4,
+    "fim": 4.06,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg12",
+    "ini": 4.06,
+    "fim": 4.34,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg12",
+    "ini": 5.13,
+    "fim": 7.2,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.01,
+    "legenda": "A bola sobrou, chutou duas vezes e virou o jogo."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.2,
+    "legenda": "E você: chuta de novo ou toca?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "mp3": {
+  "titulo": "MUSEU DO PÊNALTI PERDIDO",
+  "cama": "real",
+  "placa": {
+   "l1": "NA TRAVE!",
+   "l2": "PEÇA 3 · TÉCNICA: MIRAR DEMAIS",
+   "a": 0,
+   "b": 1.05
+  },
+  "cortes": [
+   {
+    "raw": "mp3",
+    "ini": 1.58,
+    "fim": 3.34,
+    "segura": 2.4
+   },
+   {
+    "raw": "mp3",
+    "ini": 3.34,
+    "fim": 3.5,
+    "segura": 0.0
+   },
+   {
+    "raw": "mp3",
+    "ini": 2.3,
+    "fim": 3.0,
+    "segura": 1.7
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.2,
+    "legenda": "O goleiro errou o canto. A trave, não."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 2.6,
+    "legenda": "Na trave: azar ou pontaria?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "recorte_topo": 190
  }
 }

@@ -6,6 +6,7 @@ Sem nome de pessoa nem de competição (nem nas alternativas).
 
 Uso: GRAV=~/grav python3 quiz_selecao.py specs_quiz.json q3 [q7 ...]   (sai em $GRAV/out_quiz/<id>.mp4, com a T3)
 Spec: {"titulo", "pergunta", "alts": [4], "certa": i, "resposta" (linha curta na tela), "narr": [wav_pergunta, wav_resposta] ou null}
+Final do teste TG (28/12): "cartao": "cartao_canal.png", "cartao_dur": 3.0 e "narr_fim": wav (a fala do cartão, opcional).
 Sem narração, cada parte dura `d1`/`d2` (padrão 3,6 e 3,4 s), só para ver o desenho.
 Precisa: clone do jogo em /home/claude/jogo (fontes em public/fontes) e `npm run dev -- --port 5173` (sons do jogo pelo trilha.html).
 """
@@ -118,10 +119,13 @@ def montar_quiz(s, saida, tmp):
                     '-c:v', 'copy', '-c:a', 'pcm_s16le', sem_cartao.replace('.mp4', '.mov')], check=True)
     cartao = os.path.join(AQUI, s.get('cartao', 'cartao_link.png'))
     junto = f'{tmp}/junto.mov'
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', sem_cartao.replace('.mp4', '.mov'), '-loop', '1', '-framerate', str(FPS), '-t', '1.0',
-                    '-i', cartao, '-f', 'lavfi', '-t', '1.0', '-i', 'anullsrc=r=48000:cl=stereo', '-filter_complex',
-                    '[1:v]scale=1080:1920:out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,fps=30[c];[0:v]setsar=1,fps=30[v];'
-                    '[v][0:a][c][2:a]concat=n=2:v=1:a=1[vo][ao]', '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'veryfast',
+    dc = s.get('cartao_dur', 1.0)
+    som_c = ['-i', s['narr_fim']] if s.get('narr_fim') else ['-f', 'lavfi', '-t', f'{dc}', '-i', 'anullsrc=r=48000:cl=stereo']
+    fc_c = f"[2:a]aresample=48000,aformat=channel_layouts=stereo,adelay=120|120,apad,atrim=duration={dc}[ca];"
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', sem_cartao.replace('.mp4', '.mov'), '-loop', '1', '-framerate', str(FPS), '-t', f'{dc}',
+                    '-i', cartao] + som_c + ['-filter_complex',
+                    fc_c + '[1:v]scale=1080:1920:out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,fps=30[c];[0:v]setsar=1,fps=30[v];'
+                    '[v][0:a][c][ca]concat=n=2:v=1:a=1[vo][ao]', '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'veryfast',
                     '-crf', '16', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', junto], check=True)
     # volume: voz e som do jogo a -15,2 LUFS, que com o fundo T3 dá ~-14 LUFS no final (como os narrados), limitador; depois o fundo T3 a -28 LUFS M
     norm = f'{tmp}/norm.mp4'

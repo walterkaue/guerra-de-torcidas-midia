@@ -1837,6 +1837,75 @@
    "fx": 430,
    "fy": 640,
    "saida": "gravacao/capas/mp3-na-trave.png"
+  },
+  {
+   "id": "tg13",
+   "rota": "2",
+   "familia": "lance",
+   "time": "botafogo",
+   "t1": "JÁ ERA?",
+   "fundo": {
+    "video": "gravacao/brutos/tg13raw.mp4",
+    "t": 3.83
+   },
+   "zoom": 1.9,
+   "fx": 500,
+   "fy": 680,
+   "saida": "gravacao/capas/tg13-ja-era.png",
+   "num": "+44",
+   "num_lado": "dir",
+   "num_tam": 150
+  },
+  {
+   "id": "mp4",
+   "rota": "2",
+   "familia": "lance",
+   "time": null,
+   "t1": "NEM PULOU!",
+   "fundo": {
+    "video": "gravacao/brutos/mp4raw.mp4",
+    "t": 3.6
+   },
+   "zoom": 1.9,
+   "fx": 540,
+   "fy": 660,
+   "saida": "gravacao/capas/mp4-cavadinha.png"
+  },
+  {
+   "id": "tg14",
+   "rota": "2",
+   "familia": "lance",
+   "time": "mirassol",
+   "t1": "FOMINHA!",
+   "fundo": {
+    "video": "gravacao/brutos/tg14raw.mp4",
+    "t": 3.83
+   },
+   "zoom": 1.9,
+   "fx": 500,
+   "fy": 730,
+   "saida": "gravacao/capas/tg14-fominha.png",
+   "num": "+44",
+   "num_lado": "dir",
+   "num_tam": 150
+  },
+  {
+   "id": "tg15",
+   "rota": "2",
+   "familia": "lance",
+   "time": "fluminense",
+   "t1": "BATE DAÍ!",
+   "fundo": {
+    "video": "gravacao/brutos/tg15raw.mp4",
+    "t": 4.1
+   },
+   "zoom": 2.4,
+   "fx": 690,
+   "fy": 670,
+   "saida": "gravacao/capas/tg15-ja-quer-penalti.png",
+   "num": "+50",
+   "num_lado": "esq",
+   "num_tam": 150
   }
  ]
 }

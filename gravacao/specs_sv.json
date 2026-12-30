@@ -2089,5 +2089,191 @@
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0,
   "recorte_topo": 190
+ },
+ "tg13": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM DIZ: JÁ ERA",
+   "l2": "BOTAFOGO · FINAL DE 2024",
+   "a": 0,
+   "b": 1.35
+  },
+  "cortes": [
+   {
+    "raw": "tg13",
+    "ini": 2.4,
+    "fim": 4.06,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg13",
+    "ini": 4.06,
+    "fim": 4.25,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg13",
+    "ini": 5.13,
+    "fim": 7.2,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.01,
+    "legenda": "Com um a menos desde o 1º minuto, abriu o placar."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.2,
+    "legenda": "E você: já era ou tem jogo?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "tg14": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM É FOMINHA",
+   "l2": "MIRASSOL · DEZEMBRO DE 2025",
+   "a": 0,
+   "b": 1.35
+  },
+  "cortes": [
+   {
+    "raw": "tg14",
+    "ini": 2.4,
+    "fim": 4.06,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg14",
+    "ini": 4.06,
+    "fim": 4.32,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg14",
+    "ini": 5.13,
+    "fim": 7.2,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.04,
+    "legenda": "Driblou o goleiro: 2 a 0 e a vaga na América.",
+    "dur": 3.215
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.2,
+    "legenda": "E você: toca ou é fominha?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "tg15": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM QUER PÊNALTI",
+   "l2": "FLUMINENSE · FINAL DE 2023",
+   "a": 0,
+   "b": 1.35
+  },
+  "cortes": [
+   {
+    "raw": "tg15",
+    "ini": 2.62,
+    "fim": 4.32,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg15",
+    "ini": 4.32,
+    "fim": 4.6,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg15",
+    "ini": 5.4,
+    "fim": 7.7,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.27,
+    "legenda": "Nem precisou: chutaço da meia-lua, 2 a 1 e o título."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.48,
+    "legenda": "Prorrogação: você vê ou se esconde?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "mp4": {
+  "titulo": "MUSEU DO PÊNALTI PERDIDO",
+  "cama": "real",
+  "placa": {
+   "l1": "A CAVADINHA",
+   "l2": "PEÇA 4 · TÉCNICA: TER ESTILO",
+   "a": 0,
+   "b": 1.05
+  },
+  "cortes": [
+   {
+    "raw": "mp4",
+    "ini": 2.0,
+    "fim": 4.05,
+    "segura": 2.4
+   },
+   {
+    "raw": "mp4",
+    "ini": 4.05,
+    "fim": 4.18,
+    "segura": 0.0
+   },
+   {
+    "raw": "mp4",
+    "ini": 2.15,
+    "fim": 3.6,
+    "segura": 1.2
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 3.9,
+    "legenda": "O goleiro nem precisou pular."
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 2.45,
+    "legenda": "Cavadinha: você tem coragem?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0,
+  "recorte_topo": 190
  }
 }

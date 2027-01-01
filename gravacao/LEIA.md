@@ -299,3 +299,8 @@ Cuidados: o `Page.captureScreenshot` do CDP desfaz a escala do Playwright (por i
     - **Cavadinha que o goleiro espera, de verdade:** `penaltis.py` com `["cavadinha"]`, disputa `cruzeiro-2018-santos`, semente 7, sem `&jeitos`: ele fica no meio e encaixa em pé (chute 2,26 s, defesa 3,81 s, balão cheio de 3,9 a 4,1 s). A câmera do jogo sobe na cavadinha e deixa uma faixa preta embaixo do bruto (2,8 a 3,6 s): o bruto guardado já tem a faixa coberta com a grama do próprio vídeo (`overlay` de y 1830 a 1920). Capa em 3,6 s: antes disso a bola tapa o rosto do goleiro.
     - **Placa que pisca 1 quadro:** com `"b": 1.4`, a placa sai e volta por 1 quadro; use `"b": 1.35`.
     - **Duas legendas no mesmo quadro (tg14):** de novo a troca em múltiplo exato de quadro; `dur` 3,215 na 1ª fala resolveu.
+
+44. **tg16 e tg17 (01/01): Grêmio de 1983 e Corinthians de 2012** (`specs_sv.json`).
+    - **Lances, os dois com a semente 7 e carimbo de primeira:** "Rasteiro, quase sem ângulo" (rede 3,95 s, +50; cortes do `tg14`, replay de 5,1 a 7,1, porque a faixa da transição entra em 7,2) e "O gol da América" (rede 4,11 s, +44; corte 1 de 2,5 a 4,22, 2º até 4,5 e replay de 5,3 a 7,5).
+    - **Troca de fala:** `dur` 3,215 na 1ª fala e `"b": 1.35` na placa desde o começo: nenhuma legenda dupla nem placa piscando.
+    - **Capa:** com o gol visto de lado (Grêmio), `zoom` 2,2 e o foco entre o goleiro e a bola; selo à esquerda.

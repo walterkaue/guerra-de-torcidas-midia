@@ -1906,6 +1906,42 @@
    "num": "+50",
    "num_lado": "esq",
    "num_tam": 150
+  },
+  {
+   "id": "tg16",
+   "rota": "2",
+   "familia": "lance",
+   "time": "gremio",
+   "t1": "CRUZA!",
+   "fundo": {
+    "video": "gravacao/brutos/tg16raw.mp4",
+    "t": 3.83
+   },
+   "zoom": 2.2,
+   "fx": 600,
+   "fy": 690,
+   "saida": "gravacao/capas/tg16-grita-cruza.png",
+   "num": "+50",
+   "num_lado": "esq",
+   "num_tam": 150
+  },
+  {
+   "id": "tg17",
+   "rota": "2",
+   "familia": "lance",
+   "time": "corinthians",
+   "t1": "PERIGOSO?",
+   "fundo": {
+    "video": "gravacao/brutos/tg17raw.mp4",
+    "t": 3.93
+   },
+   "zoom": 1.9,
+   "fx": 690,
+   "fy": 650,
+   "saida": "gravacao/capas/tg17-teme-o-2-a-0.png",
+   "num": "+44",
+   "num_lado": "esq",
+   "num_tam": 150
   }
  ]
 }

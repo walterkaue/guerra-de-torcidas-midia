@@ -2275,5 +2275,99 @@
   "cartao": "cartao_link.png",
   "cartao_dur": 1.0,
   "recorte_topo": 190
+ },
+ "tg16": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM GRITA: CRUZA!",
+   "l2": "GRÊMIO · TÓQUIO, 1983",
+   "a": 0,
+   "b": 1.35
+  },
+  "cortes": [
+   {
+    "raw": "tg16",
+    "ini": 2.4,
+    "fim": 4.06,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg16",
+    "ini": 4.06,
+    "fim": 4.32,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg16",
+    "ini": 5.1,
+    "fim": 7.1,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.03,
+    "legenda": "Não cruzou: rasteiro, e abriu o 2 a 1 do título.",
+    "dur": 3.215
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.17,
+    "legenda": "E você: cruza ou chuta?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
+ },
+ "tg17": {
+  "titulo": "TODO GRUPO TEM",
+  "cama": "real",
+  "placa": {
+   "l1": "QUEM TEME O 2 A 0",
+   "l2": "CORINTHIANS · FINAL DE 2012",
+   "a": 0,
+   "b": 1.35
+  },
+  "cortes": [
+   {
+    "raw": "tg17",
+    "ini": 2.5,
+    "fim": 4.22,
+    "segura": 2.7
+   },
+   {
+    "raw": "tg17",
+    "ini": 4.22,
+    "fim": 4.5,
+    "segura": 0.0
+   },
+   {
+    "raw": "tg17",
+    "ini": 5.3,
+    "fim": 7.5,
+    "segura": 0.6
+   }
+  ],
+  "falas": [
+   {
+    "id": "a",
+    "corte": 0,
+    "em": 4.17,
+    "legenda": "2 a 0 no Boca e o primeiro título da América.",
+    "dur": 3.215
+   },
+   {
+    "id": "b",
+    "corte": 2,
+    "em": 5.37,
+    "legenda": "2 a 0: perigoso ou resolvido?"
+   }
+  ],
+  "cartao": "cartao_link.png",
+  "cartao_dur": 1.0
  }
 }
